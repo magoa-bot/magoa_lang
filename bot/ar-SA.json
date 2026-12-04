@@ -1,0 +1,693 @@
+{
+  "translate": {
+    "translators": [
+      "seind#3011"
+    ],
+    "lang": "العربية",
+    "missing": "ترجمة مفقودة: {{str}}"
+  },
+  "global": {
+    "shardNotReady": "لا تزال الشاردات قيد التشغيل. انتظر لحظة."
+  },
+  "blacklist": {
+    "user": "أنت في القائمة السوداء ولا يمكنك استخدام الأوامر.\nالسبب: ```\n{{reason}}```\nالفريق: **{{staff}}**\nحتى: **{{until}}**",
+    "guild": "هذا الخادم في القائمة السوداء؛ الأوامر معطلة.\nالسبب: ```\n{{reason}}```\nالفريق: **{{staff}}**\nحتى: **{{until}}**",
+    "permanent": "دائم"
+  },
+  "cooldown": {
+    "message": "انتظر `{{left}}` ثانية قبل استخدام هذا الأمر مرة أخرى."
+  },
+  "perms": {
+    "userPerms": "تحتاج إلى صلاحية `{{userPerm}}` لاستخدام هذا الأمر.",
+    "botPerms": "أحتاج إلى صلاحية `{{botPerm}}` لتنفيذ هذا الأمر.",
+    "missingSend": {
+      "channel": "لا أستطيع إرسال الرسائل في {{channel}}.\nامنحني صلاحية **إرسال الرسائل**.\nبواسطة: {{user}}",
+      "dmUser": "لم أتمكن من الرد في {{channel}} على **{{guild}}** (صلاحيات ناقصة).\nاطلب من أحد المشرفين منحي **إرسال الرسائل** هناك.",
+      "dmAdmin": "لا أستطيع إرسال الرسائل في **{{guild}}**.\nالقناة: {{channel}}\nالمستخدم: {{user}}\nامنح البوت **إرسال الرسائل** (و**عرض القناة** عند الحاجة) في تلك القناة."
+    }
+  },
+  "voteRequired": {
+    "message": "يجب أن تصوّت لاستخدام هذا الأمر.\nصوّت [من هنا]({{voteUrl}})."
+  },
+  "botMentioned": {
+    "embed": {
+      "description": "البادئة: `{{prefix}}`\nقائمة المساعدة: `{{prefix}}help`",
+      "fields": {
+        "name": "روابط",
+        "value": "الدعوة والدعم والتصويت والمزيد في الأزرار أدناه."
+      }
+    },
+    "buttons": [
+      {
+        "style": "Link",
+        "name": "Invite",
+        "emoji": "🤖"
+      },
+      {
+        "style": "Link",
+        "name": "Support Server",
+        "tracked": "support",
+        "emoji": "📣"
+      },
+      {
+        "style": "Link",
+        "name": "Vote",
+        "tracked": "vote",
+        "emoji": "🎉"
+      },
+      {
+        "style": "Link",
+        "name": "Website",
+        "emoji": "🌐"
+      },
+      {
+        "style": "Link",
+        "name": "Documentation",
+        "emoji": "📚"
+      }
+    ]
+  },
+  "secondsToTime": {
+    "seconds": "s",
+    "minutes": "m",
+    "hours": "h",
+    "days": "d",
+    "weeks": "w",
+    "months": "mo",
+    "years": "y"
+  },
+  "context": {
+    "message": {
+      "messageId": {
+        "message": "Message ID: {{messageId}}"
+      }
+    },
+    "user": {
+      "user": {
+        "message": "User ID: {{user}}"
+      }
+    }
+  },
+  "messageCreate": {
+    "rules": {
+      "rules": "By clicking **Accept**, you confirm that you have **read, understood, and accepted the rules and privacy policy**.\n\nRules: [Rules]({{rulesPage}})\nPrivacy policy: [Privacy]({{privacyPage}})\n",
+      "author": "Rules and privacy policy",
+      "footer": "{{rulesAccepted}} people have accepted so far.",
+      "footerAccepted": "Including you, {{rulesAccepted}} people have accepted so far.",
+      "deadline": "\nTime left to accept: <t:{{expiresAt}}:R>",
+      "button": {
+        "accept": "Accept",
+        "expired": "Timed out"
+      }
+    },
+    "onlyPre": {
+      "message": "This command requires premium. Use `{{prefix}}premium market` for details."
+    },
+    "underDev": "This command isn't ready yet. Try again later.",
+    "onlyDev": "Only developers can use this command.",
+    "onlyOwner": "Only the server owner can use this command.",
+    "commandBlocked": "Commands are disabled in this channel.",
+    "commandDisabled": "An admin has disabled this command.",
+    "devError": "⚠️ **Dev error** — the command failed:"
+  },
+  "interactionCreate": {
+    "rules": {
+      "accepted": "✅ **You've accepted the rules and privacy policy.**\nProcessing your command…",
+      "acceptedFooter": "You can use bot commands now.",
+      "expired": "This accept button has expired. Run the command again.",
+      "button": {
+        "accept": "Rules accepted",
+        "notYours": "This button isn't yours."
+      }
+    },
+    "realInfo": {
+      "name": "First name",
+      "surname": "Last name",
+      "email": "Email address",
+      "phone": "Phone number (e.g. 5xxxxxxxxx)",
+      "title": "Enter your real details",
+      "invalid": {
+        "email": "That email isn't valid.",
+        "phone": "That phone number isn't valid."
+      },
+      "success": "Your details were saved.",
+      "notYours": "This button isn't yours."
+    }
+  },
+  "bot": {
+    "help": {
+      "desc": "Welcome to the **{{botName}}** help menu!\nFor best results, move the bot's role above other roles.",
+      "footer": "Open a category, then tap **Info** on the right for details.",
+      "footerHome": "Tap **Browse** on the right to open a command list.",
+      "footerLinks": "-# [Web Panel](https://dev.magoa.com.tr) | [Feedback](https://dev.magoa.com.tr/feedback) | [Support Server](https://discord.gg/magoa)",
+      "notFound": "That command doesn't exist.",
+      "categoryNotFound": "That category doesn't exist.",
+      "info": {
+        "desc": "About `{{prefix}}{{commandName}}`",
+        "commandDesc": "Description",
+        "usage": "Usage",
+        "perms": "Required permissions",
+        "permsUser": "User: {{perms}}",
+        "permsBot": "Bot: {{perms}}",
+        "cooldown": "Cooldown",
+        "cooldownValue": "**{{time}}** seconds",
+        "aliases": "Aliases",
+        "category": "Category",
+        "onlyPre": "Premium only",
+        "onlyOwner": "Server owner only",
+        "onlyDev": "Developer only",
+        "underDev": "Under development",
+        "helpDisabled": "Hidden from help",
+        "notAvaliable": "None",
+        "footer": "[] = required · <> = optional",
+        "flagsTitle": "Restrictions",
+        "yes": "Yes",
+        "no": "No"
+      },
+      "category": "**{{categoryName}}** category",
+      "contextMenu": "**Context** menu",
+      "contextButton": "Context",
+      "contextItem": "Right-click menu command",
+      "buttonsHint": "📂 Tap **Browse** on the right.",
+      "more": "+**{{count}}** commands — tap **Browse** on the right.",
+      "openHint": "Tap **Browse** on the right.",
+      "openButton": "Open",
+      "browseButton": "Browse",
+      "infoButton": "Info",
+      "footerCategory": "ℹ Tap **Info** on the right for details.",
+      "notYours": "This button isn't yours.",
+      "renderFail": "Couldn't load the help menu. Try again.",
+      "nav": {
+        "home": "Menu",
+        "back": "Back",
+        "prev": "Prev",
+        "next": "Next",
+        "page": "{{page}}/{{pages}}",
+        "pageFooter": "Page {{page}}/{{pages}}",
+        "feedback": "Feedback"
+      }
+    },
+    "feedback": {
+      "desc": "Sends feedback or suggestions to the developers.",
+      "usage": "{{prefix}}feedback",
+      "btnLabel": "Send feedback",
+      "modalTitle": "Feedback",
+      "inputLabel": "Your feedback / suggestion",
+      "inputPlaceholder": "What's on your mind? Keep it clear…",
+      "success": "✅ Thanks! Your feedback was sent to the developers.",
+      "error": "❌ Couldn't send feedback. Try again later."
+    },
+    "stats": {
+      "title": "Statistics",
+      "guilds": "Servers",
+      "users": "Users",
+      "channels": "Channels",
+      "commands": "Commands",
+      "contexts": "Contexts",
+      "uptime": "Uptime",
+      "ping": "Ping",
+      "memory": "Memory",
+      "tousend": "k",
+      "statsL": [
+        8,
+        12,
+        8,
+        12
+      ],
+      "totalCommandUsage": "Total C. U.",
+      "guildCommandUsage": "Guild C. U."
+    },
+    "ping": {
+      "message": "⚡ Pong!",
+      "messageEdit": "⚡ Pong! Message: {{ping}}ms, API: {{api}}ms"
+    },
+    "vote": {
+      "message": "Vote [here]({{voteUrl}})."
+    },
+    "streak": {
+      "title": "Vote streak",
+      "desc": "Vote **30 days in a row** to get **1 month of PRO** on your account.\nVote: [click here]({{voteUrl}})",
+      "currentName": "Streak",
+      "currentValue": "**{{streak}}** / {{target}} days",
+      "remainingName": "Remaining",
+      "remainingValue": "**{{remaining}}** days",
+      "remainingTodayDone": "You already voted today · **{{remaining}}** days left",
+      "rewardName": "Reward",
+      "rewardValue": "30 days in a row → **1 month PRO**",
+      "totalName": "Total votes",
+      "totalValue": "**{{total}}**",
+      "lastName": "Last vote",
+      "neverVoted": "No recorded vote yet.",
+      "lastVoted": "{{when}}",
+      "proName": "Your PRO",
+      "proActive": "Active · ends {{until}}",
+      "proActiveUnknown": "Active",
+      "footer": "`-streak` · one vote per calendar day (UTC)"
+    },
+    "invite": {
+      "message": "Invite link: [click]({{invite}})"
+    },
+    "support": {
+      "message": "Support server: {{support}}"
+    },
+    "features": {
+      "title": "Mágoa plans",
+      "desc": "PRO is **personal**, Server Premium attaches to **a guild you pick**, Custom Bot is **your own bot**.",
+      "proName": "PRO (personal)",
+      "proValue": "• **2x MAG** when you vote\n• **1.5x MAG** from games\n• **50%** shorter command cooldowns\n• **No voting required** (personal)\n• **30-day vote streak** → 1 month PRO (`-streak`)\n• Attached to your account (not a server)",
+      "premiumName": "Server Premium",
+      "premiumValue": "• Advanced server management\n• Higher limits (**50** auto-replies, **8** autoroles, **15** scheduled messages)\n• **50%** shorter command cooldowns\n• No voting required\n• Full refund within 7 days",
+      "customName": "Custom Bot",
+      "customValue": "• Personalized custom bot (name, avatar, status)\n• Unlock all features\n• Premium features included\n• Usable on 15 servers\n• 99.9% target uptime\n• Full refund within 7 days",
+      "buyName": "Purchase",
+      "buyValue": "[Premium page]({{url}})",
+      "footer": "Details and pricing on the website"
+    },
+    "shard": {
+      "title": "Shard info",
+      "shardTitle": "ID  Ping   Guilds  Users",
+      "shardDesc": "This server is on shard ID {{shardId}}.",
+      "shardL": [
+        3,
+        6,
+        7
+      ],
+      "tousend": "k",
+      "linkTtitle": "Shard link"
+    }
+  },
+  "premium": {
+    "desc": "Your premium status.",
+    "you": "You",
+    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
+    "perks": "This level",
+    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
+    "perksNone": "No active premium.",
+    "server": "This server",
+    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
+    "active": "On",
+    "inactive": "Off",
+    "none": "None",
+    "yours": "Yours",
+    "assigned": "Assigned",
+    "gift": "Gift period",
+    "seatsUsed": "{{used}}/{{total}}",
+    "seatsTotal": "{{total}}"
+  },
+  "settings": {
+    "language": {
+      "select": "Pick a language.",
+      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
+      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
+      "timeHasPassed": "15 seconds passed; language selection cancelled.",
+      "notYours": "This menu isn't yours.",
+      "success": "Language set to {{lang}}."
+    },
+    "prefix": {
+      "noArgs": "Prefix: {{prefix}}",
+      "tooLong": "Prefix is too long. (Max 5 characters)",
+      "same": "Prefix is already `{{prefix}}`.",
+      "success": "Prefix set to `{{prefix}}`."
+    },
+    "autoRole": {
+      "buttons": {
+        "theGivenToBeRole": "Join role",
+        "theGivenToBeBotRole": "Bot role",
+        "logChannel": "Log channel",
+        "message": "Message",
+        "embed": "Embed",
+        "status": "Status",
+        "settings": "Settings",
+        "resetSettings": "Reset settings"
+      },
+      "content": "Auto-role settings. Use the buttons below to configure the system.",
+      "timeout": "120 seconds passed; auto-role menu closed.",
+      "event_add": {
+        "notYours": "This button isn't yours.",
+        "lastProcess": "Finish the current action before starting another.",
+        "cencel": "Cancelled. (User request)",
+        "timeHasPassed": "Cancelled. (Timed out)",
+        "notSetRoles": "Set a join role first.",
+        "selectRole": {
+          "desc": "Pick the role to give on join. {{premium}}\nTo cancel, delete this message.\nTo clear the role, click **Reset**.",
+          "premiumMessage": "\n**Info:** With premium level {{premiumLevel}} you can select up to {{premiumRoleLimit}} roles.",
+          "discordManagedRoles": "You can't use Discord-managed roles as auto roles.",
+          "boostRoles": "You can't use boost roles as auto roles.",
+          "botRoles": "You can't use bot roles as auto roles.",
+          "success": "Join role(s) set to **{{roles}}**.",
+          "invalid": "Invalid role. Try again.",
+          "placeholder": "Select role(s) to give.",
+          "reset": "Reset"
+        },
+        "settings": {
+          "content": "**Auto-role settings**\n\n",
+          "content2": "**Role(s) to give**\n{{roles}}\n",
+          "content3": "**Log channel**\n{{logChannel}}\n",
+          "content4": "**Message**\n```{{message}}```\n",
+          "content5": "**Embed**\n{{embed}}\n",
+          "content6": "**Status**\n{{status}}\n",
+          "content7": "**Bot role(s) to give**\n{{roles}}\n",
+          "active": "Active",
+          "inactive": "Inactive",
+          "yes": "Yes",
+          "no": "No",
+          "notSet": "Not set",
+          "notSettings": "Auto role hasn't been set up yet."
+        },
+        "logChannel": {
+          "desc": "Pick the channel for auto-role log messages.\nType **cancel** to abort, or **remove** to clear an existing channel.",
+          "onlyText": "Only text channels can be used as the log channel.",
+          "success": "Log channel set to {{channel}}.",
+          "removed": "Log channel removed.",
+          "invalid": "Invalid channel. Try again.",
+          "placeholder": "Select a channel."
+        },
+        "reset": {
+          "confirm": "Reset all auto-role settings? Type **yes** to confirm or **no** to cancel.",
+          "success": "Roles and channels were reset.",
+          "cancelled": "Reset cancelled.",
+          "yes": "yes",
+          "no": "no"
+        },
+        "status": {
+          "enabled": "Auto role enabled.",
+          "disabled": "Auto role disabled."
+        },
+        "message": {
+          "prompt": "Write the join message. Type **cancel** to abort.",
+          "variables": "\n\n**Available variables**\n**{{user}}** — username\n**{{user.tag}}** — user tag\n**{{@user}}** — mention\n**{{guild}}** — server name\n**{{guild.members}}** — member count\n**{{roles}}** — roles to give",
+          "default": "\n\nDefault: ```\n{{default}}```{{current}}",
+          "current": "\nCurrent: ```\n{{message}}```",
+          "success": "Message saved.",
+          "tooShort": "Message must be at least 15 characters.",
+          "invalid": "Unexpected input; action cancelled.",
+          "cancelWord": "cancel"
+        },
+        "embed": {
+          "enabled": "Join message set to **embed** mode.\nExample",
+          "disabled": "Join message set to **normal** mode.\nExample\n{{example}}"
+        }
+      }
+    },
+    "autoReply": {
+      "buttons": {
+        "create": "Create",
+        "list": "List",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "content": "Auto-reply menu",
+      "timeout": "Timed out",
+      "notYours": "You can't use this button.",
+      "lastProcess": "Finish the current action before starting another.",
+      "limitReached": "Your auto-reply limit is full. {{count}}/{{limit}}",
+      "create": {
+        "prompt": "Send the reply in this format:\n\n**Example:** ```hi::Hello there```",
+        "success": "Auto-reply created.\n\n```{{trigger}} => {{reply}}```"
+      },
+      "list": {
+        "empty": "No auto-replies yet.",
+        "title": "**Auto-reply list**",
+        "item": "**#{{index}}**. Trigger: `{{trigger}}` — Reply: `{{reply}}` (<t:{{date}}:R>)",
+        "itemShort": "**#{{index}}**. Trigger: `{{trigger}}` — Reply: `{{reply}}`",
+        "itemEdit": "`#{{index}}::{{trigger}}::{{reply}}`"
+      },
+      "delete": {
+        "prompt": "Send the number of the reply to delete:\n\n**Example:** ```#1```",
+        "success": "Auto-reply deleted."
+      },
+      "edit": {
+        "prompt": "Send the reply to edit in this format:\n\n**Example:** ```#1::hi::Hello there```",
+        "success": "Auto-reply updated."
+      },
+      "errors": {
+        "cancelled": "Cancelled",
+        "timeout": "Timed out",
+        "wrong": "Please match the example format",
+        "exist": "That reply already exists",
+        "prefix": "Triggers can't start with the bot prefix",
+        "char1": "Triggers may only contain **a-z, A-Z, 0-9, _, -** and **spaces**",
+        "char2": "Replies may only contain **a-z, A-Z, 0-9, _, -, !, ?, ., \\, *, -, (, ), <, >, ', \", :, /, =**"
+      },
+      "cancelWord": "cancel"
+    }
+  },
+  "user": {
+    "userInfo": {
+      "userNotFound": "User not found.",
+      "userNotFoundOnServer": "User isn't on this server.",
+      "tooManyRoles": "Too many roles.",
+      "noRoles": "No roles.",
+      "desc": "Info for **{{user}}**:",
+      "fields": {
+        "name": "User ID",
+        "value": "{{userId}}",
+        "name2": "Username",
+        "value2": "{{userTag}}",
+        "name3": "Roles ({{rolesCount}})",
+        "value3": "{{roles}}",
+        "name4": "Joined (server)",
+        "value4": "{{joinDate}}",
+        "name5": "Joined (Discord)",
+        "value5": "{{discordJoinDate}}"
+      }
+    }
+  },
+  "moderation": {
+    "noPermission": "You don't have permission to use this command.",
+    "noReason": "No reason provided",
+    "notInServer": "User isn't in the server.",
+    "warn": {
+      "noUser": "Mention a user to warn.",
+      "success": "Warned **{{user}}**. (Case #{{caseId}})"
+    },
+    "ban": {
+      "noUser": "Mention a user to ban.",
+      "error": "Couldn't ban that user. Check my permissions or role hierarchy.",
+      "success": "Banned **{{user}}**. (Case #{{caseId}})",
+      "tempSuccess": "Temporarily banned **{{user}}** for **{{duration}}**. Ends: {{until}}. (Case #{{caseId}})"
+    },
+    "kick": {
+      "noUser": "Mention a user to kick.",
+      "error": "Couldn't kick that user. Check my permissions or role hierarchy.",
+      "success": "Kicked **{{user}}**. (Case #{{caseId}})"
+    },
+    "timeout": {
+      "noUser": "Mention a user to mute.",
+      "noDuration": "Specify a duration (e.g. 10m, 1h, 1d).",
+      "invalidDuration": "Duration must be between 10 seconds and 28 days.",
+      "error": "Couldn't mute that user. Check my permissions or role hierarchy.",
+      "success": "Muted **{{user}}** for **{{duration}}**. Ends: {{until}}. (Case #{{caseId}})",
+      "roleOnly": "Only the mute role was applied; Discord timeout failed.",
+      "roleFailed": "Couldn't add the mute role — my role must be above it.",
+      "noMuteRole": "No mute role selected. Pick one in Panel → Moderation, or set mute method to Timeout."
+    },
+    "untimeout": {
+      "noUser": "Mention a user to unmute.",
+      "notTimedOut": "That user isn't muted.",
+      "error": "Couldn't unmute that user. Check my permissions.",
+      "success": "Removed mute from **{{user}}**. (Case #{{caseId}})"
+    },
+    "unban": {
+      "noUser": "Provide a valid user ID to unban.",
+      "notBanned": "That user isn't banned.",
+      "error": "Couldn't unban that user. Check my permissions.",
+      "success": "Unbanned user ID **{{user}}**. (Case #{{caseId}})"
+    },
+    "clear": {
+      "invalidAmount": "Provide a number between 1 and {{max}}.",
+      "error": "Couldn't clear messages. Check my permissions.",
+      "success": "Cleared {{amount}} messages."
+    },
+    "dm": {
+      "warn": "You were warned in **{{guild}}**.\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "ban": "You were banned from **{{guild}}**.\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "tempban": "You were temporarily banned from **{{guild}}** for **{{duration}}**.\n**Ends:** {{until}}\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "kick": "You were kicked from **{{guild}}**.\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "timeout": "You were muted in **{{guild}}** for **{{duration}}**.\n**Ends:** {{until}}\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "untimeout": "Your mute was removed in **{{guild}}**.\n**Reason:** {{reason}}\n**Case:** #{{caseId}}",
+      "unban": "Your ban was lifted in **{{guild}}**.\n**Reason:** {{reason}}\n**Case:** #{{caseId}}"
+    },
+    "log": {
+      "caseTitle": "Case #{{caseId}} | {{action}}",
+      "actions": {
+        "warn": "Warn",
+        "ban": "Ban",
+        "tempban": "Temp ban",
+        "kick": "Kick",
+        "mute": "Mute",
+        "unmute": "Unmute",
+        "unban": "Unban",
+        "clear": "Clear",
+        "temprole": "Temp role",
+        "slowmode": "Slowmode",
+        "nick": "Nick",
+        "nickclean": "Nick clean",
+        "massrole": "Mass role"
+      },
+      "user": "User",
+      "userId": "User ID",
+      "moderator": "Moderator",
+      "duration": "Duration",
+      "until": "Until",
+      "mode": "Mode",
+      "applied": "Applied",
+      "reason": "Reason",
+      "channel": "Channel",
+      "seconds": "Seconds",
+      "role": "Role",
+      "nick": "Nick",
+      "messagesCleared": "Messages cleared",
+      "modes": {
+        "timeout": "Timeout",
+        "role": "Mute role",
+        "both": "Timeout + mute role"
+      },
+      "appliedTimeout": "timeout",
+      "appliedMuteRole": "mute-role"
+    },
+    "cases": {
+      "noCases": "**{{user}}** has no moderation cases in this server.",
+      "title": "Cases — {{user}}",
+      "footer": "{{total}} case(s) total",
+      "more": "Showing {{shown}} of {{total}}",
+      "error": "Couldn't load cases.",
+      "types": {
+        "warn": "Warn",
+        "ban": "Ban",
+        "tempban": "Temp ban",
+        "kick": "Kick",
+        "timeout": "Timeout",
+        "untimeout": "Untimeout",
+        "unban": "Unban",
+        "temprole": "Temp role"
+      }
+    },
+    "slowmode": {
+      "usage": "Usage: slowmode <duration|0> [#channel]",
+      "invalid": "Invalid duration (0–21600s).",
+      "success": "{{channel}} slowmode **{{seconds}}**s.",
+      "error": "Couldn't set slowmode."
+    },
+    "temprole": {
+      "noUser": "Specify a member.",
+      "noRole": "Specify a role.",
+      "noDuration": "Specify a duration (e.g. 10m, 1h).",
+      "hierarchy": "That role is too high.",
+      "success": "Gave **{{role}}** to **{{user}}** for {{duration}}. (#{{caseId}})",
+      "error": "Couldn't add the role."
+    },
+    "massrole": {
+      "usage": "Usage: massrole",
+      "noRole": "Specify a valid role.",
+      "hierarchy": "That role is too high.",
+      "empty": "No matching members.",
+      "notOwner": "Only the moderator who opened this panel can use it.",
+      "busy": "A job is already running on this panel.",
+      "needRole": "Pick a role from the menu first.",
+      "badPick": "That role can't be used (managed, @everyone, or above the bot).",
+      "cannotPause": "Nothing to pause.",
+      "cannotResume": "Nothing to resume.",
+      "cannotCancel": "Nothing to cancel.",
+      "panelTitle": "Bulk role panel",
+      "pickDesc": "Pick a role below. Then **Bulk Give** / **Bulk Take** appear.",
+      "panelDesc": "Role selected. Use **Bulk Give** / **Bulk Take** to start; pause, resume, or cancel.",
+      "selectPlaceholder": "Select a role…",
+      "etaGiveLabel": "Estimate (Give)",
+      "etaTakeLabel": "Estimate (Take)",
+      "etaPreviewLine": "**{{label}}:** ~**{{dur}}**",
+      "etaRunningLine": "**ETA remaining:** ~**{{dur}}**",
+      "etaPaused": "**ETA remaining:** paused",
+      "elapsedLine": "**Elapsed:** {{elapsed}}",
+      "endedAtLine": "**Finished:** {{abs}}",
+      "etaHint": "_Pace: {{batch}} members / ~{{sec}}s gap (estimate)._",
+      "progressLine": "**Progress:** **{{done}}** / **{{total}}** ({{pct}}%)",
+      "resultsLine": "Ok: **{{ok}}** · Fail: **{{fail}}**",
+      "targetsLine": "**Targets:** Give **{{give}}** · Take **{{take}}**",
+      "fieldRole": "Role",
+      "fieldBots": "Bots",
+      "fieldStatus": "Status",
+      "fieldLast": "Last member",
+      "botsOn": "Included",
+      "botsOff": "Excluded",
+      "timeLine": "Elapsed: **{{elapsed}}** · ETA ~**{{eta}}**",
+      "fieldTargets": "Targets",
+      "fieldProgress": "Progress",
+      "fieldResults": "Results",
+      "fieldTime": "Time",
+      "statusIdle": "Idle",
+      "statusPicking": "Pick a role",
+      "statusGiving": "Giving",
+      "statusTaking": "Taking",
+      "statusPaused": "Paused",
+      "statusDone": "Done",
+      "statusCancelled": "Cancelled",
+      "btnGive": "Bulk Give",
+      "btnTake": "Bulk Take",
+      "btnBotsOn": "Bots: On",
+      "btnBotsOff": "Bots: Off",
+      "btnPause": "Pause",
+      "btnResume": "Resume",
+      "btnCancel": "Cancel",
+      "footer": "Only the moderator who opened this panel can use the menu / buttons.",
+      "done": "**{{role}}** done — ok: {{ok}}, fail: {{fail}}."
+    },
+    "move": {
+      "noUser": "Specify a member.",
+      "notInVoice": "Member isn't in voice.",
+      "noChannel": "Specify a voice channel (id, name, or #channel) or join one.",
+      "success": "**{{user}}** → {{channel}}",
+      "error": "Couldn't move."
+    },
+    "voiceMove": {
+      "noUser": "Specify a member.",
+      "self": "You can't use this on yourself.",
+      "sameUsers": "Specify two different members.",
+      "youNotInVoice": "Join a voice channel first.",
+      "targetNotInVoice": "**{{user}}** isn't in voice.",
+      "destUserNotInVoice": "**{{user}}** isn't in voice (destination).",
+      "alreadyHere": "**{{user}}** is already in your channel.",
+      "alreadyThere": "You're already in that channel.",
+      "noChannel": "Destination voice channel not found.",
+      "notInVoice": "Member to move isn't in voice.",
+      "success": "**{{user}}** → {{channel}}",
+      "cekSuccessToUser": "**{{user}}** → {{channel}} ({{to}})",
+      "error": "Couldn't move.",
+      "cekRequestTitle": "Voice pull request",
+      "gitRequestTitle": "Voice join request",
+      "cekRequestDesc": "**{{user}}** wants to **pull** you to {{channel}}. Accept?",
+      "gitRequestDesc": "**{{user}}** wants to **join** {{channel}}. Accept?",
+      "requestFooter": "Only the mentioned member can respond · 2 min",
+      "requestExpired": "Request expired",
+      "requestGone": "This request is no longer valid.",
+      "requestNotYours": "Only the mentioned member can respond.",
+      "requestRejected": "**{{user}}** rejected the request.",
+      "requestAccepted": "**{{user}}** → {{channel}} (accepted)",
+      "btnAccept": "Accept",
+      "btnReject": "Reject"
+    },
+    "nick": {
+      "usage": "Usage: nick [@user] <new nick|reset>",
+      "success": "**{{user}}** nick: **{{nick}}**",
+      "error": "Couldn't set nickname."
+    },
+    "nickclean": {
+      "prompt": "**Bulk nick clean**\nCleans member nicknames by rule.\n• **a-Z 0-9**: letters / digits / spaces\n• **Custom**: regex of characters to remove",
+      "btnAlnum": "a-Z 0-9",
+      "btnCustom": "Custom",
+      "btnCancel": "Cancel",
+      "modalTitle": "Custom nick clean",
+      "modalPattern": "Removal regex"
+    }
+  },
+  "serverTag": {
+    "logGiveTitle": "Server tag equipped",
+    "logTakeTitle": "Server tag removed",
+    "logGive": "{{user}} received {{role}} for wearing the server tag.",
+    "logTake": "{{role}} was taken from {{user}} because the server tag is off.",
+    "logTag": "Tag",
+    "logRole": "Role",
+    "logSyncTitle": "Server tag synced",
+    "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
+  }
+}

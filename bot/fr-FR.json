@@ -1,0 +1,693 @@
+{
+  "translate": {
+    "translators": [
+      "seind#3011"
+    ],
+    "lang": "Français",
+    "missing": "Traduction manquante : {{str}}"
+  },
+  "global": {
+    "shardNotReady": "Les shards démarrent encore. Patiente un instant."
+  },
+  "blacklist": {
+    "user": "Tu es sur liste noire et ne peux pas utiliser de commandes.\nRaison : ```\n{{reason}}```\nÉquipe : **{{staff}}**\nJusqu’au : **{{until}}**",
+    "guild": "Ce serveur est sur liste noire ; les commandes sont désactivées.\nRaison : ```\n{{reason}}```\nÉquipe : **{{staff}}**\nJusqu’au : **{{until}}**",
+    "permanent": "Permanent"
+  },
+  "cooldown": {
+    "message": "Attends `{{left}}` secondes avant de réutiliser cette commande."
+  },
+  "perms": {
+    "userPerms": "Tu as besoin de la permission `{{userPerm}}` pour utiliser cette commande.",
+    "botPerms": "J’ai besoin de la permission `{{botPerm}}` pour exécuter cette commande.",
+    "missingSend": {
+      "channel": "Je ne peux pas envoyer de messages dans {{channel}}.\nAccorde-moi **Envoyer des messages**.\nDéclenché par : {{user}}",
+      "dmUser": "Je n’ai pas pu répondre dans {{channel}} sur **{{guild}}** (permissions manquantes).\nDemande à un admin de m’accorder **Envoyer des messages** là-bas.",
+      "dmAdmin": "Je ne peux pas envoyer de messages sur **{{guild}}**.\nSalon : {{channel}}\nUtilisateur : {{user}}\nAccorde au bot **Envoyer des messages** (et **Voir le salon** si besoin) dans ce salon."
+    }
+  },
+  "voteRequired": {
+    "message": "Tu dois voter pour utiliser cette commande.\nVote [ici]({{voteUrl}})."
+  },
+  "botMentioned": {
+    "embed": {
+      "description": "Préfixe : `{{prefix}}`\nMenu d’aide : `{{prefix}}help`",
+      "fields": {
+        "name": "Liens",
+        "value": "Invitation, assistance, vote et plus dans les boutons ci-dessous."
+      }
+    },
+    "buttons": [
+      {
+        "style": "Link",
+        "name": "Invite",
+        "emoji": "🤖"
+      },
+      {
+        "style": "Link",
+        "name": "Support Server",
+        "tracked": "support",
+        "emoji": "📣"
+      },
+      {
+        "style": "Link",
+        "name": "Vote",
+        "tracked": "vote",
+        "emoji": "🎉"
+      },
+      {
+        "style": "Link",
+        "name": "Website",
+        "emoji": "🌐"
+      },
+      {
+        "style": "Link",
+        "name": "Documentation",
+        "emoji": "📚"
+      }
+    ]
+  },
+  "secondsToTime": {
+    "seconds": "s",
+    "minutes": "min",
+    "hours": "h",
+    "days": "j",
+    "weeks": "sem",
+    "months": "mois",
+    "years": "a"
+  },
+  "context": {
+    "message": {
+      "messageId": {
+        "message": "ID du message : {{messageId}}"
+      }
+    },
+    "user": {
+      "user": {
+        "message": "ID de l’utilisateur : {{user}}"
+      }
+    }
+  },
+  "messageCreate": {
+    "rules": {
+      "rules": "En cliquant sur **Accepter**, tu confirmes avoir **lu, compris et accepté le règlement et la politique de confidentialité**.\n\nRèglement : [Règlement]({{rulesPage}})\nPolitique de confidentialité : [Confidentialité]({{privacyPage}})\n",
+      "author": "Règlement et politique de confidentialité",
+      "footer": "{{rulesAccepted}} personnes ont accepté jusqu’ici.",
+      "footerAccepted": "Toi compris, {{rulesAccepted}} personnes ont accepté jusqu’ici.",
+      "deadline": "\nTemps restant pour accepter : <t:{{expiresAt}}:R>",
+      "button": {
+        "accept": "Accepter",
+        "expired": "Expiré"
+      }
+    },
+    "onlyPre": {
+      "message": "Cette commande nécessite Premium. Utilise `{{prefix}}premium market` pour en savoir plus."
+    },
+    "underDev": "Cette commande n’est pas encore prête. Réessaie plus tard.",
+    "onlyDev": "Seuls les développeurs peuvent utiliser cette commande.",
+    "onlyOwner": "Seul le propriétaire du serveur peut utiliser cette commande.",
+    "commandBlocked": "Les commandes sont désactivées dans ce salon.",
+    "commandDisabled": "Un admin a désactivé cette commande.",
+    "devError": "⚠️ **Erreur dev** — la commande a échoué :"
+  },
+  "interactionCreate": {
+    "rules": {
+      "accepted": "✅ **Tu as accepté le règlement et la politique de confidentialité.**\nTraitement de ta commande…",
+      "acceptedFooter": "Tu peux maintenant utiliser les commandes du bot.",
+      "expired": "Ce bouton d’acceptation a expiré. Relance la commande.",
+      "button": {
+        "accept": "Règlement accepté",
+        "notYours": "Ce bouton n’est pas à toi."
+      }
+    },
+    "realInfo": {
+      "name": "Prénom",
+      "surname": "Nom",
+      "email": "Adresse e-mail",
+      "phone": "Numéro de téléphone (ex. 5xxxxxxxxx)",
+      "title": "Saisis tes vraies informations",
+      "invalid": {
+        "email": "Cette adresse e-mail n’est pas valide.",
+        "phone": "Ce numéro de téléphone n’est pas valide."
+      },
+      "success": "Tes informations ont été enregistrées.",
+      "notYours": "Ce bouton n’est pas à toi."
+    }
+  },
+  "bot": {
+    "help": {
+      "desc": "Bienvenue dans le menu d’aide de **{{botName}}** !\nPour un meilleur résultat, place le rôle du bot au-dessus des autres rôles.",
+      "footer": "Ouvre une catégorie, puis appuie sur **Infos** à droite pour les détails.",
+      "footerHome": "Appuie sur **Parcourir** à droite pour ouvrir une liste de commandes.",
+      "footerLinks": "-# [Panneau web](https://dev.magoa.com.tr) | [Avis](https://dev.magoa.com.tr/feedback) | [Serveur d’assistance](https://discord.gg/magoa)",
+      "notFound": "Cette commande n’existe pas.",
+      "categoryNotFound": "Cette catégorie n’existe pas.",
+      "info": {
+        "desc": "À propos de `{{prefix}}{{commandName}}`",
+        "commandDesc": "Description",
+        "usage": "Utilisation",
+        "perms": "Permissions requises",
+        "permsUser": "Utilisateur : {{perms}}",
+        "permsBot": "Bot : {{perms}}",
+        "cooldown": "Délai",
+        "cooldownValue": "**{{time}}** secondes",
+        "aliases": "Alias",
+        "category": "Catégorie",
+        "onlyPre": "Premium uniquement",
+        "onlyOwner": "Propriétaire du serveur uniquement",
+        "onlyDev": "Développeurs uniquement",
+        "underDev": "En développement",
+        "helpDisabled": "Masquée de l’aide",
+        "notAvaliable": "Aucun",
+        "footer": "[] = obligatoire · <> = facultatif",
+        "flagsTitle": "Restrictions",
+        "yes": "Oui",
+        "no": "Non"
+      },
+      "category": "Catégorie **{{categoryName}}**",
+      "contextMenu": "Menu **contextuel**",
+      "contextButton": "Contexte",
+      "contextItem": "Commande du menu clic droit",
+      "buttonsHint": "📂 Appuie sur **Parcourir** à droite.",
+      "more": "+**{{count}}** commandes — appuie sur **Parcourir** à droite.",
+      "openHint": "Appuie sur **Parcourir** à droite.",
+      "openButton": "Ouvrir",
+      "browseButton": "Parcourir",
+      "infoButton": "Infos",
+      "footerCategory": "ℹ Appuie sur **Infos** à droite pour les détails.",
+      "notYours": "Ce bouton n’est pas à toi.",
+      "renderFail": "Impossible de charger le menu d’aide. Réessaie.",
+      "nav": {
+        "home": "Menu",
+        "back": "Retour",
+        "prev": "Préc.",
+        "next": "Suiv.",
+        "page": "{{page}}/{{pages}}",
+        "pageFooter": "Page {{page}}/{{pages}}",
+        "feedback": "Avis"
+      }
+    },
+    "feedback": {
+      "desc": "Envoie un avis ou une suggestion aux développeurs.",
+      "usage": "{{prefix}}feedback",
+      "btnLabel": "Envoyer un avis",
+      "modalTitle": "Avis",
+      "inputLabel": "Ton avis / ta suggestion",
+      "inputPlaceholder": "Qu’as-tu en tête ? Sois clair…",
+      "success": "✅ Merci ! Ton avis a été envoyé aux développeurs.",
+      "error": "❌ Impossible d’envoyer ton avis. Réessaie plus tard."
+    },
+    "stats": {
+      "title": "Statistiques",
+      "guilds": "Serveurs",
+      "users": "Utilisateurs",
+      "channels": "Salons",
+      "commands": "Commandes",
+      "contexts": "Contextes",
+      "uptime": "Disponibilité",
+      "ping": "Ping",
+      "memory": "Mémoire",
+      "tousend": "k",
+      "statsL": [
+        8,
+        12,
+        8,
+        12
+      ],
+      "totalCommandUsage": "Util. C. totale",
+      "guildCommandUsage": "Util. C. serveur"
+    },
+    "ping": {
+      "message": "⚡ Pong !",
+      "messageEdit": "⚡ Pong ! Message : {{ping}}ms, API : {{api}}ms"
+    },
+    "vote": {
+      "message": "Vote [ici]({{voteUrl}})."
+    },
+    "streak": {
+      "title": "Série de votes",
+      "desc": "Vote **30 jours d’affilée** pour obtenir **1 mois de PRO** sur ton compte.\nVoter : [clique ici]({{voteUrl}})",
+      "currentName": "Série",
+      "currentValue": "**{{streak}}** / {{target}} jours",
+      "remainingName": "Restant",
+      "remainingValue": "**{{remaining}}** jours",
+      "remainingTodayDone": "Tu as déjà voté aujourd’hui · encore **{{remaining}}** jours",
+      "rewardName": "Récompense",
+      "rewardValue": "30 jours d’affilée → **1 mois de PRO**",
+      "totalName": "Votes au total",
+      "totalValue": "**{{total}}**",
+      "lastName": "Dernier vote",
+      "neverVoted": "Aucun vote enregistré pour l’instant.",
+      "lastVoted": "{{when}}",
+      "proName": "Ton PRO",
+      "proActive": "Actif · se termine le {{until}}",
+      "proActiveUnknown": "Actif",
+      "footer": "`-streak` · un vote par jour calendaire (UTC)"
+    },
+    "invite": {
+      "message": "Lien d’invitation : [clique]({{invite}})"
+    },
+    "support": {
+      "message": "Serveur d’assistance : {{support}}"
+    },
+    "features": {
+      "title": "Offres Mágoa",
+      "desc": "PRO est **personnel**, Server Premium s’attache à **un serveur de ton choix**, Custom Bot est **ton propre bot**.",
+      "proName": "PRO (personnel)",
+      "proValue": "• **2x MAG** quand tu votes\n• **1.5x MAG** dans les jeux\n• Délais de commande réduits de **50%**\n• **Pas besoin de voter** (personnel)\n• **Série de 30 jours de votes** → 1 mois de PRO (`-streak`)\n• Lié à ton compte (pas à un serveur)",
+      "premiumName": "Server Premium",
+      "premiumValue": "• Gestion de serveur avancée\n• Limites plus élevées (**50** réponses auto, **8** rôles auto, **15** messages programmés)\n• Délais de commande réduits de **50%**\n• Pas besoin de voter\n• Remboursement intégral sous 7 jours",
+      "customName": "Custom Bot",
+      "customValue": "• Bot personnalisé (nom, avatar, statut)\n• Toutes les fonctionnalités débloquées\n• Fonctionnalités Premium incluses\n• Utilisable sur 15 serveurs\n• Disponibilité visée de 99.9%\n• Remboursement intégral sous 7 jours",
+      "buyName": "Achat",
+      "buyValue": "[Page Premium]({{url}})",
+      "footer": "Détails et tarifs sur le site"
+    },
+    "shard": {
+      "title": "Infos des shards",
+      "shardTitle": "ID  Ping   Serv.   Util.",
+      "shardDesc": "Ce serveur est sur le shard ID {{shardId}}.",
+      "shardL": [
+        3,
+        6,
+        7
+      ],
+      "tousend": "k",
+      "linkTtitle": "Lien du shard"
+    }
+  },
+  "premium": {
+    "desc": "Ton statut Premium.",
+    "you": "Toi",
+    "youValue": "**Statut :** {{status}}\n**Niveau :** {{level}}\n**Fin :** {{expire}}\n**Places :** {{seats}}",
+    "perks": "Ce niveau",
+    "perksValue": "Délai réduit de **{{cooldown}}%**. MAG des votes **x{{vote}}**, MAG des jeux **x{{game}}**.",
+    "perksNone": "Aucun Premium actif.",
+    "server": "Ce serveur",
+    "serverValue": "**Statut :** {{status}}\n**Niveau :** {{level}}\n**Fin :** {{expire}}\n**Place :** {{owner}}",
+    "active": "Activé",
+    "inactive": "Désactivé",
+    "none": "Aucun",
+    "yours": "À toi",
+    "assigned": "Attribué",
+    "gift": "Période offerte",
+    "seatsUsed": "{{used}}/{{total}}",
+    "seatsTotal": "{{total}}"
+  },
+  "settings": {
+    "language": {
+      "select": "Choisis une langue.",
+      "desc": "Langue actuelle : {{lang}}\nChoisis dans le menu pour la changer.",
+      "warning": "Après le changement de langue, le bot répond uniquement dans cette langue — noms de commandes compris. Exemple : `yardım` en turc, `help` en anglais.",
+      "timeHasPassed": "15 secondes écoulées ; choix de la langue annulé.",
+      "notYours": "Ce menu n’est pas à toi.",
+      "success": "Langue définie sur {{lang}}."
+    },
+    "prefix": {
+      "noArgs": "Préfixe : {{prefix}}",
+      "tooLong": "Le préfixe est trop long. (5 caractères max)",
+      "same": "Le préfixe est déjà `{{prefix}}`.",
+      "success": "Préfixe défini sur `{{prefix}}`."
+    },
+    "autoRole": {
+      "buttons": {
+        "theGivenToBeRole": "Rôle d’arrivée",
+        "theGivenToBeBotRole": "Rôle des bots",
+        "logChannel": "Salon de logs",
+        "message": "Message",
+        "embed": "Embed",
+        "status": "Statut",
+        "settings": "Paramètres",
+        "resetSettings": "Réinitialiser"
+      },
+      "content": "Paramètres du rôle auto. Utilise les boutons ci-dessous pour configurer le système.",
+      "timeout": "120 secondes écoulées ; menu du rôle auto fermé.",
+      "event_add": {
+        "notYours": "Ce bouton n’est pas à toi.",
+        "lastProcess": "Termine l’action en cours avant d’en commencer une autre.",
+        "cencel": "Annulé. (Demande de l’utilisateur)",
+        "timeHasPassed": "Annulé. (Délai dépassé)",
+        "notSetRoles": "Définis d’abord un rôle d’arrivée.",
+        "selectRole": {
+          "desc": "Choisis le rôle à donner à l’arrivée. {{premium}}\nPour annuler, supprime ce message.\nPour retirer le rôle, clique sur **Réinitialiser**.",
+          "premiumMessage": "\n**Info :** avec le niveau Premium {{premiumLevel}}, tu peux choisir jusqu’à {{premiumRoleLimit}} rôles.",
+          "discordManagedRoles": "Tu ne peux pas utiliser des rôles gérés par Discord comme rôles auto.",
+          "boostRoles": "Tu ne peux pas utiliser des rôles de boost comme rôles auto.",
+          "botRoles": "Tu ne peux pas utiliser des rôles de bot comme rôles auto.",
+          "success": "Rôle(s) d’arrivée défini(s) : **{{roles}}**.",
+          "invalid": "Rôle invalide. Réessaie.",
+          "placeholder": "Choisis le ou les rôles à donner.",
+          "reset": "Réinitialiser"
+        },
+        "settings": {
+          "content": "**Paramètres du rôle auto**\n\n",
+          "content2": "**Rôle(s) à donner**\n{{roles}}\n",
+          "content3": "**Salon de logs**\n{{logChannel}}\n",
+          "content4": "**Message**\n```{{message}}```\n",
+          "content5": "**Embed**\n{{embed}}\n",
+          "content6": "**Statut**\n{{status}}\n",
+          "content7": "**Rôle(s) de bot à donner**\n{{roles}}\n",
+          "active": "Actif",
+          "inactive": "Inactif",
+          "yes": "Oui",
+          "no": "Non",
+          "notSet": "Non défini",
+          "notSettings": "Le rôle auto n’est pas encore configuré."
+        },
+        "logChannel": {
+          "desc": "Choisis le salon des logs du rôle auto.\nTape **annuler** pour abandonner, ou **retirer** pour supprimer le salon actuel.",
+          "onlyText": "Seuls les salons textuels peuvent servir de salon de logs.",
+          "success": "Salon de logs défini sur {{channel}}.",
+          "removed": "Salon de logs retiré.",
+          "invalid": "Salon invalide. Réessaie.",
+          "placeholder": "Choisis un salon."
+        },
+        "reset": {
+          "confirm": "Réinitialiser tous les paramètres du rôle auto ? Tape **oui** pour confirmer ou **non** pour annuler.",
+          "success": "Rôles et salons réinitialisés.",
+          "cancelled": "Réinitialisation annulée.",
+          "yes": "oui",
+          "no": "non"
+        },
+        "status": {
+          "enabled": "Rôle auto activé.",
+          "disabled": "Rôle auto désactivé."
+        },
+        "message": {
+          "prompt": "Écris le message d’arrivée. Tape **annuler** pour abandonner.",
+          "variables": "\n\n**Variables disponibles**\n**{{user}}** — nom d’utilisateur\n**{{user.tag}}** — tag de l’utilisateur\n**{{@user}}** — mention\n**{{guild}}** — nom du serveur\n**{{guild.members}}** — nombre de membres\n**{{roles}}** — rôles à donner",
+          "default": "\n\nPar défaut : ```\n{{default}}```{{current}}",
+          "current": "\nActuel : ```\n{{message}}```",
+          "success": "Message enregistré.",
+          "tooShort": "Le message doit faire au moins 15 caractères.",
+          "invalid": "Saisie inattendue ; action annulée.",
+          "cancelWord": "annuler"
+        },
+        "embed": {
+          "enabled": "Message d’arrivée en mode **embed**.\nExemple",
+          "disabled": "Message d’arrivée en mode **normal**.\nExemple\n{{example}}"
+        }
+      }
+    },
+    "autoReply": {
+      "buttons": {
+        "create": "Créer",
+        "list": "Liste",
+        "edit": "Modifier",
+        "delete": "Supprimer"
+      },
+      "content": "Menu des réponses auto",
+      "timeout": "Délai dépassé",
+      "notYours": "Tu ne peux pas utiliser ce bouton.",
+      "lastProcess": "Termine l’action en cours avant d’en commencer une autre.",
+      "limitReached": "Ta limite de réponses auto est atteinte. {{count}}/{{limit}}",
+      "create": {
+        "prompt": "Envoie la réponse dans ce format :\n\n**Exemple :** ```salut::Bonjour à toi```",
+        "success": "Réponse auto créée.\n\n```{{trigger}} => {{reply}}```"
+      },
+      "list": {
+        "empty": "Aucune réponse auto pour l’instant.",
+        "title": "**Liste des réponses auto**",
+        "item": "**#{{index}}**. Déclencheur : `{{trigger}}` — Réponse : `{{reply}}` (<t:{{date}}:R>)",
+        "itemShort": "**#{{index}}**. Déclencheur : `{{trigger}}` — Réponse : `{{reply}}`",
+        "itemEdit": "`#{{index}}::{{trigger}}::{{reply}}`"
+      },
+      "delete": {
+        "prompt": "Envoie le numéro de la réponse à supprimer :\n\n**Exemple :** ```#1```",
+        "success": "Réponse auto supprimée."
+      },
+      "edit": {
+        "prompt": "Envoie la réponse à modifier dans ce format :\n\n**Exemple :** ```#1::salut::Bonjour à toi```",
+        "success": "Réponse auto mise à jour."
+      },
+      "errors": {
+        "cancelled": "Annulé",
+        "timeout": "Délai dépassé",
+        "wrong": "Respecte le format de l’exemple",
+        "exist": "Cette réponse existe déjà",
+        "prefix": "Les déclencheurs ne peuvent pas commencer par le préfixe du bot",
+        "char1": "Les déclencheurs ne peuvent contenir que **a-z, A-Z, 0-9, _, -** et des **espaces**",
+        "char2": "Les réponses ne peuvent contenir que **a-z, A-Z, 0-9, _, -, !, ?, ., \\, *, -, (, ), <, >, ', \", :, /, =**"
+      },
+      "cancelWord": "annuler"
+    }
+  },
+  "user": {
+    "userInfo": {
+      "userNotFound": "Utilisateur introuvable.",
+      "userNotFoundOnServer": "Cet utilisateur n’est pas sur ce serveur.",
+      "tooManyRoles": "Trop de rôles.",
+      "noRoles": "Aucun rôle.",
+      "desc": "Infos de **{{user}}** :",
+      "fields": {
+        "name": "ID de l’utilisateur",
+        "value": "{{userId}}",
+        "name2": "Nom d’utilisateur",
+        "value2": "{{userTag}}",
+        "name3": "Rôles ({{rolesCount}})",
+        "value3": "{{roles}}",
+        "name4": "Arrivée (serveur)",
+        "value4": "{{joinDate}}",
+        "name5": "Inscription (Discord)",
+        "value5": "{{discordJoinDate}}"
+      }
+    }
+  },
+  "moderation": {
+    "noPermission": "Tu n’as pas la permission d’utiliser cette commande.",
+    "noReason": "Aucune raison fournie",
+    "notInServer": "Cet utilisateur n’est pas sur le serveur.",
+    "warn": {
+      "noUser": "Mentionne un utilisateur à avertir.",
+      "success": "**{{user}}** a été averti. (Cas #{{caseId}})"
+    },
+    "ban": {
+      "noUser": "Mentionne un utilisateur à bannir.",
+      "error": "Impossible de bannir cet utilisateur. Vérifie mes permissions ou la hiérarchie des rôles.",
+      "success": "**{{user}}** a été banni. (Cas #{{caseId}})",
+      "tempSuccess": "**{{user}}** a été banni temporairement pour **{{duration}}**. Fin : {{until}}. (Cas #{{caseId}})"
+    },
+    "kick": {
+      "noUser": "Mentionne un utilisateur à expulser.",
+      "error": "Impossible d’expulser cet utilisateur. Vérifie mes permissions ou la hiérarchie des rôles.",
+      "success": "**{{user}}** a été expulsé. (Cas #{{caseId}})"
+    },
+    "timeout": {
+      "noUser": "Mentionne un utilisateur à rendre muet.",
+      "noDuration": "Indique une durée (ex. 10m, 1h, 1d).",
+      "invalidDuration": "La durée doit être comprise entre 10 secondes et 28 jours.",
+      "error": "Impossible de rendre cet utilisateur muet. Vérifie mes permissions ou la hiérarchie des rôles.",
+      "success": "**{{user}}** est muet pour **{{duration}}**. Fin : {{until}}. (Cas #{{caseId}})",
+      "roleOnly": "Seul le rôle muet a été appliqué ; l’exclusion temporaire Discord a échoué.",
+      "roleFailed": "Impossible d’ajouter le rôle muet — mon rôle doit être au-dessus.",
+      "noMuteRole": "Aucun rôle muet choisi. Choisis-en un dans Panneau → Modération, ou passe la méthode de sourdine sur Exclusion temporaire."
+    },
+    "untimeout": {
+      "noUser": "Mentionne un utilisateur à qui rendre la parole.",
+      "notTimedOut": "Cet utilisateur n’est pas muet.",
+      "error": "Impossible de rendre la parole à cet utilisateur. Vérifie mes permissions.",
+      "success": "**{{user}}** n’est plus muet. (Cas #{{caseId}})"
+    },
+    "unban": {
+      "noUser": "Donne un ID d’utilisateur valide à débannir.",
+      "notBanned": "Cet utilisateur n’est pas banni.",
+      "error": "Impossible de débannir cet utilisateur. Vérifie mes permissions.",
+      "success": "L’utilisateur d’ID **{{user}}** a été débanni. (Cas #{{caseId}})"
+    },
+    "clear": {
+      "invalidAmount": "Indique un nombre entre 1 et {{max}}.",
+      "error": "Impossible de supprimer les messages. Vérifie mes permissions.",
+      "success": "{{amount}} messages supprimés."
+    },
+    "dm": {
+      "warn": "Tu as reçu un avertissement sur **{{guild}}**.\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "ban": "Tu as été banni de **{{guild}}**.\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "tempban": "Tu as été banni temporairement de **{{guild}}** pour **{{duration}}**.\n**Fin :** {{until}}\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "kick": "Tu as été expulsé de **{{guild}}**.\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "timeout": "Tu as été rendu muet sur **{{guild}}** pour **{{duration}}**.\n**Fin :** {{until}}\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "untimeout": "Ta sourdine a été levée sur **{{guild}}**.\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}",
+      "unban": "Ton bannissement a été levé sur **{{guild}}**.\n**Raison :** {{reason}}\n**Cas :** #{{caseId}}"
+    },
+    "log": {
+      "caseTitle": "Cas #{{caseId}} | {{action}}",
+      "actions": {
+        "warn": "Avertissement",
+        "ban": "Bannissement",
+        "tempban": "Ban temporaire",
+        "kick": "Expulsion",
+        "mute": "Sourdine",
+        "unmute": "Fin de sourdine",
+        "unban": "Débannissement",
+        "clear": "Nettoyage",
+        "temprole": "Rôle temporaire",
+        "slowmode": "Mode lent",
+        "nick": "Pseudo",
+        "nickclean": "Nettoyage de pseudo",
+        "massrole": "Rôle en masse"
+      },
+      "user": "Utilisateur",
+      "userId": "ID de l’utilisateur",
+      "moderator": "Modérateur",
+      "duration": "Durée",
+      "until": "Jusqu’au",
+      "mode": "Mode",
+      "applied": "Appliqué",
+      "reason": "Raison",
+      "channel": "Salon",
+      "seconds": "Secondes",
+      "role": "Rôle",
+      "nick": "Pseudo",
+      "messagesCleared": "Messages supprimés",
+      "modes": {
+        "timeout": "Exclusion temporaire",
+        "role": "Rôle muet",
+        "both": "Exclusion temporaire + rôle muet"
+      },
+      "appliedTimeout": "exclusion temporaire",
+      "appliedMuteRole": "rôle muet"
+    },
+    "cases": {
+      "noCases": "**{{user}}** n’a aucun cas de modération sur ce serveur.",
+      "title": "Cas — {{user}}",
+      "footer": "{{total}} cas au total",
+      "more": "{{shown}} affichés sur {{total}}",
+      "error": "Impossible de charger les cas.",
+      "types": {
+        "warn": "Avertissement",
+        "ban": "Bannissement",
+        "tempban": "Ban temporaire",
+        "kick": "Expulsion",
+        "timeout": "Exclusion temporaire",
+        "untimeout": "Fin d’exclusion",
+        "unban": "Débannissement",
+        "temprole": "Rôle temporaire"
+      }
+    },
+    "slowmode": {
+      "usage": "Utilisation : slowmode <durée|0> [#salon]",
+      "invalid": "Durée invalide (0–21600s).",
+      "success": "Mode lent de {{channel}} : **{{seconds}}**s.",
+      "error": "Impossible de régler le mode lent."
+    },
+    "temprole": {
+      "noUser": "Indique un membre.",
+      "noRole": "Indique un rôle.",
+      "noDuration": "Indique une durée (ex. 10m, 1h).",
+      "hierarchy": "Ce rôle est trop haut.",
+      "success": "**{{role}}** donné à **{{user}}** pour {{duration}}. (#{{caseId}})",
+      "error": "Impossible d’ajouter le rôle."
+    },
+    "massrole": {
+      "usage": "Utilisation : massrole",
+      "noRole": "Indique un rôle valide.",
+      "hierarchy": "Ce rôle est trop haut.",
+      "empty": "Aucun membre correspondant.",
+      "notOwner": "Seul le modérateur qui a ouvert ce panneau peut l’utiliser.",
+      "busy": "Une tâche tourne déjà sur ce panneau.",
+      "needRole": "Choisis d’abord un rôle dans le menu.",
+      "badPick": "Ce rôle ne peut pas être utilisé (géré, @everyone ou au-dessus du bot).",
+      "cannotPause": "Rien à mettre en pause.",
+      "cannotResume": "Rien à reprendre.",
+      "cannotCancel": "Rien à annuler.",
+      "panelTitle": "Panneau de rôles en masse",
+      "pickDesc": "Choisis un rôle ci-dessous. **Donner en masse** / **Retirer en masse** apparaîtront ensuite.",
+      "panelDesc": "Rôle choisi. Utilise **Donner en masse** / **Retirer en masse** pour démarrer ; mets en pause, reprends ou annule.",
+      "selectPlaceholder": "Choisis un rôle…",
+      "etaGiveLabel": "Estimation (Donner)",
+      "etaTakeLabel": "Estimation (Retirer)",
+      "etaPreviewLine": "**{{label}} :** ~**{{dur}}**",
+      "etaRunningLine": "**Temps restant estimé :** ~**{{dur}}**",
+      "etaPaused": "**Temps restant estimé :** en pause",
+      "elapsedLine": "**Écoulé :** {{elapsed}}",
+      "endedAtLine": "**Terminé :** {{abs}}",
+      "etaHint": "_Rythme : {{batch}} membres / ~{{sec}}s d’intervalle (estimation)._",
+      "progressLine": "**Progression :** **{{done}}** / **{{total}}** ({{pct}}%)",
+      "resultsLine": "OK : **{{ok}}** · Échecs : **{{fail}}**",
+      "targetsLine": "**Cibles :** Donner **{{give}}** · Retirer **{{take}}**",
+      "fieldRole": "Rôle",
+      "fieldBots": "Bots",
+      "fieldStatus": "Statut",
+      "fieldLast": "Dernier membre",
+      "botsOn": "Inclus",
+      "botsOff": "Exclus",
+      "timeLine": "Écoulé : **{{elapsed}}** · Reste ~**{{eta}}**",
+      "fieldTargets": "Cibles",
+      "fieldProgress": "Progression",
+      "fieldResults": "Résultats",
+      "fieldTime": "Temps",
+      "statusIdle": "En attente",
+      "statusPicking": "Choisis un rôle",
+      "statusGiving": "Attribution",
+      "statusTaking": "Retrait",
+      "statusPaused": "En pause",
+      "statusDone": "Terminé",
+      "statusCancelled": "Annulé",
+      "btnGive": "Donner en masse",
+      "btnTake": "Retirer en masse",
+      "btnBotsOn": "Bots : oui",
+      "btnBotsOff": "Bots : non",
+      "btnPause": "Pause",
+      "btnResume": "Reprendre",
+      "btnCancel": "Annuler",
+      "footer": "Seul le modérateur qui a ouvert ce panneau peut utiliser le menu / les boutons.",
+      "done": "**{{role}}** terminé — OK : {{ok}}, échecs : {{fail}}."
+    },
+    "move": {
+      "noUser": "Indique un membre.",
+      "notInVoice": "Ce membre n’est pas en vocal.",
+      "noChannel": "Indique un salon vocal (ID, nom ou #salon) ou rejoins-en un.",
+      "success": "**{{user}}** → {{channel}}",
+      "error": "Impossible de déplacer."
+    },
+    "voiceMove": {
+      "noUser": "Indique un membre.",
+      "self": "Tu ne peux pas utiliser ça sur toi-même.",
+      "sameUsers": "Indique deux membres différents.",
+      "youNotInVoice": "Rejoins d’abord un salon vocal.",
+      "targetNotInVoice": "**{{user}}** n’est pas en vocal.",
+      "destUserNotInVoice": "**{{user}}** n’est pas en vocal (destination).",
+      "alreadyHere": "**{{user}}** est déjà dans ton salon.",
+      "alreadyThere": "Tu es déjà dans ce salon.",
+      "noChannel": "Salon vocal de destination introuvable.",
+      "notInVoice": "Le membre à déplacer n’est pas en vocal.",
+      "success": "**{{user}}** → {{channel}}",
+      "cekSuccessToUser": "**{{user}}** → {{channel}} ({{to}})",
+      "error": "Impossible de déplacer.",
+      "cekRequestTitle": "Demande d’attirer en vocal",
+      "gitRequestTitle": "Demande de rejoindre le vocal",
+      "cekRequestDesc": "**{{user}}** veut t’**attirer** dans {{channel}}. Tu acceptes ?",
+      "gitRequestDesc": "**{{user}}** veut **rejoindre** {{channel}}. Tu acceptes ?",
+      "requestFooter": "Seul le membre mentionné peut répondre · 2 min",
+      "requestExpired": "Demande expirée",
+      "requestGone": "Cette demande n’est plus valide.",
+      "requestNotYours": "Seul le membre mentionné peut répondre.",
+      "requestRejected": "**{{user}}** a refusé la demande.",
+      "requestAccepted": "**{{user}}** → {{channel}} (acceptée)",
+      "btnAccept": "Accepter",
+      "btnReject": "Refuser"
+    },
+    "nick": {
+      "usage": "Utilisation : nick [@utilisateur] <nouveau pseudo|reset>",
+      "success": "Pseudo de **{{user}}** : **{{nick}}**",
+      "error": "Impossible de changer le pseudo."
+    },
+    "nickclean": {
+      "prompt": "**Nettoyage de pseudos en masse**\nNettoie les pseudos des membres selon une règle.\n• **a-Z 0-9** : lettres / chiffres / espaces\n• **Personnalisé** : regex des caractères à retirer",
+      "btnAlnum": "a-Z 0-9",
+      "btnCustom": "Personnalisé",
+      "btnCancel": "Annuler",
+      "modalTitle": "Nettoyage de pseudo personnalisé",
+      "modalPattern": "Regex de suppression"
+    }
+  },
+  "serverTag": {
+    "logGiveTitle": "Tag de serveur équipé",
+    "logTakeTitle": "Tag de serveur retiré",
+    "logGive": "{{user}} a reçu {{role}} pour avoir porté le tag du serveur.",
+    "logTake": "{{role}} a été retiré à {{user}} car le tag du serveur est désactivé.",
+    "logTag": "Tag",
+    "logRole": "Rôle",
+    "logSyncTitle": "Tag de serveur synchronisé",
+    "logSync": "Synchronisation terminée. Rôle donné à {{added}} membres, retiré à {{removed}}."
+  }
+}

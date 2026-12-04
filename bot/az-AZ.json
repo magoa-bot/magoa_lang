@@ -1,0 +1,497 @@
+{
+  "translate": {
+    "translators": [
+      "tB#3520"
+    ],
+    "lang": "Azərbaycan",
+    "missing": "Tərcümə tapılmadı: {{str}}"
+  },
+  "global": {
+    "shardNotReady": "Bütün shardlar hələ açılır, zəhmət olmasa gözləyin!"
+  },
+  "blacklist": {
+    "user": "Botun qara siyahısındasan deyə əmrdən istifadə edə bilməzsən.\nSəbəb: ```\n{{reason}}```\nSəlahiyyətli: **{{staff}}**\nMüddət: **{{until}}**",
+    "guild": "Bu server qara siyahıda olduğu üçün əmrdən istifadə edilə bilməz.\nSəbəb: ```\n{{reason}}```\nSəlahiyyətli: **{{staff}}**\nMüddət: **{{until}}**",
+    "permanent": "Daimi"
+  },
+  "cooldown": {
+    "message": "Əmri yenidən istifadə etmək üçün `{{left}}` saniyə gözləməlisən."
+  },
+  "perms": {
+    "userPerms": "Əmrdən istifadə etmək üçün `{{userPerm}}` icazəsinə sahib olmalısan.",
+    "botPerms": "Əmri işə salmaq üçün `{{botPerm}}` icazəsinə sahib olmalıyam.",
+    "missingSend": {
+      "channel": "Bu kanalda mesaj göndərə bilmirəm: {{channel}}.\nZəhmət olmasa bota **Mesaj Göndər** icazəsi verin.\nTetikləyən: {{user}}",
+      "dmUser": "**{{guild}}** serverində {{channel}} kanalına cavab verə bilmədim (icazəm yoxdur).\nAdministratorlardan bota o kanalda **Mesaj Göndər** icazəsi vermələrini istə.",
+      "dmAdmin": "**{{guild}}** serverində mesaj göndərə bilmirəm.\nKanal: {{channel}}\nİstifadəçi: {{user}}\nZəhmət olmasa müvafiq kanalda bota **Mesaj Göndər** (və lazımdırsa **Kanallara Bax**) icazəsi verin."
+    }
+  },
+  "voteRequired": {
+    "message": "Bu əmrdən istifadə etmək üçün səs verməlisən.\nSəs vermək üçün [buraya]({{voteUrl}}) kliklə."
+  },
+  "botMentioned": {
+    "embed": {
+      "description": "Botun prefiksi: `{{prefix}}`\nBotun kömək menyusuna çatmaq üçün: `{{prefix}}yardım`",
+      "fields": {
+        "name": "Botun keçidləri",
+        "value": "Keçidlər burada olacaq."
+      }
+    },
+    "buttons": [
+      {
+        "style": "Link",
+        "name": "Dəvət et",
+        "emoji": "🤖"
+      },
+      {
+        "style": "Link",
+        "name": "Dəstək serveri",
+        "tracked": "support",
+        "emoji": "📣"
+      },
+      {
+        "style": "Link",
+        "name": "Səs ver",
+        "tracked": "vote",
+        "emoji": "🎉"
+      },
+      {
+        "style": "Link",
+        "name": "Veb sayt",
+        "emoji": "🌐"
+      },
+      {
+        "style": "Link",
+        "name": "Sənədləşdirmə",
+        "emoji": "📚"
+      }
+    ]
+  },
+  "secondsToTime": {
+    "seconds": "s",
+    "minutes": "d",
+    "hours": "sa",
+    "days": "g",
+    "weeks": "h",
+    "months": "a",
+    "years": "i"
+  },
+  "context": {
+    "message": {
+      "messageId": {
+        "message": "Mesaj id: {{messageId}}"
+      }
+    },
+    "user": {
+      "user": {
+        "message": "İstifadəçi id: {{user}}"
+      }
+    }
+  },
+  "messageCreate": {
+    "rules": {
+      "rules": "**Qəbul et** düyməsinə basdığınız andan etibarən qaydaları və məxfilik siyasətini **oxumuş, başa düşmüş və qəbul etmiş sayılırsınız**.\n\nQaydaları oxumaq üçün: [Qaydalar]({{rulesPage}})\nMəxfilik Siyasətini oxumaq üçün: [Məxfilik]({{privacyPage}})\n",
+      "author": "Qaydalar & Məxfilik Siyasəti",
+      "footer": "Bu günə qədər {{rulesAccepted}} nəfər qəbul edib.",
+      "footerAccepted": "Bu günə qədər sizinlə birlikdə cəmi {{rulesAccepted}} nəfər qəbul edib.",
+      "deadline": "\nTəsdiqləmək üçün qalan vaxt: <t:{{expiresAt}}:R>",
+      "button": {
+        "accept": "Qəbul et",
+        "expired": "Vaxt bitdi"
+      }
+    },
+    "onlyPre": {
+      "message": "Bu əmrdən istifadə etmək üçün premium üzvlüyün olmalıdır. Premium üzvlük üçün `{{prefix}}premium market` əmrindən istifadə edə bilərsən."
+    },
+    "underDev": "Əmr hələ hazırlanma/inkişaf mərhələsindədir, zəhmət olmasa sonra yenidən cəhd et.",
+    "onlyDev": "Bu əmrdən yalnız tərtibatçılar istifadə edə bilər.",
+    "onlyOwner": "Bu əmrdən yalnız server sahibi istifadə edə bilər.",
+    "commandBlocked": "Bu kanalda əmr istifadəsi qadağan edilib.",
+    "commandDisabled": "Bu əmr səlahiyyətli tərəfindən deaktiv edilib.",
+    "devError": "⚠️ **Dev xəta** — əmr işləyərkən xəta baş verdi:"
+  },
+  "interactionCreate": {
+    "rules": {
+      "accepted": "✅ **Qaydaları və məxfilik siyasətini qəbul etdiniz.**\nƏmriniz emal olunur…",
+      "acceptedFooter": "Artıq bot əmrlərindən istifadə edə bilərsiniz.",
+      "expired": "Bu təsdiq düyməsinin vaxtı bitib. Əmri yenidən yazın.",
+      "button": {
+        "accept": "Qaydaları qəbul etdiniz",
+        "notYours": "Bu düymə sənə aid deyil."
+      }
+    },
+    "realInfo": {
+      "name": "Adınız",
+      "surname": "Soyadınız",
+      "email": "E-poçt ünvanınız",
+      "phone": "Telefon nömrəniz (nümunə: 5xxxxxxxxx)",
+      "title": "Real məlumatlarınızı daxil edin",
+      "invalid": {
+        "email": "E-poçt ünvanınız etibarsızdır.",
+        "phone": "Telefon nömrəniz etibarsızdır."
+      },
+      "success": "Məlumatlarınız yadda saxlanıldı.",
+      "notYours": "Bu düymə sənə aid deyil."
+    }
+  },
+  "bot": {
+    "help": {
+      "desc": "**{{botName}}**-ın kömək menyusuna xoş gəldin!\nƏn yaxşı təcrübə üçün botun rolunu bütün rolların üstünə götürün.",
+      "footer": "Detal üçün kateqoriyanı açıb sağdakı **Məlumat** düyməsindən istifadə et.",
+      "footerHome": "Əmr siyahısını açmaq üçün sağdakı **Bax** düyməsinə kliklə.",
+      "notFound": "Belə bir əmr tapılmadı.",
+      "categoryNotFound": "Belə bir kateqoriya tapılmadı.",
+      "info": {
+        "desc": "`{{prefix}}{{commandName}}` əmri haqqında məlumat",
+        "commandDesc": "Əmr təsviri",
+        "usage": "İstifadə",
+        "perms": "Tələb olunan icazələr",
+        "permsUser": "İstifadəçi: {{perms}}",
+        "permsBot": "Bot: {{perms}}",
+        "cooldown": "Gözləmə müddəti",
+        "cooldownValue": "**{{time}}** saniyə",
+        "aliases": "Alternativlər",
+        "category": "Kateqoriya",
+        "onlyPre": "Yalnız premium",
+        "onlyOwner": "Yalnız server sahibi",
+        "onlyDev": "Yalnız tərtibatçı",
+        "underDev": "İnkişaf mərhələsində",
+        "helpDisabled": "Kömək menyusunda gizli",
+        "notAvaliable": "Yoxdur",
+        "footer": "[] = Məcburi · <> = İstəyə bağlı",
+        "flagsTitle": "Məhdudiyyətlər",
+        "yes": "Bəli",
+        "no": "Xeyr"
+      },
+      "category": "**{{categoryName}}** kateqoriyası",
+      "contextMenu": "**Context** Menyusu",
+      "contextButton": "Context",
+      "contextItem": "Sağ klik menyu əmri",
+      "buttonsHint": "📂 Sağdakı **Bax** düyməsinə kliklə.",
+      "more": "+**{{count}}** əmr — sağdakı **Bax** ilə aç.",
+      "openHint": "Sağdakı **Bax** düyməsi ilə aç.",
+      "openButton": "Aç",
+      "browseButton": "Bax",
+      "infoButton": "Məlumat",
+      "footerCategory": "ℹ Detal üçün sağdakı **Məlumat** düyməsinə kliklə.",
+      "notYours": "Bu düymə sənə aid deyil.",
+      "renderFail": "Kömək menyusu yüklənmədi, yenidən yoxla.",
+      "nav": {
+        "home": "Menyu",
+        "back": "Geri",
+        "prev": "Əvvəlki",
+        "next": "Növbəti",
+        "page": "{{page}}/{{pages}}",
+        "pageFooter": "Səhifə {{page}}/{{pages}}"
+      }
+    },
+    "stats": {
+      "title": "Statistika",
+      "guilds": "Server",
+      "users": "İstifadəçi",
+      "channels": "Kanal",
+      "commands": "Əmr",
+      "contexts": "Context",
+      "uptime": "İşləmə müddəti",
+      "ping": "Ping",
+      "memory": "Yaddaş",
+      "tousend": "min",
+      "statsL": [
+        8,
+        11,
+        8,
+        11
+      ],
+      "totalCommandUsage": "Ümumi Ə. İ.",
+      "guildCommandUsage": "Server Ə. İ."
+    },
+    "ping": {
+      "message": "⚡ Pong!",
+      "messageEdit": "⚡ Pong! Mesaj: {{ping}}ms, API: {{api}}ms"
+    },
+    "vote": {
+      "message": "Səs vermək üçün [buraya]({{voteUrl}}) kliklə."
+    },
+    "streak": {
+      "title": "Səs seriyası",
+      "desc": "30 gün ardıcıl səs versən hesabına **1 ay PRO** yazılır.\nSəs: [buraya kliklə]({{voteUrl}})",
+      "currentName": "Seriya",
+      "currentValue": "**{{streak}}** / {{target}} gün",
+      "remainingName": "Qalan",
+      "remainingValue": "**{{remaining}}** gün",
+      "remainingTodayDone": "Bu gün səs verdin · qalan **{{remaining}}** gün",
+      "rewardName": "Mükafat",
+      "rewardValue": "30 gün ardıcıl → **1 ay PRO**",
+      "totalName": "Ümumi səs",
+      "totalValue": "**{{total}}**",
+      "lastName": "Son səs",
+      "neverVoted": "Hələ qeydə alınmış səs yoxdur.",
+      "lastVoted": "{{when}}",
+      "proName": "PRO vəziyyətin",
+      "proActive": "Aktiv · bitmə {{until}}",
+      "proActiveUnknown": "Aktiv",
+      "footer": "`-streak` · hər gün bir səs sayılır (UTC)"
+    },
+    "invite": {
+      "message": "Dəvət keçidi: [Kliklə]({{invite}})"
+    },
+    "support": {
+      "message": "Dəstək serveri: {{support}}"
+    },
+    "shard": {
+      "title": "Shard məlumatları",
+      "shardTitle": "ID  Ping   Serverlər İstifadəçilər",
+      "shardDesc": "Bu server {{shardId}} ID-li shardda yerləşir.",
+      "shardL": [
+        3,
+        6,
+        9
+      ],
+      "tousend": "min",
+      "linkTtitle": "Shard Keçidi"
+    }
+  },
+  "premium": {
+    "desc": "Premium statusun.",
+    "you": "Sən",
+    "youValue": "**Status:** {{status}}\n**Səviyyə:** {{level}}\n**Bitmə:** {{expire}}\n**Seat:** {{seats}}",
+    "perks": "Bu səviyyə",
+    "perksValue": "Gözləmə **%{{cooldown}}** qısalır. Səs MAG **x{{vote}}**, oyun MAG **x{{game}}**.",
+    "perksNone": "Aktiv premium yoxdur.",
+    "server": "Bu server",
+    "serverValue": "**Status:** {{status}}\n**Səviyyə:** {{level}}\n**Bitmə:** {{expire}}\n**Seat:** {{owner}}",
+    "active": "Açıq",
+    "inactive": "Bağlı",
+    "none": "Yox",
+    "yours": "Sənin",
+    "assigned": "Təyin olunub",
+    "gift": "Hədiyyə müddəti",
+    "seatsUsed": "{{used}}/{{total}}",
+    "seatsTotal": "{{total}}"
+  },
+  "settings": {
+    "language": {
+      "select": "Zəhmət olmasa dilinizi seçin.",
+      "desc": "Mövcud dil: {{lang}}\nDil təyin etmək üçün zəhmət olmasa menyudan seçin.",
+      "warning": "Dili dəyişdirdikdə bot yalnız həmin dildə cavab verir; əmr adları da dəyişə bilər. Nümunə: Türkcədə `yardım`, İngiliscədə `help`.",
+      "timeHasPassed": "15 saniyə keçdi, dil seçimi ləğv edildi.",
+      "notYours": "Bu menyu sənə aid deyil.",
+      "success": "Dil uğurla {{lang}} olaraq təyin edildi."
+    },
+    "prefix": {
+      "noArgs": "Prefiks: {{prefix}}",
+      "tooLong": "Prefiks çox uzundur! (Maks: 5)",
+      "same": "Prefiks artıq `{{prefix}}` olaraq təyin edilib!",
+      "success": "Prefiks `{{prefix}}` olaraq təyin edildi!"
+    },
+    "autoRole": {
+      "buttons": {
+        "theGivenToBeRole": "Veriləcək rol",
+        "theGivenToBeBotRole": "Bot rolu",
+        "logChannel": "Log kanalı",
+        "message": "Mesaj",
+        "embed": "Embed",
+        "status": "Status",
+        "settings": "Ayarlar",
+        "resetSettings": "Ayarları sıfırla"
+      },
+      "content": "Avtomatik rol ayarları menyusuna xoş gəldiniz. Avtomatik rol sisteminin ayarlarını aşağıdakı düymələrlə dəyişə bilərsiniz.",
+      "timeout": "120 saniyə dolub, avtomatik rol ayarları menyusu bağlandı.",
+      "event_add": {
+        "notYours": "Bu düymə sənə aid deyil.",
+        "lastProcess": "Əvvəlki əməliyyat bitmədən yenisini başlada bilməzsən.",
+        "cencel": "Əməliyyat ləğv edildi. (İstifadəçi istəyi)",
+        "timeHasPassed": "Əməliyyat ləğv edildi. (Əməliyyat müddəti bitdi)",
+        "notSetRoles": "Veriləcək rol təyin edilmədiyi üçün bu əməliyyatı yerinə yetirə bilmirəm.",
+        "selectRole": {
+          "desc": "Serverə girişdə veriləcək rolu etiketləyin. {{premium}}\nRol seçimini ləğv etmək üçün altdan **Bu mesajı sil** yazısına klikləyə bilərsən.\nTəyin etdiyiniz rolu sıfırlamaq üçün **Sıfırla** düyməsinə klikləyə bilərsən.",
+          "premiumMessage": "\n**Məlumat**: {{premiumLevel}}. səviyyə premiuma sahib olduğun üçün əlavə {{premiumRoleLimit}} rol seçə bilərsən.",
+          "discordManagedRoles": "Discord tərəfindən idarə olunan rolları avtomatik rol kimi təyin edə bilməzsən.",
+          "boostRoles": "Boost rollarını avtomatik rol kimi təyin edə bilməzsən.",
+          "botRoles": "Bot rollarını avtomatik rol kimi təyin edə bilməzsən.",
+          "success": "Veriləcək rol uğurla **{{roles}}** olaraq təyin edildi.",
+          "invalid": "Etibarsız rol etiketlməsi. Zəhmət olmasa yenidən cəhd edin.",
+          "placeholder": "Veriləcək rol(lar)ı seç.",
+          "reset": "Sıfırla"
+        },
+        "settings": {
+          "content": "**Avto rol ayarları**\n\n",
+          "content2": "**Veriləcək rol(lar)**\n{{roles}}\n",
+          "content3": "**Log kanalı**\n{{logChannel}}\n",
+          "content4": "**Mesaj**\n```{{message}}```\n",
+          "content5": "**Embed**\n{{embed}}\n",
+          "content6": "**Status**\n{{status}}\n",
+          "content7": "**Veriləcək bot rol(lar)**\n{{roles}}\n",
+          "active": "Aktiv",
+          "inactive": "Passiv",
+          "yes": "Bəli",
+          "no": "Xeyr",
+          "notSet": "Təyin edilməyib",
+          "notSettings": "Hələ avtomatik rol belə təyin edilməyib."
+        },
+        "logChannel": {
+          "desc": "Avtomatik rol verildikdə log kanalına mesaj göndəriləcək kanalı etiketləyin.\nKanal seçimini ləğv etmək üçün **ləğv**, əvvəllər təyin etmisinizsə **sil** yazaraq log kanalını silə bilərsiniz.",
+          "onlyText": "Yalnız mətn kanallarını log kanalı kimi təyin edə bilərsən.",
+          "success": "Log kanalı uğurla {{channel}} olaraq təyin edildi.",
+          "removed": "Log kanalı uğurla silindi.",
+          "invalid": "Etibarsız kanal etiketlməsi. Zəhmət olmasa yenidən cəhd edin.",
+          "placeholder": "Kanal seç."
+        },
+        "reset": {
+          "confirm": "Bütün avtorol ayarlarını sıfırlamaq istədiyinə əminsən? Əminsənsə **bəli**, deyilsənsə **xeyr** yaz.",
+          "success": "Rollar və kanallar uğurla sıfırlandı.",
+          "cancelled": "Sıfırlama əməliyyatı ləğv edildi.",
+          "yes": "bəli",
+          "no": "xeyr"
+        },
+        "status": {
+          "enabled": "Avto rol sistemi uğurla aktiv edildi.",
+          "disabled": "Avto rol sistemi uğurla bağlandı."
+        },
+        "message": {
+          "prompt": "Serverə girişdə veriləcək rol mesajını yazın. Ləğv etmək üçün **ləğv** yazın.",
+          "variables": "\n\n**İstifadə edə biləcəyin dəyişənlər**\n**{{user}}** - İstifadəçi adı\n**{{user.tag}}** - İstifadəçi etiketi\n**{{@user}}** - Etiket\n**{{guild}}** - Server adı\n**{{guild.members}}** - Üzv sayı\n**{{roles}}** - Veriləcək rollar",
+          "default": "\n\nDefault: ```\n{{default}}```{{current}}",
+          "current": "\nCari: ```\n{{message}}```",
+          "success": "Mesaj uğurla təyin edildi.",
+          "tooShort": "Mesajınız 15 simvoldan az ola bilməz.",
+          "invalid": "İstənilən məlumatlardan kənar bir şey yazdığınız üçün əməliyyat ləğv edildi.",
+          "cancelWord": "ləğv"
+        },
+        "embed": {
+          "enabled": "Avto rol giriş mesajı **embed** olaraq təyin edildi\nNümunə",
+          "disabled": "Avto rol giriş mesajı **normal** olaraq təyin edildi\nNümunə\n{{example}}"
+        }
+      }
+    },
+    "autoReply": {
+      "buttons": {
+        "create": "Yarat",
+        "list": "Siyahıla",
+        "edit": "Redaktə et",
+        "delete": "Sil"
+      },
+      "content": "Avto cavab menyusuna xoş gəldin!",
+      "timeout": "Vaxt Bitməsi",
+      "notYours": "Bu düymədən istifadə etmək üçün icazən yoxdur!",
+      "lastProcess": "Əvvəlki əməliyyat bitmədən yenisini başlada bilməzsən.",
+      "limitReached": "Hesabınızdakı avto cavab limiti dolduğu üçün yeni əlavə edə bilmirsiniz. {{count}}/{{limit}}",
+      "create": {
+        "prompt": "Yaratmaq istədiyin cavabı aşağıdakı nümunəyə görə mesaj kimi göndər\n\n**Nümunə**: ```salam::Əleyküm salam```",
+        "success": "Avtomatik cavabınız uğurla yaradıldı\n\n```{{trigger}} => {{reply}}```"
+      },
+      "list": {
+        "empty": "Avtomatik cavab tapılmadı!",
+        "title": "**Avtomatik cavab siyahısı**",
+        "item": "**#{{index}}**. Tetikləyici: `{{trigger}}` - Cavab: `{{reply}}` (<t:{{date}}:R>)",
+        "itemShort": "**#{{index}}**. Tetikləyici: `{{trigger}}` - Cavab: `{{reply}}`",
+        "itemEdit": "`#{{index}}::{{trigger}}::{{reply}}`"
+      },
+      "delete": {
+        "prompt": "Silmək istədiyin cavabın nömrəsini aşağıdakı nümunəyə görə mesaj kimi göndər\n\n**Nümunə**: ```#1```",
+        "success": "Avtomatik cavabınız uğurla silindi"
+      },
+      "edit": {
+        "prompt": "Redaktə etmək istədiyin cavabın nömrəsini aşağıdakı nümunəyə görə mesaj kimi göndər\n\n**Nümunə**: ```#1::salam::Əleyküm salam```",
+        "success": "Avtomatik cavabınız uğurla redaktə edildi"
+      },
+      "errors": {
+        "cancelled": "Əməliyyat ləğv edildi",
+        "timeout": "Vaxt bitməsi",
+        "wrong": "Zəhmət olmasa nümunədəki kimi bir cavab yazın",
+        "exist": "Bu cavab artıq mövcuddur",
+        "prefix": "Prefikslə başlayan bir cavab yarada bilməzsən",
+        "char1": "Tetikləyicilər yalnız **a-z, A-Z, 0-9, _, -** və **boşluq** simvollarından ibarət ola bilər",
+        "char2": "Cavablar yalnız **a-z, A-Z, 0-9, _, -, !, ?, ., \\, *, -, (, ), <, >, ', \", :, /, =** simvollarından ibarət ola bilər"
+      },
+      "cancelWord": "ləğv"
+    }
+  },
+  "user": {
+    "userInfo": {
+      "userNotFound": "İstifadəçi tapılmadı!",
+      "userNotFoundOnServer": "İstifadəçi bu serverdə tapılmadı!",
+      "tooManyRoles": "Çox sayda rol var.",
+      "noRoles": "Rol yoxdur.",
+      "desc": "**{{user}}** istifadəçisinin məlumatları aşağıda göstərilib.",
+      "fields": {
+        "name": "İstifadəçi ID",
+        "value": "{{userId}}",
+        "name2": "İstifadəçi Adı",
+        "value2": "{{userTag}}",
+        "name3": "Rollar ({{rolesCount}})",
+        "value3": "{{roles}}",
+        "name4": "Qoşulma Tarixi (Server)",
+        "value4": "{{joinDate}}",
+        "name5": "Qoşulma Tarixi (Discord)",
+        "value5": "{{discordJoinDate}}"
+      }
+    }
+  },
+  "moderation": {
+    "noPermission": "Bu komutu istifadə etmək üçün icazəniz yoxdur.",
+    "noReason": "Səbəb göstərilməyib",
+    "notInServer": "İstifadəçi serverdə tapılmadı.",
+    "warn": {
+      "noUser": "Xəbərdarlıq etmək üçün bir istifadəçi etiketləməlisiniz.",
+      "success": "Uğurla **{{user}}** xəbərdarlıq edildi. (Vaka #{{caseId}})"
+    },
+    "ban": {
+      "noUser": "Qadağan etmək üçün bir istifadəçi etiketləməlisiniz.",
+      "error": "İstifadəçi qadağan edilə bilmədi. İcazələrimi və ya rol iyerarxiyasını yoxlayın.",
+      "success": "Uğurla **{{user}}** qadağan edildi. (Vaka #{{caseId}})"
+    },
+    "kick": {
+      "noUser": "Atmaq üçün bir istifadəçi etiketləməlisiniz.",
+      "error": "İstifadəçi atıla bilmədi. İcazələrimi və ya rol iyerarxiyasını yoxlayın.",
+      "success": "Uğurla **{{user}}** serverdən atıldı. (Vaka #{{caseId}})"
+    },
+    "timeout": {
+      "noUser": "Susdurmaq üçün bir istifadəçi etiketləməlisiniz.",
+      "noDuration": "Zəhmət olmasa bir müddət göstərin (məsələn: 10m, 1h, 1d).",
+      "invalidDuration": "Zəhmət olmasa 10 saniyə ilə 28 gün arasında etibarlı bir müddət göstərin.",
+      "error": "İstifadəçi susdurula bilmədi. İcazələrimi və ya rol iyerarxiyasını yoxlayın.",
+      "success": "Uğurla **{{user}}**, {{duration}} müddətinə susduruldu. (Vaka #{{caseId}})"
+    },
+    "untimeout": {
+      "noUser": "Susdurmasını qaldırmaq üçün bir istifadəçi etiketləməlisiniz.",
+      "notTimedOut": "Bu istifadəçinin zatən bir susdurması yoxdur.",
+      "error": "İstifadəçinin susdurması qaldırıla bilmədi. İcazələrimi yoxlayın.",
+      "success": "Uğurla **{{user}}** adlı istifadəçinin susdurması qaldırıldı. (Vaka #{{caseId}})"
+    },
+    "unban": {
+      "noUser": "Qadağanı qaldırmaq üçün etibarlı bir istifadəçi ID-si göstərməlisiniz.",
+      "notBanned": "Bu istifadəçi qadağan edilməyib.",
+      "error": "İstifadəçinin qadağanı qaldırıla bilmədi. İcazələrimi yoxlayın.",
+      "success": "Uğurla **{{user}}** ID-li istifadəçinin qadağanı qaldırıldı. (Vaka #{{caseId}})"
+    },
+    "clear": {
+      "invalidAmount": "Təmizləmək üçün 1 ilə {{max}} arasında etibarlı bir rəqəm göstərin.",
+      "error": "Mesajlar təmizlənə bilmədi. İcazələrimi yoxlayın.",
+      "success": "Uğurla {{amount}} mesaj təmizləndi."
+    },
+    "cases": {
+      "noCases": "**{{user}}** adlı istifadəçinin bu serverdə heç bir moderasiya vakası yoxdur."
+    },
+    "massrole": {
+      "usage": "İstifadə: toplurol",
+      "noRole": "Etibarlı bir rol göstərin.",
+      "hierarchy": "Rol çox yüksəkdir.",
+      "empty": "Uyğun üzv yoxdur.",
+      "notOwner": "Bu paneli yalnız başladan moderator istifadə edə bilər.",
+      "busy": "Bu paneldə artıq bir əməliyyat gedir.",
+      "needRole": "Əvvəlcə menyudan rol seç.",
+      "badPick": "Bu rol istifadə oluna bilməz.",
+      "panelTitle": "Toplu rol paneli",
+      "pickDesc": "Aşağıdakı menyudan rol seç. Seçimdən sonra **Toplu Ver** / **Toplu Al** düymələri açılır.",
+      "panelDesc": "Rol seçildi. **Toplu Ver** / **Toplu Al** ilə başlat.",
+      "selectPlaceholder": "Rol seç…",
+      "btnGive": "Toplu Ver",
+      "btnTake": "Toplu Al",
+      "btnPause": "Dayandır",
+      "btnResume": "Davam",
+      "btnCancel": "Ləğv et",
+      "footer": "Yalnız paneli açan moderator menyu / düymələrdən istifadə edə bilər."
+    }
+  }
+}

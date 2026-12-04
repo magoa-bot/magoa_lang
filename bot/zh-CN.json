@@ -1,0 +1,693 @@
+{
+  "translate": {
+    "translators": [
+      "seind#3011"
+    ],
+    "lang": "中文",
+    "missing": "缺少翻译：{{str}}"
+  },
+  "global": {
+    "shardNotReady": "分片仍在启动中，请稍候。"
+  },
+  "blacklist": {
+    "user": "你已被列入黑名单，无法使用命令。\n原因：```\n{{reason}}```\n处理人员：**{{staff}}**\n截止：**{{until}}**",
+    "guild": "此服务器已被列入黑名单，命令已停用。\n原因：```\n{{reason}}```\n处理人员：**{{staff}}**\n截止：**{{until}}**",
+    "permanent": "永久"
+  },
+  "cooldown": {
+    "message": "请等待 `{{left}}` 秒后再使用此命令。"
+  },
+  "perms": {
+    "userPerms": "你需要 `{{userPerm}}` 权限才能使用此命令。",
+    "botPerms": "我需要 `{{botPerm}}` 权限才能执行此命令。",
+    "missingSend": {
+      "channel": "我无法在 {{channel}} 发送消息。\n请授予我 **发送消息** 权限。\n触发者：{{user}}",
+      "dmUser": "我无法在 **{{guild}}** 的 {{channel}} 回复（缺少权限）。\n请让管理员在该频道授予我 **发送消息** 权限。",
+      "dmAdmin": "我无法在 **{{guild}}** 发送消息。\n频道：{{channel}}\n用户：{{user}}\n请在该频道为机器人授予 **发送消息**（如有需要还有 **查看频道**）权限。"
+    }
+  },
+  "voteRequired": {
+    "message": "你需要投票才能使用此命令。\n在[这里]({{voteUrl}})投票。"
+  },
+  "botMentioned": {
+    "embed": {
+      "description": "前缀：`{{prefix}}`\n帮助菜单：`{{prefix}}help`",
+      "fields": {
+        "name": "链接",
+        "value": "邀请、支持、投票等都在下方按钮中。"
+      }
+    },
+    "buttons": [
+      {
+        "style": "Link",
+        "name": "Invite",
+        "emoji": "🤖"
+      },
+      {
+        "style": "Link",
+        "name": "Support Server",
+        "tracked": "support",
+        "emoji": "📣"
+      },
+      {
+        "style": "Link",
+        "name": "Vote",
+        "tracked": "vote",
+        "emoji": "🎉"
+      },
+      {
+        "style": "Link",
+        "name": "Website",
+        "emoji": "🌐"
+      },
+      {
+        "style": "Link",
+        "name": "Documentation",
+        "emoji": "📚"
+      }
+    ]
+  },
+  "secondsToTime": {
+    "seconds": "秒",
+    "minutes": "分",
+    "hours": "时",
+    "days": "天",
+    "weeks": "周",
+    "months": "月",
+    "years": "年"
+  },
+  "context": {
+    "message": {
+      "messageId": {
+        "message": "消息 ID：{{messageId}}"
+      }
+    },
+    "user": {
+      "user": {
+        "message": "用户 ID：{{user}}"
+      }
+    }
+  },
+  "messageCreate": {
+    "rules": {
+      "rules": "点击 **接受** 即表示你确认已 **阅读、理解并接受规则和隐私政策**。\n\n规则：[规则]({{rulesPage}})\n隐私政策：[隐私]({{privacyPage}})\n",
+      "author": "规则和隐私政策",
+      "footer": "目前已有 {{rulesAccepted}} 人接受。",
+      "footerAccepted": "包括你在内，目前已有 {{rulesAccepted}} 人接受。",
+      "deadline": "\n剩余接受时间：<t:{{expiresAt}}:R>",
+      "button": {
+        "accept": "接受",
+        "expired": "已超时"
+      }
+    },
+    "onlyPre": {
+      "message": "此命令需要高级版。使用 `{{prefix}}premium market` 查看详情。"
+    },
+    "underDev": "此命令尚未完成，请稍后再试。",
+    "onlyDev": "只有开发者可以使用此命令。",
+    "onlyOwner": "只有服务器所有者可以使用此命令。",
+    "commandBlocked": "此频道已禁用命令。",
+    "commandDisabled": "管理员已禁用此命令。",
+    "devError": "⚠️ **开发错误** — 命令执行失败："
+  },
+  "interactionCreate": {
+    "rules": {
+      "accepted": "✅ **你已接受规则和隐私政策。**\n正在处理你的命令…",
+      "acceptedFooter": "现在你可以使用机器人命令了。",
+      "expired": "此接受按钮已过期，请重新执行命令。",
+      "button": {
+        "accept": "已接受规则",
+        "notYours": "这不是你的按钮。"
+      }
+    },
+    "realInfo": {
+      "name": "名字",
+      "surname": "姓氏",
+      "email": "电子邮箱",
+      "phone": "电话号码（例如 5xxxxxxxxx）",
+      "title": "填写你的真实信息",
+      "invalid": {
+        "email": "该电子邮箱无效。",
+        "phone": "该电话号码无效。"
+      },
+      "success": "你的信息已保存。",
+      "notYours": "这不是你的按钮。"
+    }
+  },
+  "bot": {
+    "help": {
+      "desc": "欢迎使用 **{{botName}}** 帮助菜单！\n为获得最佳效果，请将机器人的角色移到其他角色之上。",
+      "footer": "打开一个分类，然后点击右侧的 **信息** 查看详情。",
+      "footerHome": "点击右侧的 **浏览** 打开命令列表。",
+      "footerLinks": "-# [网页面板](https://dev.magoa.com.tr) | [反馈](https://dev.magoa.com.tr/feedback) | [支持服务器](https://discord.gg/magoa)",
+      "notFound": "该命令不存在。",
+      "categoryNotFound": "该分类不存在。",
+      "info": {
+        "desc": "关于 `{{prefix}}{{commandName}}`",
+        "commandDesc": "说明",
+        "usage": "用法",
+        "perms": "所需权限",
+        "permsUser": "用户：{{perms}}",
+        "permsBot": "机器人：{{perms}}",
+        "cooldown": "冷却时间",
+        "cooldownValue": "**{{time}}** 秒",
+        "aliases": "别名",
+        "category": "分类",
+        "onlyPre": "仅限高级版",
+        "onlyOwner": "仅限服务器所有者",
+        "onlyDev": "仅限开发者",
+        "underDev": "开发中",
+        "helpDisabled": "不在帮助中显示",
+        "notAvaliable": "无",
+        "footer": "[] = 必填 · <> = 可选",
+        "flagsTitle": "限制",
+        "yes": "是",
+        "no": "否"
+      },
+      "category": "**{{categoryName}}** 分类",
+      "contextMenu": "**上下文** 菜单",
+      "contextButton": "上下文",
+      "contextItem": "右键菜单命令",
+      "buttonsHint": "📂 点击右侧的 **浏览**。",
+      "more": "+**{{count}}** 个命令 — 点击右侧的 **浏览**。",
+      "openHint": "点击右侧的 **浏览**。",
+      "openButton": "打开",
+      "browseButton": "浏览",
+      "infoButton": "信息",
+      "footerCategory": "ℹ 点击右侧的 **信息** 查看详情。",
+      "notYours": "这不是你的按钮。",
+      "renderFail": "无法加载帮助菜单，请重试。",
+      "nav": {
+        "home": "菜单",
+        "back": "返回",
+        "prev": "上一页",
+        "next": "下一页",
+        "page": "{{page}}/{{pages}}",
+        "pageFooter": "第 {{page}}/{{pages}} 页",
+        "feedback": "反馈"
+      }
+    },
+    "feedback": {
+      "desc": "向开发者发送反馈或建议。",
+      "usage": "{{prefix}}feedback",
+      "btnLabel": "发送反馈",
+      "modalTitle": "反馈",
+      "inputLabel": "你的反馈 / 建议",
+      "inputPlaceholder": "你在想什么？请写清楚…",
+      "success": "✅ 谢谢！你的反馈已发送给开发者。",
+      "error": "❌ 无法发送反馈，请稍后再试。"
+    },
+    "stats": {
+      "title": "统计",
+      "guilds": "服务器",
+      "users": "用户",
+      "channels": "频道",
+      "commands": "命令",
+      "contexts": "上下文",
+      "uptime": "运行时间",
+      "ping": "延迟",
+      "memory": "内存",
+      "tousend": "k",
+      "statsL": [
+        8,
+        12,
+        8,
+        12
+      ],
+      "totalCommandUsage": "命令总用量",
+      "guildCommandUsage": "服务器命令用量"
+    },
+    "ping": {
+      "message": "⚡ Pong！",
+      "messageEdit": "⚡ Pong！消息：{{ping}}ms，API：{{api}}ms"
+    },
+    "vote": {
+      "message": "在[这里]({{voteUrl}})投票。"
+    },
+    "streak": {
+      "title": "投票连续记录",
+      "desc": "**连续投票 30 天**，你的账号即可获得 **1 个月 PRO**。\n投票：[点击这里]({{voteUrl}})",
+      "currentName": "连续天数",
+      "currentValue": "**{{streak}}** / {{target}} 天",
+      "remainingName": "剩余",
+      "remainingValue": "**{{remaining}}** 天",
+      "remainingTodayDone": "你今天已经投过票 · 还剩 **{{remaining}}** 天",
+      "rewardName": "奖励",
+      "rewardValue": "连续 30 天 → **1 个月 PRO**",
+      "totalName": "总投票数",
+      "totalValue": "**{{total}}**",
+      "lastName": "上次投票",
+      "neverVoted": "尚无投票记录。",
+      "lastVoted": "{{when}}",
+      "proName": "你的 PRO",
+      "proActive": "已激活 · {{until}} 到期",
+      "proActiveUnknown": "已激活",
+      "footer": "`-streak` · 每个自然日（UTC）可投票一次"
+    },
+    "invite": {
+      "message": "邀请链接：[点击]({{invite}})"
+    },
+    "support": {
+      "message": "支持服务器：{{support}}"
+    },
+    "features": {
+      "title": "Mágoa 方案",
+      "desc": "PRO 属于 **个人**，服务器高级版绑定到 **你选择的服务器**，自定义机器人是 **你自己的机器人**。",
+      "proName": "PRO（个人）",
+      "proValue": "• 投票获得 **2 倍 MAG**\n• 游戏获得 **1.5 倍 MAG**\n• 命令冷却时间缩短 **50%**\n• **无需投票**（个人）\n• **连续投票 30 天** → 1 个月 PRO（`-streak`）\n• 绑定到你的账号（而非服务器）",
+      "premiumName": "服务器高级版",
+      "premiumValue": "• 高级服务器管理\n• 更高上限（**50** 条自动回复、**8** 个自动角色、**15** 条定时消息）\n• 命令冷却时间缩短 **50%**\n• 无需投票\n• 7 天内全额退款",
+      "customName": "自定义机器人",
+      "customValue": "• 个性化自定义机器人（名称、头像、状态）\n• 解锁全部功能\n• 包含高级版功能\n• 可在 15 个服务器使用\n• 目标在线率 99.9%\n• 7 天内全额退款",
+      "buyName": "购买",
+      "buyValue": "[高级版页面]({{url}})",
+      "footer": "详情和价格请见网站"
+    },
+    "shard": {
+      "title": "分片信息",
+      "shardTitle": "ID  延迟   服务器  用户",
+      "shardDesc": "此服务器位于分片 ID {{shardId}}。",
+      "shardL": [
+        3,
+        6,
+        7
+      ],
+      "tousend": "k",
+      "linkTtitle": "分片链接"
+    }
+  },
+  "premium": {
+    "desc": "你的高级版状态。",
+    "you": "你",
+    "youValue": "**状态：** {{status}}\n**等级：** {{level}}\n**到期：** {{expire}}\n**席位：** {{seats}}",
+    "perks": "此等级",
+    "perksValue": "冷却时间缩短 **{{cooldown}}%**。投票 MAG **x{{vote}}**，游戏 MAG **x{{game}}**。",
+    "perksNone": "没有有效的高级版。",
+    "server": "此服务器",
+    "serverValue": "**状态：** {{status}}\n**等级：** {{level}}\n**到期：** {{expire}}\n**席位：** {{owner}}",
+    "active": "开启",
+    "inactive": "关闭",
+    "none": "无",
+    "yours": "你的",
+    "assigned": "已分配",
+    "gift": "赠送期",
+    "seatsUsed": "{{used}}/{{total}}",
+    "seatsTotal": "{{total}}"
+  },
+  "settings": {
+    "language": {
+      "select": "选择一种语言。",
+      "desc": "当前语言：{{lang}}\n从菜单中选择以更改。",
+      "warning": "更改语言后，机器人只会使用该语言回复——包括命令名称。例如：土耳其语为 `yardım`，英语为 `help`。",
+      "timeHasPassed": "已过 15 秒，语言选择已取消。",
+      "notYours": "这不是你的菜单。",
+      "success": "语言已设置为 {{lang}}。"
+    },
+    "prefix": {
+      "noArgs": "前缀：{{prefix}}",
+      "tooLong": "前缀太长。（最多 5 个字符）",
+      "same": "前缀已经是 `{{prefix}}`。",
+      "success": "前缀已设置为 `{{prefix}}`。"
+    },
+    "autoRole": {
+      "buttons": {
+        "theGivenToBeRole": "加入角色",
+        "theGivenToBeBotRole": "机器人角色",
+        "logChannel": "日志频道",
+        "message": "消息",
+        "embed": "嵌入",
+        "status": "状态",
+        "settings": "设置",
+        "resetSettings": "重置设置"
+      },
+      "content": "自动角色设置。使用下方按钮配置此系统。",
+      "timeout": "已过 120 秒，自动角色菜单已关闭。",
+      "event_add": {
+        "notYours": "这不是你的按钮。",
+        "lastProcess": "请先完成当前操作再开始新的操作。",
+        "cencel": "已取消。（用户请求）",
+        "timeHasPassed": "已取消。（超时）",
+        "notSetRoles": "请先设置加入角色。",
+        "selectRole": {
+          "desc": "选择成员加入时给予的角色。{{premium}}\n要取消，请删除此消息。\n要清除角色，请点击 **重置**。",
+          "premiumMessage": "\n**提示：** 高级版等级 {{premiumLevel}} 最多可选择 {{premiumRoleLimit}} 个角色。",
+          "discordManagedRoles": "不能将 Discord 托管的角色用作自动角色。",
+          "boostRoles": "不能将加成角色用作自动角色。",
+          "botRoles": "不能将机器人角色用作自动角色。",
+          "success": "加入角色已设置为 **{{roles}}**。",
+          "invalid": "无效的角色，请重试。",
+          "placeholder": "选择要给予的角色。",
+          "reset": "重置"
+        },
+        "settings": {
+          "content": "**自动角色设置**\n\n",
+          "content2": "**要给予的角色**\n{{roles}}\n",
+          "content3": "**日志频道**\n{{logChannel}}\n",
+          "content4": "**消息**\n```{{message}}```\n",
+          "content5": "**嵌入**\n{{embed}}\n",
+          "content6": "**状态**\n{{status}}\n",
+          "content7": "**要给予的机器人角色**\n{{roles}}\n",
+          "active": "已启用",
+          "inactive": "未启用",
+          "yes": "是",
+          "no": "否",
+          "notSet": "未设置",
+          "notSettings": "尚未设置自动角色。"
+        },
+        "logChannel": {
+          "desc": "选择用于自动角色日志消息的频道。\n输入 **取消** 中止，或输入 **移除** 清除现有频道。",
+          "onlyText": "只有文字频道可以用作日志频道。",
+          "success": "日志频道已设置为 {{channel}}。",
+          "removed": "日志频道已移除。",
+          "invalid": "无效的频道，请重试。",
+          "placeholder": "选择一个频道。"
+        },
+        "reset": {
+          "confirm": "要重置所有自动角色设置吗？输入 **是** 确认，或输入 **否** 取消。",
+          "success": "角色和频道已重置。",
+          "cancelled": "重置已取消。",
+          "yes": "是",
+          "no": "否"
+        },
+        "status": {
+          "enabled": "自动角色已启用。",
+          "disabled": "自动角色已停用。"
+        },
+        "message": {
+          "prompt": "写下加入消息。输入 **取消** 中止。",
+          "variables": "\n\n**可用变量**\n**{{user}}** — 用户名\n**{{user.tag}}** — 用户标签\n**{{@user}}** — 提及\n**{{guild}}** — 服务器名称\n**{{guild.members}}** — 成员数量\n**{{roles}}** — 要给予的角色",
+          "default": "\n\n默认：```\n{{default}}```{{current}}",
+          "current": "\n当前：```\n{{message}}```",
+          "success": "消息已保存。",
+          "tooShort": "消息至少需要 15 个字符。",
+          "invalid": "意外的输入，操作已取消。",
+          "cancelWord": "取消"
+        },
+        "embed": {
+          "enabled": "加入消息已设为 **嵌入** 模式。\n示例",
+          "disabled": "加入消息已设为 **普通** 模式。\n示例\n{{example}}"
+        }
+      }
+    },
+    "autoReply": {
+      "buttons": {
+        "create": "创建",
+        "list": "列表",
+        "edit": "编辑",
+        "delete": "删除"
+      },
+      "content": "自动回复菜单",
+      "timeout": "已超时",
+      "notYours": "你不能使用此按钮。",
+      "lastProcess": "请先完成当前操作再开始新的操作。",
+      "limitReached": "你的自动回复数量已达上限。{{count}}/{{limit}}",
+      "create": {
+        "prompt": "请按以下格式发送回复：\n\n**示例：** ```hi::Hello there```",
+        "success": "自动回复已创建。\n\n```{{trigger}} => {{reply}}```"
+      },
+      "list": {
+        "empty": "还没有自动回复。",
+        "title": "**自动回复列表**",
+        "item": "**#{{index}}**. 触发词：`{{trigger}}` — 回复：`{{reply}}`（<t:{{date}}:R>）",
+        "itemShort": "**#{{index}}**. 触发词：`{{trigger}}` — 回复：`{{reply}}`",
+        "itemEdit": "`#{{index}}::{{trigger}}::{{reply}}`"
+      },
+      "delete": {
+        "prompt": "发送要删除的回复编号：\n\n**示例：** ```#1```",
+        "success": "自动回复已删除。"
+      },
+      "edit": {
+        "prompt": "请按以下格式发送要编辑的回复：\n\n**示例：** ```#1::hi::Hello there```",
+        "success": "自动回复已更新。"
+      },
+      "errors": {
+        "cancelled": "已取消",
+        "timeout": "已超时",
+        "wrong": "请按照示例格式输入",
+        "exist": "该回复已存在",
+        "prefix": "触发词不能以机器人前缀开头",
+        "char1": "触发词只能包含 **a-z、A-Z、0-9、_、-** 和 **空格**",
+        "char2": "回复只能包含 **a-z, A-Z, 0-9, _, -, !, ?, ., \\, *, -, (, ), <, >, ', \", :, /, =**"
+      },
+      "cancelWord": "取消"
+    }
+  },
+  "user": {
+    "userInfo": {
+      "userNotFound": "未找到用户。",
+      "userNotFoundOnServer": "该用户不在此服务器。",
+      "tooManyRoles": "角色太多。",
+      "noRoles": "没有角色。",
+      "desc": "**{{user}}** 的信息：",
+      "fields": {
+        "name": "用户 ID",
+        "value": "{{userId}}",
+        "name2": "用户名",
+        "value2": "{{userTag}}",
+        "name3": "角色（{{rolesCount}}）",
+        "value3": "{{roles}}",
+        "name4": "加入时间（服务器）",
+        "value4": "{{joinDate}}",
+        "name5": "加入时间（Discord）",
+        "value5": "{{discordJoinDate}}"
+      }
+    }
+  },
+  "moderation": {
+    "noPermission": "你没有权限使用此命令。",
+    "noReason": "未提供原因",
+    "notInServer": "该用户不在服务器中。",
+    "warn": {
+      "noUser": "请提及要警告的用户。",
+      "success": "已警告 **{{user}}**。（案例 #{{caseId}}）"
+    },
+    "ban": {
+      "noUser": "请提及要封禁的用户。",
+      "error": "无法封禁该用户。请检查我的权限或角色层级。",
+      "success": "已封禁 **{{user}}**。（案例 #{{caseId}}）",
+      "tempSuccess": "已临时封禁 **{{user}}** **{{duration}}**。结束时间：{{until}}。（案例 #{{caseId}}）"
+    },
+    "kick": {
+      "noUser": "请提及要踢出的用户。",
+      "error": "无法踢出该用户。请检查我的权限或角色层级。",
+      "success": "已踢出 **{{user}}**。（案例 #{{caseId}}）"
+    },
+    "timeout": {
+      "noUser": "请提及要禁言的用户。",
+      "noDuration": "请指定时长（例如 10m、1h、1d）。",
+      "invalidDuration": "时长必须在 10 秒到 28 天之间。",
+      "error": "无法禁言该用户。请检查我的权限或角色层级。",
+      "success": "已禁言 **{{user}}** **{{duration}}**。结束时间：{{until}}。（案例 #{{caseId}}）",
+      "roleOnly": "只添加了禁言角色；Discord 超时失败。",
+      "roleFailed": "无法添加禁言角色——我的角色必须高于它。",
+      "noMuteRole": "尚未选择禁言角色。请在 面板 → 管理 中选择，或将禁言方式设为超时。"
+    },
+    "untimeout": {
+      "noUser": "请提及要解除禁言的用户。",
+      "notTimedOut": "该用户未被禁言。",
+      "error": "无法解除该用户的禁言。请检查我的权限。",
+      "success": "已解除 **{{user}}** 的禁言。（案例 #{{caseId}}）"
+    },
+    "unban": {
+      "noUser": "请提供有效的用户 ID 以解除封禁。",
+      "notBanned": "该用户未被封禁。",
+      "error": "无法解除该用户的封禁。请检查我的权限。",
+      "success": "已解除用户 ID **{{user}}** 的封禁。（案例 #{{caseId}}）"
+    },
+    "clear": {
+      "invalidAmount": "请提供 1 到 {{max}} 之间的数字。",
+      "error": "无法清除消息。请检查我的权限。",
+      "success": "已清除 {{amount}} 条消息。"
+    },
+    "dm": {
+      "warn": "你在 **{{guild}}** 受到了警告。\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "ban": "你已被 **{{guild}}** 封禁。\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "tempban": "你已被 **{{guild}}** 临时封禁 **{{duration}}**。\n**结束：** {{until}}\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "kick": "你已被踢出 **{{guild}}**。\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "timeout": "你在 **{{guild}}** 被禁言 **{{duration}}**。\n**结束：** {{until}}\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "untimeout": "你在 **{{guild}}** 的禁言已解除。\n**原因：** {{reason}}\n**案例：** #{{caseId}}",
+      "unban": "你在 **{{guild}}** 的封禁已解除。\n**原因：** {{reason}}\n**案例：** #{{caseId}}"
+    },
+    "log": {
+      "caseTitle": "案例 #{{caseId}} | {{action}}",
+      "actions": {
+        "warn": "警告",
+        "ban": "封禁",
+        "tempban": "临时封禁",
+        "kick": "踢出",
+        "mute": "禁言",
+        "unmute": "解除禁言",
+        "unban": "解除封禁",
+        "clear": "清除",
+        "temprole": "临时角色",
+        "slowmode": "慢速模式",
+        "nick": "昵称",
+        "nickclean": "清理昵称",
+        "massrole": "批量角色"
+      },
+      "user": "用户",
+      "userId": "用户 ID",
+      "moderator": "管理员",
+      "duration": "时长",
+      "until": "截止",
+      "mode": "模式",
+      "applied": "已应用",
+      "reason": "原因",
+      "channel": "频道",
+      "seconds": "秒",
+      "role": "角色",
+      "nick": "昵称",
+      "messagesCleared": "已清除消息",
+      "modes": {
+        "timeout": "超时",
+        "role": "禁言角色",
+        "both": "超时 + 禁言角色"
+      },
+      "appliedTimeout": "超时",
+      "appliedMuteRole": "禁言角色"
+    },
+    "cases": {
+      "noCases": "**{{user}}** 在此服务器没有管理案例。",
+      "title": "案例 — {{user}}",
+      "footer": "共 {{total}} 个案例",
+      "more": "显示 {{shown}} / {{total}}",
+      "error": "无法加载案例。",
+      "types": {
+        "warn": "警告",
+        "ban": "封禁",
+        "tempban": "临时封禁",
+        "kick": "踢出",
+        "timeout": "超时",
+        "untimeout": "解除超时",
+        "unban": "解除封禁",
+        "temprole": "临时角色"
+      }
+    },
+    "slowmode": {
+      "usage": "用法：slowmode <时长|0> [#频道]",
+      "invalid": "无效的时长（0–21600 秒）。",
+      "success": "{{channel}} 慢速模式 **{{seconds}}** 秒。",
+      "error": "无法设置慢速模式。"
+    },
+    "temprole": {
+      "noUser": "请指定一名成员。",
+      "noRole": "请指定一个角色。",
+      "noDuration": "请指定时长（例如 10m、1h）。",
+      "hierarchy": "该角色层级太高。",
+      "success": "已给予 **{{user}}** **{{role}}** 角色，时长 {{duration}}。（#{{caseId}}）",
+      "error": "无法添加该角色。"
+    },
+    "massrole": {
+      "usage": "用法：massrole",
+      "noRole": "请指定一个有效的角色。",
+      "hierarchy": "该角色层级太高。",
+      "empty": "没有符合条件的成员。",
+      "notOwner": "只有打开此面板的管理员可以使用。",
+      "busy": "此面板已有任务正在运行。",
+      "needRole": "请先从菜单中选择一个角色。",
+      "badPick": "无法使用该角色（托管角色、@everyone 或高于机器人）。",
+      "cannotPause": "没有可暂停的任务。",
+      "cannotResume": "没有可继续的任务。",
+      "cannotCancel": "没有可取消的任务。",
+      "panelTitle": "批量角色面板",
+      "pickDesc": "在下方选择一个角色，随后会出现 **批量给予** / **批量移除**。",
+      "panelDesc": "已选择角色。使用 **批量给予** / **批量移除** 开始；可暂停、继续或取消。",
+      "selectPlaceholder": "选择一个角色…",
+      "etaGiveLabel": "预计（给予）",
+      "etaTakeLabel": "预计（移除）",
+      "etaPreviewLine": "**{{label}}：** 约 **{{dur}}**",
+      "etaRunningLine": "**预计剩余：** 约 **{{dur}}**",
+      "etaPaused": "**预计剩余：** 已暂停",
+      "elapsedLine": "**已用时：** {{elapsed}}",
+      "endedAtLine": "**完成于：** {{abs}}",
+      "etaHint": "_速度：每 {{batch}} 名成员间隔约 {{sec}} 秒（估算）。_",
+      "progressLine": "**进度：** **{{done}}** / **{{total}}**（{{pct}}%）",
+      "resultsLine": "成功：**{{ok}}** · 失败：**{{fail}}**",
+      "targetsLine": "**目标：** 给予 **{{give}}** · 移除 **{{take}}**",
+      "fieldRole": "角色",
+      "fieldBots": "机器人",
+      "fieldStatus": "状态",
+      "fieldLast": "最后处理的成员",
+      "botsOn": "包括",
+      "botsOff": "排除",
+      "timeLine": "已用时：**{{elapsed}}** · 预计约 **{{eta}}**",
+      "fieldTargets": "目标",
+      "fieldProgress": "进度",
+      "fieldResults": "结果",
+      "fieldTime": "时间",
+      "statusIdle": "空闲",
+      "statusPicking": "选择角色",
+      "statusGiving": "正在给予",
+      "statusTaking": "正在移除",
+      "statusPaused": "已暂停",
+      "statusDone": "已完成",
+      "statusCancelled": "已取消",
+      "btnGive": "批量给予",
+      "btnTake": "批量移除",
+      "btnBotsOn": "机器人：开",
+      "btnBotsOff": "机器人：关",
+      "btnPause": "暂停",
+      "btnResume": "继续",
+      "btnCancel": "取消",
+      "footer": "只有打开此面板的管理员可以使用菜单 / 按钮。",
+      "done": "**{{role}}** 已完成 — 成功：{{ok}}，失败：{{fail}}。"
+    },
+    "move": {
+      "noUser": "请指定一名成员。",
+      "notInVoice": "该成员不在语音频道中。",
+      "noChannel": "请指定一个语音频道（ID、名称或 #频道），或先加入一个。",
+      "success": "**{{user}}** → {{channel}}",
+      "error": "无法移动。"
+    },
+    "voiceMove": {
+      "noUser": "请指定一名成员。",
+      "self": "你不能对自己使用此命令。",
+      "sameUsers": "请指定两名不同的成员。",
+      "youNotInVoice": "请先加入一个语音频道。",
+      "targetNotInVoice": "**{{user}}** 不在语音频道中。",
+      "destUserNotInVoice": "**{{user}}** 不在语音频道中（目标）。",
+      "alreadyHere": "**{{user}}** 已经在你的频道中。",
+      "alreadyThere": "你已经在该频道中。",
+      "noChannel": "未找到目标语音频道。",
+      "notInVoice": "要移动的成员不在语音频道中。",
+      "success": "**{{user}}** → {{channel}}",
+      "cekSuccessToUser": "**{{user}}** → {{channel}} ({{to}})",
+      "error": "无法移动。",
+      "cekRequestTitle": "语音拉取请求",
+      "gitRequestTitle": "语音加入请求",
+      "cekRequestDesc": "**{{user}}** 想把你 **拉到** {{channel}}。接受吗？",
+      "gitRequestDesc": "**{{user}}** 想 **加入** {{channel}}。接受吗？",
+      "requestFooter": "只有被提及的成员可以回应 · 2 分钟",
+      "requestExpired": "请求已过期",
+      "requestGone": "此请求已失效。",
+      "requestNotYours": "只有被提及的成员可以回应。",
+      "requestRejected": "**{{user}}** 拒绝了请求。",
+      "requestAccepted": "**{{user}}** → {{channel}}（已接受）",
+      "btnAccept": "接受",
+      "btnReject": "拒绝"
+    },
+    "nick": {
+      "usage": "用法：nick [@用户] <新昵称|reset>",
+      "success": "**{{user}}** 的昵称：**{{nick}}**",
+      "error": "无法设置昵称。"
+    },
+    "nickclean": {
+      "prompt": "**批量清理昵称**\n按规则清理成员昵称。\n• **a-Z 0-9**：字母 / 数字 / 空格\n• **自定义**：要移除字符的正则表达式",
+      "btnAlnum": "a-Z 0-9",
+      "btnCustom": "自定义",
+      "btnCancel": "取消",
+      "modalTitle": "自定义昵称清理",
+      "modalPattern": "移除用正则表达式"
+    }
+  },
+  "serverTag": {
+    "logGiveTitle": "已佩戴服务器标签",
+    "logTakeTitle": "已移除服务器标签",
+    "logGive": "{{user}} 因佩戴服务器标签获得了 {{role}}。",
+    "logTake": "由于服务器标签已关闭，{{user}} 的 {{role}} 已被移除。",
+    "logTag": "标签",
+    "logRole": "角色",
+    "logSyncTitle": "服务器标签已同步",
+    "logSync": "同步完成。{{added}} 名成员获得了角色，{{removed}} 名成员被移除了角色。"
+  }
+}

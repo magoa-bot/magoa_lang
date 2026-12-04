@@ -1,0 +1,688 @@
+{
+  "translate": {
+    "translators": [
+      "tB#3520"
+    ],
+    "lang": "Türkçe",
+    "missing": "Çeviri bulunamadı: {{str}}"
+  },
+  "global": {
+    "shardNotReady": "Shard’lar henüz ayağa kalkıyor, biraz bekle."
+  },
+  "blacklist": {
+    "user": "Kara listedesin; komut kullanamazsın.\nSebep: ```\n{{reason}}```\nYetkili: **{{staff}}**\nSüre: **{{until}}**",
+    "guild": "Bu sunucu kara listede; komut kullanılamaz.\nSebep: ```\n{{reason}}```\nYetkili: **{{staff}}**\nSüre: **{{until}}**",
+    "permanent": "Kalıcı"
+  },
+  "cooldown": {
+    "message": "Bu komutu tekrar kullanmak için `{{left}}` saniye bekle."
+  },
+  "perms": {
+    "userPerms": "Bu komut için `{{userPerm}}` yetkisine ihtiyacın var.",
+    "botPerms": "Bu komutu çalıştırmam için `{{botPerm}}` yetkisine ihtiyacım var.",
+    "missingSend": {
+      "channel": "Bu kanalda mesaj gönderemiyorum: {{channel}}.\nLütfen bota **Mesaj Gönder** yetkisi ver.\nTetikleyen: {{user}}",
+      "dmUser": "**{{guild}}** sunucusunda {{channel}} kanalına yanıt veremedim (yetkim yok).\nYöneticilerden o kanalda bota **Mesaj Gönder** vermelerini iste.",
+      "dmAdmin": "**{{guild}}** sunucusunda mesaj gönderemiyorum.\nKanal: {{channel}}\nKullanıcı: {{user}}\nLütfen o kanalda bota **Mesaj Gönder** (gerekirse **Kanalları Görüntüle**) verin."
+    }
+  },
+  "voteRequired": {
+    "message": "Bu komut için oy vermen gerekiyor.\nOy vermek için [buraya]({{voteUrl}}) tıkla."
+  },
+  "botMentioned": {
+    "embed": {
+      "description": "Prefix: `{{prefix}}`\nYardım menüsü: `{{prefix}}yardım`",
+      "fields": {
+        "name": "Bağlantılar",
+        "value": "Davet, destek, oy ve diğer linkler aşağıdaki butonlarda."
+      }
+    },
+    "buttons": [
+      {
+        "style": "Link",
+        "name": "Davet Et",
+        "emoji": "🤖"
+      },
+      {
+        "style": "Link",
+        "name": "Destek Sunucusu",
+        "tracked": "support",
+        "emoji": "📣"
+      },
+      {
+        "style": "Link",
+        "name": "Oy Ver",
+        "tracked": "vote",
+        "emoji": "🎉"
+      },
+      {
+        "style": "Link",
+        "name": "Web Sitesi",
+        "emoji": "🌐"
+      },
+      {
+        "style": "Link",
+        "name": "Dokümantasyon",
+        "emoji": "📚"
+      }
+    ]
+  },
+  "secondsToTime": {
+    "seconds": "s",
+    "minutes": "d",
+    "hours": "sa",
+    "days": "g",
+    "weeks": "h",
+    "months": "a",
+    "years": "y"
+  },
+  "context": {
+    "message": {
+      "messageId": {
+        "message": "Mesaj ID: {{messageId}}"
+      }
+    },
+    "user": {
+      "user": {
+        "message": "Kullanıcı ID: {{user}}"
+      }
+    }
+  },
+  "messageCreate": {
+    "rules": {
+      "rules": "**Kabul Et**’e bastığın anda kuralları ve gizlilik politikasını **okumuş, anlamış ve kabul etmiş** sayılırsın.\n\nKurallar: [Kurallar]({{rulesPage}})\nGizlilik politikası: [Gizlilik]({{privacyPage}})\n",
+      "author": "Kurallar ve gizlilik politikası",
+      "footer": "Bugüne kadar {{rulesAccepted}} kişi kabul etti.",
+      "footerAccepted": "Seninle birlikte toplam {{rulesAccepted}} kişi kabul etti.",
+      "deadline": "\nOnay için kalan süre: <t:{{expiresAt}}:R>",
+      "button": {
+        "accept": "Kabul Et",
+        "expired": "Süre doldu"
+      }
+    },
+    "onlyPre": {
+      "message": "Bu komut premium gerektiriyor. Premium için `{{prefix}}premium market` kullanabilirsin."
+    },
+    "underDev": "Bu komut henüz hazır değil. Biraz sonra tekrar dene.",
+    "onlyDev": "Bu komutu yalnızca geliştiriciler kullanabilir.",
+    "onlyOwner": "Bu komutu yalnızca sunucu sahibi kullanabilir.",
+    "commandBlocked": "Bu kanalda komut kullanımı kapalı.",
+    "commandDisabled": "Bu komut bir yetkili tarafından kapatıldı.",
+    "devError": "⚠️ **Dev hata** — komut çalışırken bir sorun oluştu:"
+  },
+  "interactionCreate": {
+    "rules": {
+      "accepted": "✅ **Kuralları ve gizlilik politikasını kabul ettin.**\nKomutun işleniyor…",
+      "acceptedFooter": "Artık bot komutlarını kullanabilirsin.",
+      "expired": "Bu onay butonunun süresi doldu. Komutu yeniden yaz.",
+      "button": {
+        "accept": "Kuralları kabul ettin",
+        "notYours": "Bu buton sana ait değil."
+      }
+    },
+    "realInfo": {
+      "name": "Adın",
+      "surname": "Soyadın",
+      "email": "E-posta adresin",
+      "phone": "Telefon numaran (örnek: 5xxxxxxxxx)",
+      "title": "Gerçek bilgilerini gir",
+      "invalid": {
+        "email": "E-posta adresi geçersiz.",
+        "phone": "Telefon numarası geçersiz."
+      },
+      "success": "Bilgilerin kaydedildi.",
+      "notYours": "Bu buton sana ait değil."
+    }
+  },
+  "bot": {
+    "help": {
+      "desc": "**{{botName}}** yardım menüsüne hoş geldin!\nEn iyi sonuç için bot rolünü diğer rollerin üstüne al.",
+      "footer": "Komut detayı için kategoriyi açıp sağdaki **Bilgi** butonunu kullan.",
+      "footerHome": "Sağdaki **Bul** butonuyla komut listesini aç.",
+      "footerLinks": "-# [Web Panel](https://dev.magoa.com.tr) | [Geri Bildirim](https://dev.magoa.com.tr/feedback) | [Destek Sunucusu](https://discord.gg/magoa)",
+      "notFound": "Böyle bir komut yok.",
+      "categoryNotFound": "Böyle bir kategori yok.",
+      "info": {
+        "desc": "`{{prefix}}{{commandName}}` komutu hakkında",
+        "commandDesc": "Açıklama",
+        "usage": "Kullanım",
+        "perms": "Gerekli izinler",
+        "permsUser": "Kullanıcı: {{perms}}",
+        "permsBot": "Bot: {{perms}}",
+        "cooldown": "Bekleme süresi",
+        "cooldownValue": "**{{time}}** saniye",
+        "aliases": "Alternatifler",
+        "category": "Kategori",
+        "onlyPre": "Yalnızca premium",
+        "onlyOwner": "Yalnızca sunucu sahibi",
+        "onlyDev": "Yalnızca geliştirici",
+        "underDev": "Geliştirme aşamasında",
+        "helpDisabled": "Yardım menüsünde gizli",
+        "notAvaliable": "Yok",
+        "footer": "[] = zorunlu · <> = isteğe bağlı",
+        "flagsTitle": "Kısıtlamalar",
+        "yes": "Evet",
+        "no": "Hayır"
+      },
+      "category": "**{{categoryName}}** kategorisi",
+      "contextMenu": "**Context** menü",
+      "contextButton": "Context",
+      "contextItem": "Sağ tık menü komutu",
+      "buttonsHint": "📂 Sağdaki **Bul** butonuna tıkla.",
+      "more": "+**{{count}}** komut — sağdaki **Bul** ile aç.",
+      "openHint": "Sağdaki **Bul** butonuyla aç.",
+      "openButton": "Aç",
+      "browseButton": "Bul",
+      "infoButton": "Bilgi",
+      "footerCategory": "ℹ Detay için sağdaki **Bilgi** butonuna tıkla.",
+      "notYours": "Bu buton sana ait değil.",
+      "renderFail": "Yardım menüsü yüklenemedi, tekrar dene.",
+      "nav": {
+        "home": "Menü",
+        "back": "Geri",
+        "prev": "Önceki",
+        "next": "Sonraki",
+        "page": "{{page}}/{{pages}}",
+        "pageFooter": "Sayfa {{page}}/{{pages}}",
+        "feedback": "Geri bildirim"
+      }
+    },
+    "feedback": {
+      "desc": "Geliştiricilere geri bildirim veya öneri gönderir.",
+      "usage": "{{prefix}}feedback",
+      "btnLabel": "Geri bildirim gönder",
+      "modalTitle": "Geri bildirim",
+      "inputLabel": "Geri bildirimin / önerin",
+      "inputPlaceholder": "Ne düşünüyorsun? Kısaca yaz…",
+      "success": "✅ Teşekkürler! Geri bildirimin geliştiricilere iletildi.",
+      "error": "❌ Geri bildirim gönderilemedi. Biraz sonra tekrar dene."
+    },
+    "stats": {
+      "title": "İstatistikler",
+      "guilds": "Sunucu",
+      "users": "Kullanıcı",
+      "channels": "Kanal",
+      "commands": "Komut",
+      "contexts": "Context",
+      "uptime": "Çalışma süresi",
+      "ping": "Ping",
+      "memory": "Bellek",
+      "tousend": "bin",
+      "statsL": [
+        8,
+        11,
+        8,
+        11
+      ],
+      "totalCommandUsage": "Genel K. K.",
+      "guildCommandUsage": "Sunucu K. K."
+    },
+    "ping": {
+      "message": "⚡ Pong!",
+      "messageEdit": "⚡ Pong! Mesaj: {{ping}}ms, API: {{api}}ms"
+    },
+    "vote": {
+      "message": "Oy vermek için [buraya]({{voteUrl}}) tıkla."
+    },
+    "streak": {
+      "title": "Oy serisi",
+      "desc": "30 gün üst üste oy verirsen hesabına **1 ay PRO** tanımlanır.\nOy: [buraya tıkla]({{voteUrl}})",
+      "currentName": "Seri",
+      "currentValue": "**{{streak}}** / {{target}} gün",
+      "remainingName": "Kalan",
+      "remainingValue": "**{{remaining}}** gün",
+      "remainingTodayDone": "Bugün oy verdin · kalan **{{remaining}}** gün",
+      "rewardName": "Ödül",
+      "rewardValue": "30 gün üst üste → **1 ay PRO**",
+      "totalName": "Toplam oy",
+      "totalValue": "**{{total}}**",
+      "lastName": "Son oy",
+      "neverVoted": "Henüz kayıtlı oy yok.",
+      "lastVoted": "{{when}}",
+      "proName": "PRO durumun",
+      "proActive": "Aktif · bitiş {{until}}",
+      "proActiveUnknown": "Aktif",
+      "footer": "`-streak` · her gün bir oy sayılır (UTC)"
+    },
+    "invite": {
+      "message": "Davet linki: [tıkla]({{invite}})"
+    },
+    "support": {
+      "message": "Destek sunucusu: {{support}}"
+    },
+    "features": {
+      "title": "Mágoa planları",
+      "desc": "PRO **kişisel**, Sunucu Premium **seçtiğin sunucuya**, Özel Bot ise **kendi botuna** özeldir.",
+      "proName": "PRO (kişisel)",
+      "proValue": "• Oy verince **2x MAG**\n• Oyunlarda **1.5x MAG** kazanç\n• Komut bekleme süresi **%50** daha kısa\n• **Oy zorunluluğu yok** (kişisel)\n• **30 gün üst üste oy** → 1 ay PRO (`-streak`)\n• Hesabına tanımlanır (sunucuya değil)",
+      "premiumName": "Sunucu Premium",
+      "premiumValue": "• Gelişmiş sunucu yönetimi\n• Daha yüksek limitler (**50** oto cevap, **8** otorol, **15** zamanlanmış mesaj)\n• Komut bekleme süresi **%50** daha kısa\n• Oy zorunluluğu yok\n• 7 gün içinde tam iade",
+      "customName": "Özel Bot",
+      "customValue": "• Kişiselleştirilmiş özel bot (isim, avatar, durum)\n• Tüm özelliklerin kilidi açık\n• Premium özellikler dahil\n• 15 sunucuda kullanılabilir\n• %99.9 hedef aktiflik\n• 7 gün içinde tam iade",
+      "buyName": "Satın alma",
+      "buyValue": "[Premium sayfası]({{url}})",
+      "footer": "Detay ve fiyatlar sitede"
+    },
+    "shard": {
+      "title": "Shard bilgileri",
+      "shardTitle": "ID  Ping   Sunucular Kullanıcılar",
+      "shardDesc": "Bu sunucu {{shardId}} ID’li shard’da.",
+      "shardL": [
+        3,
+        6,
+        9
+      ],
+      "tousend": "bin",
+      "linkTtitle": "Shard bağlantısı"
+    }
+  },
+  "premium": {
+    "desc": "Premium durumun.",
+    "you": "Sen",
+    "youValue": "**Durum:** {{status}}\n**Seviye:** {{level}}\n**Bitiş:** {{expire}}\n**Seat:** {{seats}}",
+    "perks": "Bu seviye",
+    "perksValue": "Bekleme **%{{cooldown}}** kısalır. Oy MAG **x{{vote}}**, oyun MAG **x{{game}}**.",
+    "perksNone": "Aktif premium yok.",
+    "server": "Bu sunucu",
+    "serverValue": "**Durum:** {{status}}\n**Seviye:** {{level}}\n**Bitiş:** {{expire}}\n**Seat:** {{owner}}",
+    "active": "Açık",
+    "inactive": "Kapalı",
+    "none": "Yok",
+    "yours": "Senin",
+    "assigned": "Atanmış",
+    "gift": "Hediye süresi",
+    "seatsUsed": "{{used}}/{{total}}",
+    "seatsTotal": "{{total}}"
+  },
+  "settings": {
+    "language": {
+      "select": "Dilini seç.",
+      "desc": "Şu anki dil: {{lang}}\nDeğiştirmek için menüden seç.",
+      "warning": "Dili değiştirince bot yalnızca o dilde cevap verir; komut adları da değişir. Örnek: Türkçe’de `yardım`, İngilizce’de `help`.",
+      "timeHasPassed": "15 saniye geçti; dil seçimi iptal edildi.",
+      "notYours": "Bu menü sana ait değil.",
+      "success": "Dil {{lang}} olarak ayarlandı."
+    },
+    "prefix": {
+      "noArgs": "Prefix: {{prefix}}",
+      "tooLong": "Prefix çok uzun. (En fazla 5 karakter)",
+      "same": "Prefix zaten `{{prefix}}`.",
+      "success": "Prefix `{{prefix}}` olarak ayarlandı."
+    },
+    "autoRole": {
+      "buttons": {
+        "theGivenToBeRole": "Verilecek rol",
+        "theGivenToBeBotRole": "Bot rolü",
+        "logChannel": "Log kanalı",
+        "message": "Mesaj",
+        "embed": "Embed",
+        "status": "Durum",
+        "settings": "Ayarlar",
+        "resetSettings": "Ayarları sıfırla"
+      },
+      "content": "Otomatik rol ayarları. Aşağıdaki butonlarla sistemi düzenleyebilirsin.",
+      "timeout": "120 saniye doldu; otomatik rol menüsü kapandı.",
+      "event_add": {
+        "notYours": "Bu buton sana ait değil.",
+        "lastProcess": "Önceki işlem bitmeden yenisini başlatamazsın.",
+        "cencel": "İşlem iptal edildi. (Kullanıcı isteği)",
+        "timeHasPassed": "İşlem iptal edildi. (Süre doldu)",
+        "notSetRoles": "Önce verilecek rolü ayarla.",
+        "selectRole": {
+          "desc": "Sunucuya girişte verilecek rolü etiketle. {{premium}}\nİptal için alttaki **Bu mesajı sil**’e tıkla.\nRolü temizlemek için **Sıfırla**’ya bas.",
+          "premiumMessage": "\n**Bilgi:** {{premiumLevel}}. seviye premium ile ekstra {{premiumRoleLimit}} rol seçebilirsin.",
+          "discordManagedRoles": "Discord’un yönettiği rolleri otomatik rol yapamazsın.",
+          "boostRoles": "Boost rollerini otomatik rol yapamazsın.",
+          "botRoles": "Bot rollerini otomatik rol yapamazsın.",
+          "success": "Verilecek rol(ler): **{{roles}}**",
+          "invalid": "Geçersiz rol. Tekrar dene.",
+          "placeholder": "Verilecek rol(ler)i seç.",
+          "reset": "Sıfırla"
+        },
+        "settings": {
+          "content": "**Oto rol ayarları**\n\n",
+          "content2": "**Verilecek rol(ler)**\n{{roles}}\n",
+          "content3": "**Log kanalı**\n{{logChannel}}\n",
+          "content4": "**Mesaj**\n```{{message}}```\n",
+          "content5": "**Embed**\n{{embed}}\n",
+          "content6": "**Durum**\n{{status}}\n",
+          "content7": "**Verilecek bot rol(ler)**\n{{roles}}\n",
+          "active": "Aktif",
+          "inactive": "Pasif",
+          "yes": "Evet",
+          "no": "Hayır",
+          "notSet": "Ayarlanmadı",
+          "notSettings": "Otomatik rol henüz ayarlanmamış."
+        },
+        "logChannel": {
+          "desc": "Otomatik rol loglarının gideceği kanalı etiketle.\nİptal için **iptal**, kaldırmak için **kaldır** yaz.",
+          "onlyText": "Yalnızca metin kanallarını log kanalı yapabilirsin.",
+          "success": "Log kanalı {{channel}} olarak ayarlandı.",
+          "removed": "Log kanalı kaldırıldı.",
+          "invalid": "Geçersiz kanal. Tekrar dene.",
+          "placeholder": "Kanal seç."
+        },
+        "reset": {
+          "confirm": "Tüm otorol ayarlarını sıfırlamak istiyor musun? Onay için **evet**, vazgeçmek için **hayır** yaz.",
+          "success": "Roller ve kanallar sıfırlandı.",
+          "cancelled": "Sıfırlama iptal edildi.",
+          "yes": "evet",
+          "no": "hayır"
+        },
+        "status": {
+          "enabled": "Oto rol sistemi açıldı.",
+          "disabled": "Oto rol sistemi kapatıldı."
+        },
+        "message": {
+          "prompt": "Girişte gönderilecek mesajı yaz. İptal için **iptal** yaz.",
+          "variables": "\n\n**Kullanabileceğin değişkenler**\n**{{user}}** — kullanıcı adı\n**{{user.tag}}** — kullanıcı etiketi\n**{{@user}}** — etiket\n**{{guild}}** — sunucu adı\n**{{guild.members}}** — üye sayısı\n**{{roles}}** — verilecek roller",
+          "default": "\n\nVarsayılan: ```\n{{default}}```{{current}}",
+          "current": "\nŞu anki: ```\n{{message}}```",
+          "success": "Mesaj kaydedildi.",
+          "tooShort": "Mesaj en az 15 karakter olmalı.",
+          "invalid": "Beklenen format dışı girdi; işlem iptal edildi.",
+          "cancelWord": "iptal"
+        },
+        "embed": {
+          "enabled": "Oto rol giriş mesajı **embed** olarak ayarlandı.\nÖrnek",
+          "disabled": "Oto rol giriş mesajı **normal** olarak ayarlandı.\nÖrnek\n{{example}}"
+        }
+      }
+    },
+    "autoReply": {
+      "buttons": {
+        "create": "Oluştur",
+        "list": "Listele",
+        "edit": "Düzenle",
+        "delete": "Sil"
+      },
+      "content": "Oto cevap menüsü",
+      "timeout": "Süre doldu",
+      "notYours": "Bu butonu kullanamazsın.",
+      "lastProcess": "Önceki işlem bitmeden yenisini başlatamazsın.",
+      "limitReached": "Oto cevap limitin doldu. {{count}}/{{limit}}",
+      "create": {
+        "prompt": "Cevabı şu formatta gönder:\n\n**Örnek:** ```sa::Aleyküm Selam```",
+        "success": "Otomatik cevap oluşturuldu.\n\n```{{trigger}} => {{reply}}```"
+      },
+      "list": {
+        "empty": "Otomatik cevap yok.",
+        "title": "**Otomatik cevap listesi**",
+        "item": "**#{{index}}**. Tetikleyici: `{{trigger}}` — Cevap: `{{reply}}` (<t:{{date}}:R>)",
+        "itemShort": "**#{{index}}**. Tetikleyici: `{{trigger}}` — Cevap: `{{reply}}`",
+        "itemEdit": "`#{{index}}::{{trigger}}::{{reply}}`"
+      },
+      "delete": {
+        "prompt": "Silmek istediğin cevabın numarasını gönder:\n\n**Örnek:** ```#1```",
+        "success": "Otomatik cevap silindi."
+      },
+      "edit": {
+        "prompt": "Düzenlemek istediğin cevabı şu formatta gönder:\n\n**Örnek:** ```#1::sa::Aleyküm Selam```",
+        "success": "Otomatik cevap güncellendi."
+      },
+      "errors": {
+        "cancelled": "İşlem iptal edildi",
+        "timeout": "Süre doldu",
+        "wrong": "Lütfen örnekteki gibi yaz",
+        "exist": "Bu cevap zaten var",
+        "prefix": "Prefix ile başlayan tetikleyici oluşturamazsın",
+        "char1": "Tetikleyiciler yalnızca **a-z, A-Z, 0-9, _, -** ve **boşluk** içerebilir",
+        "char2": "Cevaplar yalnızca **a-z, A-Z, 0-9, _, -, !, ?, ., \\, *, -, (, ), <, >, ', \", :, /, =** içerebilir"
+      },
+      "cancelWord": "iptal"
+    }
+  },
+  "user": {
+    "userInfo": {
+      "userNotFound": "Kullanıcı bulunamadı.",
+      "userNotFoundOnServer": "Kullanıcı bu sunucuda yok.",
+      "tooManyRoles": "Çok fazla rol var.",
+      "noRoles": "Rol yok.",
+      "desc": "**{{user}}** kullanıcısının bilgileri:",
+      "fields": {
+        "name": "Kullanıcı ID",
+        "value": "{{userId}}",
+        "name2": "Kullanıcı adı",
+        "value2": "{{userTag}}",
+        "name3": "Roller ({{rolesCount}})",
+        "value3": "{{roles}}",
+        "name4": "Katılma (sunucu)",
+        "value4": "{{joinDate}}",
+        "name5": "Katılma (Discord)",
+        "value5": "{{discordJoinDate}}"
+      }
+    }
+  },
+  "moderation": {
+    "noPermission": "Bu komutu kullanma iznin yok.",
+    "noReason": "Sebep belirtilmedi",
+    "notInServer": "Kullanıcı sunucuda değil.",
+    "warn": {
+      "noUser": "Uyarmak için bir kullanıcı etiketle.",
+      "success": "**{{user}}** uyarıldı. (Vaka #{{caseId}})"
+    },
+    "ban": {
+      "noUser": "Yasaklamak için bir kullanıcı etiketle.",
+      "error": "Kullanıcı yasaklanamadı. İzinlerimi veya rol sırasını kontrol et.",
+      "success": "**{{user}}** yasaklandı. (Vaka #{{caseId}})",
+      "tempSuccess": "**{{user}}**, **{{duration}}** süreyle yasaklandı. Bitiş: {{until}}. (Vaka #{{caseId}})"
+    },
+    "kick": {
+      "noUser": "Atmak için bir kullanıcı etiketle.",
+      "error": "Kullanıcı atılamadı. İzinlerimi veya rol sırasını kontrol et.",
+      "success": "**{{user}}** sunucudan atıldı. (Vaka #{{caseId}})"
+    },
+    "timeout": {
+      "noUser": "Susturmak için bir kullanıcı etiketle.",
+      "noDuration": "Bir süre belirt (örn. 10m, 1h, 1d).",
+      "invalidDuration": "Süre 10 saniye ile 28 gün arasında olmalı.",
+      "error": "Kullanıcı susturulamadı. İzinlerimi veya rol sırasını kontrol et.",
+      "success": "**{{user}}**, **{{duration}}** süreyle susturuldu. Bitiş: {{until}}. (Vaka #{{caseId}})",
+      "roleOnly": "Yalnızca mute rolü verildi; Discord timeout uygulanamadı.",
+      "roleFailed": "Mute rolü verilemedi — bot rolü mute rolünün üstünde olmalı.",
+      "noMuteRole": "Mute rolü seçilmemiş. Panel → Moderasyon’dan mute rolü seç veya yöntemi Timeout yap."
+    },
+    "untimeout": {
+      "noUser": "Susturmayı kaldırmak için bir kullanıcı etiketle.",
+      "notTimedOut": "Bu kullanıcının aktif susturması yok.",
+      "error": "Susturma kaldırılamadı. İzinlerimi kontrol et.",
+      "success": "**{{user}}** adlı kullanıcının susturması kaldırıldı. (Vaka #{{caseId}})"
+    },
+    "unban": {
+      "noUser": "Yasağı kaldırmak için geçerli bir kullanıcı ID’si belirt.",
+      "notBanned": "Bu kullanıcı yasaklı değil.",
+      "error": "Yasak kaldırılamadı. İzinlerimi kontrol et.",
+      "success": "**{{user}}** ID’li kullanıcının yasağı kaldırıldı. (Vaka #{{caseId}})"
+    },
+    "clear": {
+      "invalidAmount": "1 ile {{max}} arasında bir sayı belirt.",
+      "error": "Mesajlar silinemedi. İzinlerimi kontrol et.",
+      "success": "{{amount}} mesaj silindi."
+    },
+    "dm": {
+      "warn": "**{{guild}}** sunucusunda uyarı aldın.\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "ban": "**{{guild}}** sunucusundan yasaklandın.\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "tempban": "**{{guild}}** sunucusundan **{{duration}}** süreyle yasaklandın.\n**Bitiş:** {{until}}\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "kick": "**{{guild}}** sunucusundan atıldın.\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "timeout": "**{{guild}}** sunucusunda **{{duration}}** süreyle susturuldun.\n**Bitiş:** {{until}}\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "untimeout": "**{{guild}}** sunucusunda susturman kaldırıldı.\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}",
+      "unban": "**{{guild}}** sunucusundaki yasağın kaldırıldı.\n**Sebep:** {{reason}}\n**Vaka:** #{{caseId}}"
+    },
+    "log": {
+      "caseTitle": "Vaka #{{caseId}} | {{action}}",
+      "actions": {
+        "warn": "Uyarı",
+        "ban": "Ban",
+        "tempban": "Geçici ban",
+        "kick": "Kick",
+        "mute": "Susturma",
+        "unmute": "Susturma kaldırma",
+        "unban": "Ban kaldırma",
+        "clear": "Mesaj silme",
+        "temprole": "Süreli rol",
+        "slowmode": "Yavaş mod",
+        "nick": "İsim",
+        "nickclean": "Toplu isim",
+        "massrole": "Toplu rol"
+      },
+      "user": "Kullanıcı",
+      "userId": "Kullanıcı ID",
+      "moderator": "Moderatör",
+      "duration": "Süre",
+      "until": "Bitiş",
+      "mode": "Yöntem",
+      "applied": "Uygulanan",
+      "reason": "Sebep",
+      "channel": "Kanal",
+      "seconds": "Saniye",
+      "role": "Rol",
+      "nick": "İsim",
+      "messagesCleared": "Silinen mesaj",
+      "modes": {
+        "timeout": "Timeout",
+        "role": "Mute rolü",
+        "both": "Timeout + mute rolü"
+      },
+      "appliedTimeout": "timeout",
+      "appliedMuteRole": "mute-rol"
+    },
+    "cases": {
+      "noCases": "**{{user}}** için bu sunucuda moderasyon kaydı yok.",
+      "title": "Sicil — {{user}}",
+      "footer": "Toplam {{total}} vaka",
+      "more": "Son {{shown}} / toplam {{total}} vaka",
+      "error": "Sicil okunamadı.",
+      "types": {
+        "warn": "Uyarı",
+        "ban": "Ban",
+        "tempban": "Geçici ban",
+        "kick": "Kick",
+        "timeout": "Susturma",
+        "untimeout": "Susturma kaldırma",
+        "unban": "Ban kaldırma",
+        "temprole": "Süreli rol"
+      }
+    },
+    "slowmode": {
+      "usage": "Kullanım: yavaşmod <süre|0> [#kanal]",
+      "invalid": "Geçersiz süre (0–21600 sn).",
+      "success": "{{channel}} yavaş mod **{{seconds}}** sn.",
+      "error": "Yavaş mod ayarlanamadı."
+    },
+    "temprole": {
+      "noUser": "Üye belirt.",
+      "noRole": "Rol belirt.",
+      "noDuration": "Süre belirt (örn. 10m, 1h).",
+      "hierarchy": "Rol çok yüksek.",
+      "success": "**{{user}}** kullanıcısına **{{role}}** verildi ({{duration}}). (#{{caseId}})",
+      "error": "Rol verilemedi."
+    },
+    "massrole": {
+      "usage": "Kullanım: toplurol",
+      "noRole": "Geçerli bir rol belirt.",
+      "hierarchy": "Rol çok yüksek.",
+      "empty": "Uygun üye yok.",
+      "notOwner": "Bu paneli yalnızca başlatan moderatör kullanabilir.",
+      "busy": "Bu panelde zaten bir işlem var.",
+      "needRole": "Önce menüden bir rol seç.",
+      "badPick": "Bu rol kullanılamaz (yönetilen, @everyone veya botun üstünde).",
+      "cannotPause": "Duraklatılacak aktif işlem yok.",
+      "cannotResume": "Devam ettirilecek işlem yok.",
+      "cannotCancel": "İptal edilecek işlem yok.",
+      "panelTitle": "Toplu rol paneli",
+      "pickDesc": "Aşağıdan bir rol seç. Sonra **Toplu Ver** / **Toplu Al** butonları açılır.",
+      "panelDesc": "Rol seçildi. **Toplu Ver** / **Toplu Al** ile başlat; duraklat, devam ettir veya iptal et.",
+      "selectPlaceholder": "Rol seç…",
+      "etaGiveLabel": "Tahmini (Ver)",
+      "etaTakeLabel": "Tahmini (Al)",
+      "etaPreviewLine": "**{{label}}:** ~**{{dur}}**",
+      "etaRunningLine": "**Tahmini kalan:** ~**{{dur}}**",
+      "etaPaused": "**Tahmini kalan:** duraklatıldı",
+      "elapsedLine": "**Geçen:** {{elapsed}}",
+      "endedAtLine": "**Bitti:** {{abs}}",
+      "etaHint": "_Hız: {{batch}} üye / ~{{sec}}s aralık (tahmini)._",
+      "progressLine": "**İlerleme:** **{{done}}** / **{{total}}** ({{pct}}%)",
+      "resultsLine": "Ok: **{{ok}}** · Hata: **{{fail}}**",
+      "targetsLine": "**Hedefler:** Ver **{{give}}** · Al **{{take}}**",
+      "fieldRole": "Rol",
+      "fieldBots": "Botlar",
+      "fieldStatus": "Durum",
+      "fieldLast": "Son üye",
+      "botsOn": "Dahil",
+      "botsOff": "Hariç",
+      "statusIdle": "Beklemede",
+      "statusPicking": "Rol seç",
+      "statusGiving": "Veriliyor",
+      "statusTaking": "Alınıyor",
+      "statusPaused": "Duraklatıldı",
+      "statusDone": "Bitti",
+      "statusCancelled": "İptal",
+      "btnGive": "Toplu Ver",
+      "btnTake": "Toplu Al",
+      "btnBotsOn": "Botlar: Açık",
+      "btnBotsOff": "Botlar: Kapalı",
+      "btnPause": "Duraklat",
+      "btnResume": "Devam",
+      "btnCancel": "İptal",
+      "footer": "Yalnızca paneli açan moderatör menüyü / butonları kullanabilir.",
+      "done": "**{{role}}** bitti — ok: {{ok}}, hata: {{fail}}."
+    },
+    "move": {
+      "noUser": "Üye belirt.",
+      "notInVoice": "Üye ses kanalında değil.",
+      "noChannel": "Hedef ses kanalı belirt (id, ad veya #kanal) ya da bir kanala gir.",
+      "success": "**{{user}}** → {{channel}}",
+      "error": "Taşıma başarısız."
+    },
+    "voiceMove": {
+      "noUser": "Üye belirt.",
+      "self": "Kendin üzerinde kullanamazsın.",
+      "sameUsers": "İki farklı üye belirt.",
+      "youNotInVoice": "Önce bir ses kanalına gir.",
+      "targetNotInVoice": "**{{user}}** ses kanalında değil.",
+      "destUserNotInVoice": "**{{user}}** ses kanalında değil (hedef).",
+      "alreadyHere": "**{{user}}** zaten senin kanalında.",
+      "alreadyThere": "Zaten aynı kanaldasınız.",
+      "noChannel": "Hedef ses kanalı bulunamadı.",
+      "notInVoice": "Taşınacak üye ses kanalında değil.",
+      "success": "**{{user}}** → {{channel}}",
+      "cekSuccessToUser": "**{{user}}** → {{channel}} ({{to}})",
+      "error": "Taşıma başarısız.",
+      "cekRequestTitle": "Ses çekme isteği",
+      "gitRequestTitle": "Ses gitme isteği",
+      "cekRequestDesc": "**{{user}}** sizi {{channel}} kanalına **çekmek** istiyor. Onaylıyor musun?",
+      "gitRequestDesc": "**{{user}}** {{channel}} kanalınıza **gelmek** istiyor. Onaylıyor musun?",
+      "requestFooter": "Yalnızca etiketlenen üye yanıtlayabilir · 2 dk",
+      "requestExpired": "Süre doldu",
+      "requestGone": "Bu istek artık geçerli değil.",
+      "requestNotYours": "Bu isteği yalnızca etiketlenen üye yanıtlayabilir.",
+      "requestRejected": "**{{user}}** isteği reddetti.",
+      "requestAccepted": "**{{user}}** → {{channel}} (onaylandı)",
+      "btnAccept": "Kabul et",
+      "btnReject": "Reddet"
+    },
+    "nick": {
+      "usage": "Kullanım: isim [@üye] <yeni-isim|sıfırla>",
+      "success": "**{{user}}** ismi: **{{nick}}**",
+      "error": "İsim değiştirilemedi."
+    },
+    "nickclean": {
+      "prompt": "**Toplu isim düzeltme**\nÜye takma adlarını seçtiğin kurala göre temizler.\n• **a-Z 0-9**: harf / rakam / boşluk\n• **Özel desen**: silinecek karakter regex’i",
+      "btnAlnum": "a-Z 0-9",
+      "btnCustom": "Özel desen",
+      "btnCancel": "İptal",
+      "modalTitle": "Özel isim temizleme",
+      "modalPattern": "Silinecek regex"
+    }
+  },
+  "serverTag": {
+    "logGiveTitle": "Sunucu etiketi takıldı",
+    "logTakeTitle": "Sunucu etiketi bırakıldı",
+    "logGive": "{{user}} sunucu etiketini taktığı için {{role}} verildi.",
+    "logTake": "{{user}} sunucu etiketini bıraktığı için {{role}} alındı.",
+    "logTag": "Etiket",
+    "logRole": "Rol",
+    "logSyncTitle": "Sunucu etiketi eşitlendi",
+    "logSync": "Eşitleme bitti. {{added}} üyeye rol verildi, {{removed}} üyeden alındı."
+  }
+}
