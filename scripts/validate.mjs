@@ -35,8 +35,13 @@ function compare(file, ref, value, at) {
       else compare(file, ref[key], child, where);
     }
   } else if (kind(ref) === "array") {
+    const objects = ref.length && kind(ref[0]) === "object";
+    if (objects && value.length !== ref.length) {
+      return error(`${file}: ${at} has ${value.length} items, English has ${ref.length}`);
+    }
     value.forEach((child, i) => {
       if (ref.length && kind(child) !== kind(ref[0])) error(`${file}: ${at}[${i}] is ${kind(child)}`);
+      else if (objects) compare(file, ref[i], child, `${at}[${i}]`);
     });
   } else if (kind(ref) === "string") {
     const allowed = placeholders(ref);
