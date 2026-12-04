@@ -9,11 +9,11 @@ Mágoa botunun ve web panelinin (sitenin) dil dosyaları. Bot ve site bu depoyu 
 | Yol | İçerik |
 |-----|--------|
 | `bot/<dil>.json` | Botun mesajları. `en-US.json` referanstır; her dosya tamdır. |
-| `site/<dil>.json` | Web panelinin metinleri. Referans `en-US.json` + `tr-TR.json`. Dosyalar eksik olabilir: olmayan metin önce İngilizce, sonra Türkçe gösterilir. |
+| `site/<dil>.json` | Web panelinin metinleri. Referans `en-US.json` + `tr-TR.json`. Dosyalar eksik olabilir: olmayan metin önce İngilizce, sonra Türkçe gösterilir (az-AZ için doğrudan Türkçe). |
 | `scripts/validate.mjs` | Her dosyayı referansa göre denetler ve dosyaların ne kadarının çevrildiğini yazar. |
 | `scripts/manifest.mjs` | `stable` dalı için dosya listesi ve hash'leri üretir. |
 
-Desteklenen diller (az-AZ yalnız botta): `tr-TR`, `az-AZ`, `en-US`, `de-DE`, `es-ES`, `fr-FR`, `it-IT`, `pl-PL`, `pt-BR`, `ru-RU`, `ar-SA`, `hi-IN`, `ja-JP`, `ko-KR`, `zh-CN`, `zh-TW`.
+Desteklenen diller: `tr-TR`, `az-AZ`, `en-US`, `de-DE`, `es-ES`, `fr-FR`, `it-IT`, `pl-PL`, `pt-BR`, `ru-RU`, `ar-SA`, `hi-IN`, `ja-JP`, `ko-KR`, `zh-CN`, `zh-TW`.
 
 ## Çeviri kuralları
 
