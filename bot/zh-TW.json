@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "進階版",
+    "intro": "你的等級、特權和席位。",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "沒有生效的進階版。",
+    "serverNone": "本伺服器沒有進階版。",
+    "ends": "到期 {{date}}",
+    "seats": "席位 {{used}}/{{total}}",
+    "seatsCount": "{{total}} 個席位",
+    "perksLine": "冷卻縮短 **{{cooldown}}%** · 投票 MAG **x{{vote}}** · 遊戲 MAG **x{{game}}**",
+    "plans": "方案",
+    "assignSeat": "分配席位",
+    "ownerYou": "你的席位",
+    "ownerUser": "席位：{{user}}",
+    "ownerAssigned": "已分配席位",
+    "giftOn": "贈送期進行中"
   },
   "settings": {
     "language": {

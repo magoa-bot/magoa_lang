@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "Premium",
+    "intro": "Your level, perks and seats.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "No active premium.",
+    "serverNone": "This server has no premium.",
+    "ends": "Ends {{date}}",
+    "seats": "Seats {{used}}/{{total}}",
+    "seatsCount": "{{total}} seats",
+    "perksLine": "Cooldown **{{cooldown}}%** shorter · Vote MAG **x{{vote}}** · Game MAG **x{{game}}**",
+    "plans": "Plans",
+    "assignSeat": "Assign seat",
+    "ownerYou": "Your seat",
+    "ownerUser": "Seat: {{user}}",
+    "ownerAssigned": "Assigned seat",
+    "giftOn": "Gift period is on"
   },
   "settings": {
     "language": {

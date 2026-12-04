@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "Premium",
+    "intro": "Il tuo livello, vantaggi e posti.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Nessun premium attivo.",
+    "serverNone": "Questo server non ha premium.",
+    "ends": "Scade {{date}}",
+    "seats": "Posti {{used}}/{{total}}",
+    "seatsCount": "{{total}} posti",
+    "perksLine": "Attesa **{{cooldown}}%** più breve · MAG voto **x{{vote}}** · MAG giochi **x{{game}}**",
+    "plans": "Piani",
+    "assignSeat": "Assegna posto",
+    "ownerYou": "Il tuo posto",
+    "ownerUser": "Posto: {{user}}",
+    "ownerAssigned": "Posto assegnato",
+    "giftOn": "Periodo regalo attivo"
   },
   "settings": {
     "language": {

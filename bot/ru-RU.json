@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "Премиум",
+    "intro": "Твой уровень, бонусы и места.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Нет активного премиума.",
+    "serverNone": "На этом сервере нет премиума.",
+    "ends": "До {{date}}",
+    "seats": "Места {{used}}/{{total}}",
+    "seatsCount": "Мест: {{total}}",
+    "perksLine": "Кулдаун короче на **{{cooldown}}%** · MAG за голос **x{{vote}}** · MAG за игры **x{{game}}**",
+    "plans": "Тарифы",
+    "assignSeat": "Назначить место",
+    "ownerYou": "Твоё место",
+    "ownerUser": "Место: {{user}}",
+    "ownerAssigned": "Назначенное место",
+    "giftOn": "Идёт подарочный период"
   },
   "settings": {
     "language": {

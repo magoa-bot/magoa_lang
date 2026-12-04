@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "आपका प्रीमियम स्टेटस।",
+    "title": "प्रीमियम",
+    "intro": "आपका लेवल, फ़ायदे और सीटें।",
     "you": "आप",
-    "youValue": "**स्टेटस:** {{status}}\n**लेवल:** {{level}}\n**समाप्ति:** {{expire}}\n**सीटें:** {{seats}}",
-    "perks": "यह लेवल",
-    "perksValue": "कूलडाउन **{{cooldown}}%** कम है। वोट MAG **x{{vote}}**, गेम MAG **x{{game}}**।",
-    "perksNone": "कोई सक्रिय प्रीमियम नहीं।",
     "server": "यह सर्वर",
-    "serverValue": "**स्टेटस:** {{status}}\n**लेवल:** {{level}}\n**समाप्ति:** {{expire}}\n**सीट:** {{owner}}",
-    "active": "चालू",
-    "inactive": "बंद",
-    "none": "कोई नहीं",
-    "yours": "आपका",
-    "assigned": "असाइन किया गया",
-    "gift": "गिफ़्ट अवधि",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "कोई सक्रिय प्रीमियम नहीं।",
+    "serverNone": "इस सर्वर पर प्रीमियम नहीं है।",
+    "ends": "समाप्ति {{date}}",
+    "seats": "सीटें {{used}}/{{total}}",
+    "seatsCount": "{{total}} सीटें",
+    "perksLine": "कूलडाउन **{{cooldown}}%** कम · वोट MAG **x{{vote}}** · गेम MAG **x{{game}}**",
+    "plans": "प्लान",
+    "assignSeat": "सीट दें",
+    "ownerYou": "आपकी सीट",
+    "ownerUser": "सीट: {{user}}",
+    "ownerAssigned": "दी गई सीट",
+    "giftOn": "गिफ़्ट अवधि चालू है"
   },
   "settings": {
     "language": {

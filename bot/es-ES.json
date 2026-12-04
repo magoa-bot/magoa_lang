@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Tu estado Premium.",
+    "title": "Premium",
+    "intro": "Tu nivel, ventajas y plazas.",
     "you": "Tú",
-    "youValue": "**Estado:** {{status}}\n**Nivel:** {{level}}\n**Termina:** {{expire}}\n**Plazas:** {{seats}}",
-    "perks": "Este nivel",
-    "perksValue": "El tiempo de espera es **{{cooldown}}%** más corto. MAG por votos **x{{vote}}**, MAG en juegos **x{{game}}**.",
-    "perksNone": "No hay Premium activo.",
     "server": "Este servidor",
-    "serverValue": "**Estado:** {{status}}\n**Nivel:** {{level}}\n**Termina:** {{expire}}\n**Plaza:** {{owner}}",
-    "active": "Activado",
-    "inactive": "Desactivado",
-    "none": "Ninguno",
-    "yours": "Tuyo",
-    "assigned": "Asignado",
-    "gift": "Periodo de regalo",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "No tienes premium activo.",
+    "serverNone": "Este servidor no tiene premium.",
+    "ends": "Termina {{date}}",
+    "seats": "Plazas {{used}}/{{total}}",
+    "seatsCount": "{{total}} plazas",
+    "perksLine": "Espera **{{cooldown}} %** más corta · MAG por voto **x{{vote}}** · MAG en juegos **x{{game}}**",
+    "plans": "Planes",
+    "assignSeat": "Asignar plaza",
+    "ownerYou": "Tu plaza",
+    "ownerUser": "Plaza: {{user}}",
+    "ownerAssigned": "Plaza asignada",
+    "giftOn": "Periodo de regalo activo"
   },
   "settings": {
     "language": {

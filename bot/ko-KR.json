@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "프리미엄",
+    "intro": "내 레벨, 혜택, 자리입니다.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "활성 프리미엄이 없습니다.",
+    "serverNone": "이 서버에는 프리미엄이 없습니다.",
+    "ends": "종료 {{date}}",
+    "seats": "자리 {{used}}/{{total}}",
+    "seatsCount": "자리 {{total}}개",
+    "perksLine": "쿨다운 **{{cooldown}}%** 단축 · 투표 MAG **x{{vote}}** · 게임 MAG **x{{game}}**",
+    "plans": "플랜",
+    "assignSeat": "자리 배정",
+    "ownerYou": "내 자리",
+    "ownerUser": "자리: {{user}}",
+    "ownerAssigned": "배정된 자리",
+    "giftOn": "선물 기간 진행 중"
   },
   "settings": {
     "language": {

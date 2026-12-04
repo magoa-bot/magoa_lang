@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Ton statut Premium.",
+    "title": "Premium",
+    "intro": "Ton niveau, tes avantages et tes places.",
     "you": "Toi",
-    "youValue": "**Statut :** {{status}}\n**Niveau :** {{level}}\n**Fin :** {{expire}}\n**Places :** {{seats}}",
-    "perks": "Ce niveau",
-    "perksValue": "Délai réduit de **{{cooldown}}%**. MAG des votes **x{{vote}}**, MAG des jeux **x{{game}}**.",
-    "perksNone": "Aucun Premium actif.",
     "server": "Ce serveur",
-    "serverValue": "**Statut :** {{status}}\n**Niveau :** {{level}}\n**Fin :** {{expire}}\n**Place :** {{owner}}",
-    "active": "Activé",
-    "inactive": "Désactivé",
-    "none": "Aucun",
-    "yours": "À toi",
-    "assigned": "Attribué",
-    "gift": "Période offerte",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Aucun premium actif.",
+    "serverNone": "Ce serveur n’a pas de premium.",
+    "ends": "Fin {{date}}",
+    "seats": "Places {{used}}/{{total}}",
+    "seatsCount": "{{total}} places",
+    "perksLine": "Délai **{{cooldown}} %** plus court · MAG de vote **x{{vote}}** · MAG de jeu **x{{game}}**",
+    "plans": "Offres",
+    "assignSeat": "Attribuer une place",
+    "ownerYou": "Ta place",
+    "ownerUser": "Place : {{user}}",
+    "ownerAssigned": "Place attribuée",
+    "giftOn": "Période cadeau en cours"
   },
   "settings": {
     "language": {

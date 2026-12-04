@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Premium durumun.",
+    "title": "Premium",
+    "intro": "Seviyen, ayrıcalıkların ve koltukların.",
     "you": "Sen",
-    "youValue": "**Durum:** {{status}}\n**Seviye:** {{level}}\n**Bitiş:** {{expire}}\n**Seat:** {{seats}}",
-    "perks": "Bu seviye",
-    "perksValue": "Bekleme **%{{cooldown}}** kısalır. Oy MAG **x{{vote}}**, oyun MAG **x{{game}}**.",
-    "perksNone": "Aktif premium yok.",
     "server": "Bu sunucu",
-    "serverValue": "**Durum:** {{status}}\n**Seviye:** {{level}}\n**Bitiş:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "Açık",
-    "inactive": "Kapalı",
-    "none": "Yok",
-    "yours": "Senin",
-    "assigned": "Atanmış",
-    "gift": "Hediye süresi",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Aktif premium yok.",
+    "serverNone": "Bu sunucuda premium yok.",
+    "ends": "Bitiş {{date}}",
+    "seats": "Koltuk {{used}}/{{total}}",
+    "seatsCount": "{{total}} koltuk",
+    "perksLine": "Bekleme **%{{cooldown}}** kısa · Oy MAG **x{{vote}}** · Oyun MAG **x{{game}}**",
+    "plans": "Planlar",
+    "assignSeat": "Koltuk ata",
+    "ownerYou": "Koltuk senin",
+    "ownerUser": "Koltuk: {{user}}",
+    "ownerAssigned": "Atanmış koltuk",
+    "giftOn": "Hediye süresi açık"
   },
   "settings": {
     "language": {

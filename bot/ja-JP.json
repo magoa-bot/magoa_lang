@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "プレミアム",
+    "intro": "あなたのレベル、特典、枠です。",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "有効なプレミアムはありません。",
+    "serverNone": "このサーバーにプレミアムはありません。",
+    "ends": "終了 {{date}}",
+    "seats": "枠 {{used}}/{{total}}",
+    "seatsCount": "{{total}} 枠",
+    "perksLine": "クールダウン **{{cooldown}}%** 短縮 · 投票 MAG **x{{vote}}** · ゲーム MAG **x{{game}}**",
+    "plans": "プラン",
+    "assignSeat": "枠を割り当てる",
+    "ownerYou": "あなたの枠",
+    "ownerUser": "枠: {{user}}",
+    "ownerAssigned": "割り当て済みの枠",
+    "giftOn": "ギフト期間中"
   },
   "settings": {
     "language": {

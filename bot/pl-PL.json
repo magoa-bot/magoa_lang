@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "Premium",
+    "intro": "Twój poziom, korzyści i miejsca.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Brak aktywnego premium.",
+    "serverNone": "Ten serwer nie ma premium.",
+    "ends": "Koniec {{date}}",
+    "seats": "Miejsca {{used}}/{{total}}",
+    "seatsCount": "Miejsca: {{total}}",
+    "perksLine": "Odnowienie krótsze o **{{cooldown}}%** · MAG za głos **x{{vote}}** · MAG z gier **x{{game}}**",
+    "plans": "Plany",
+    "assignSeat": "Przypisz miejsce",
+    "ownerYou": "Twoje miejsce",
+    "ownerUser": "Miejsce: {{user}}",
+    "ownerAssigned": "Przypisane miejsce",
+    "giftOn": "Trwa okres prezentowy"
   },
   "settings": {
     "language": {

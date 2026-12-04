@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "بريميوم",
+    "intro": "مستواك ومزاياك ومقاعدك.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "لا يوجد بريميوم نشط.",
+    "serverNone": "لا يوجد بريميوم في هذا الخادم.",
+    "ends": "ينتهي {{date}}",
+    "seats": "المقاعد {{used}}/{{total}}",
+    "seatsCount": "المقاعد: {{total}}",
+    "perksLine": "مدة الانتظار أقصر بنسبة **{{cooldown}}%** · MAG التصويت **x{{vote}}** · MAG الألعاب **x{{game}}**",
+    "plans": "الخطط",
+    "assignSeat": "تعيين مقعد",
+    "ownerYou": "مقعدك",
+    "ownerUser": "المقعد: {{user}}",
+    "ownerAssigned": "مقعد معيّن",
+    "giftOn": "فترة الهدية مفعّلة"
   },
   "settings": {
     "language": {

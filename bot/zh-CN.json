@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "你的高级版状态。",
+    "title": "高级版",
+    "intro": "你的等级、特权和席位。",
     "you": "你",
-    "youValue": "**状态：** {{status}}\n**等级：** {{level}}\n**到期：** {{expire}}\n**席位：** {{seats}}",
-    "perks": "此等级",
-    "perksValue": "冷却时间缩短 **{{cooldown}}%**。投票 MAG **x{{vote}}**，游戏 MAG **x{{game}}**。",
-    "perksNone": "没有有效的高级版。",
     "server": "此服务器",
-    "serverValue": "**状态：** {{status}}\n**等级：** {{level}}\n**到期：** {{expire}}\n**席位：** {{owner}}",
-    "active": "开启",
-    "inactive": "关闭",
-    "none": "无",
-    "yours": "你的",
-    "assigned": "已分配",
-    "gift": "赠送期",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "没有生效的高级版。",
+    "serverNone": "本服务器没有高级版。",
+    "ends": "到期 {{date}}",
+    "seats": "席位 {{used}}/{{total}}",
+    "seatsCount": "{{total}} 个席位",
+    "perksLine": "冷却缩短 **{{cooldown}}%** · 投票 MAG **x{{vote}}** · 游戏 MAG **x{{game}}**",
+    "plans": "方案",
+    "assignSeat": "分配席位",
+    "ownerYou": "你的席位",
+    "ownerUser": "席位：{{user}}",
+    "ownerAssigned": "已分配席位",
+    "giftOn": "赠送期进行中"
   },
   "settings": {
     "language": {

@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Premium statusun.",
+    "title": "Premium",
+    "intro": "Səviyyən, imtiyazların və yerlərin.",
     "you": "Sən",
-    "youValue": "**Status:** {{status}}\n**Səviyyə:** {{level}}\n**Bitmə:** {{expire}}\n**Seat:** {{seats}}",
-    "perks": "Bu səviyyə",
-    "perksValue": "Gözləmə **%{{cooldown}}** qısalır. Səs MAG **x{{vote}}**, oyun MAG **x{{game}}**.",
-    "perksNone": "Aktiv premium yoxdur.",
     "server": "Bu server",
-    "serverValue": "**Status:** {{status}}\n**Səviyyə:** {{level}}\n**Bitmə:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "Açıq",
-    "inactive": "Bağlı",
-    "none": "Yox",
-    "yours": "Sənin",
-    "assigned": "Təyin olunub",
-    "gift": "Hədiyyə müddəti",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Aktiv premium yoxdur.",
+    "serverNone": "Bu serverdə premium yoxdur.",
+    "ends": "Bitmə {{date}}",
+    "seats": "Yer {{used}}/{{total}}",
+    "seatsCount": "{{total}} yer",
+    "perksLine": "Gözləmə **%{{cooldown}}** qısa · Səs MAG **x{{vote}}** · Oyun MAG **x{{game}}**",
+    "plans": "Planlar",
+    "assignSeat": "Yer təyin et",
+    "ownerYou": "Yer sənindir",
+    "ownerUser": "Yer: {{user}}",
+    "ownerAssigned": "Təyin olunmuş yer",
+    "giftOn": "Hədiyyə müddəti açıqdır"
   },
   "settings": {
     "language": {

@@ -277,22 +277,22 @@
     }
   },
   "premium": {
-    "desc": "Your premium status.",
+    "title": "Premium",
+    "intro": "Seu nível, vantagens e vagas.",
     "you": "You",
-    "youValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seats:** {{seats}}",
-    "perks": "This level",
-    "perksValue": "Cooldown is **{{cooldown}}%** shorter. Vote MAG **x{{vote}}**, game MAG **x{{game}}**.",
-    "perksNone": "No active premium.",
     "server": "This server",
-    "serverValue": "**Status:** {{status}}\n**Level:** {{level}}\n**Ends:** {{expire}}\n**Seat:** {{owner}}",
-    "active": "On",
-    "inactive": "Off",
-    "none": "None",
-    "yours": "Yours",
-    "assigned": "Assigned",
-    "gift": "Gift period",
-    "seatsUsed": "{{used}}/{{total}}",
-    "seatsTotal": "{{total}}"
+    "userNone": "Nenhum premium ativo.",
+    "serverNone": "Este servidor não tem premium.",
+    "ends": "Termina {{date}}",
+    "seats": "Vagas {{used}}/{{total}}",
+    "seatsCount": "{{total}} vagas",
+    "perksLine": "Espera **{{cooldown}}%** menor · MAG por voto **x{{vote}}** · MAG em jogos **x{{game}}**",
+    "plans": "Planos",
+    "assignSeat": "Atribuir vaga",
+    "ownerYou": "Sua vaga",
+    "ownerUser": "Vaga: {{user}}",
+    "ownerAssigned": "Vaga atribuída",
+    "giftOn": "Período de presente ativo"
   },
   "settings": {
     "language": {
