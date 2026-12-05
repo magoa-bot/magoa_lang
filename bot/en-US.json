@@ -30,42 +30,25 @@
     "message": "You need to vote to use this command.\nVote [here]({{voteUrl}})."
   },
   "botMentioned": {
-    "embed": {
-      "description": "Prefix: `{{prefix}}`\nHelp menu: `{{prefix}}help`",
-      "fields": {
-        "name": "Links",
-        "value": "Invite, support, vote, and more are in the buttons below."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "Hi, I'm {{bot}}",
+      "intro": "A multipurpose bot that protects, manages and livens up your server.",
+      "prefix": "Prefix",
+      "prefixHint": "Every command starts with it. Try `{{help}}`.",
+      "commands": "Commands",
+      "commandsHint": "`{{help}}` opens every command, sorted by category.",
+      "commandsButton": "Command list",
+      "language": "Language",
+      "languageHint": "Change it with `{{lang}}` — 16 languages.",
+      "languageButton": "Change",
+      "dashboard": "Web panel",
+      "dashboardHint": "Every setting for this server, in your browser.",
+      "dashboardButton": "Open",
+      "invite": "Invite",
+      "support": "Support",
+      "vote": "Vote",
+      "docs": "Docs"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "Gift period is on"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "Bot language",
+      "intro": "Commands, panels and replies use the language you pick here.",
+      "current": "Current language",
+      "currentHint": "Command names follow the language too — the help command is `{{help}}`.",
+      "pick": "Choose a language…",
+      "changed": "Language set to **{{lang}}**. The help command is now `{{help}}`.",
+      "same": "The bot already speaks **{{lang}}**.",
+      "failed": "Couldn't save the language. Try again in a moment.",
+      "refresh": "Refresh",
+      "webPanel": "Web panel",
+      "footer": "Administrators only · each server has its own language",
+      "noPerm": "You need **Administrator** to change the bot's language."
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

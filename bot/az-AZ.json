@@ -30,42 +30,25 @@
     "message": "Bu əmrdən istifadə etmək üçün səs verməlisən.\nSəs vermək üçün [buraya]({{voteUrl}}) kliklə."
   },
   "botMentioned": {
-    "embed": {
-      "description": "Botun prefiksi: `{{prefix}}`\nBotun kömək menyusuna çatmaq üçün: `{{prefix}}yardım`",
-      "fields": {
-        "name": "Botun keçidləri",
-        "value": "Keçidlər burada olacaq."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Dəvət et",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Dəstək serveri",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Səs ver",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Veb sayt",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Sənədləşdirmə",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "Salam, mən {{bot}}",
+      "intro": "Serverini qoruyan, idarə edən və canlandıran çoxməqsədli bot.",
+      "prefix": "Prefiks",
+      "prefixHint": "Bütün əmrlər bununla başlayır. `{{help}}` yazmağı yoxla.",
+      "commands": "Əmrlər",
+      "commandsHint": "`{{help}}` bütün əmrləri kateqoriyalara görə açır.",
+      "commandsButton": "Əmr siyahısı",
+      "language": "Dil",
+      "languageHint": "`{{lang}}` ilə dəyiş — 16 dil var.",
+      "languageButton": "Dəyiş",
+      "dashboard": "Veb panel",
+      "dashboardHint": "Bu serverin bütün ayarları brauzerində.",
+      "dashboardButton": "Aç",
+      "invite": "Dəvət et",
+      "support": "Dəstək",
+      "vote": "Səs ver",
+      "docs": "Sənədlər"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "Hədiyyə müddəti açıqdır"
   },
   "settings": {
-    "language": {
-      "select": "Zəhmət olmasa dilinizi seçin.",
-      "desc": "Mövcud dil: {{lang}}\nDil təyin etmək üçün zəhmət olmasa menyudan seçin.",
-      "warning": "Dili dəyişdirdikdə bot yalnız həmin dildə cavab verir; əmr adları da dəyişə bilər. Nümunə: Türkcədə `yardım`, İngiliscədə `help`.",
-      "timeHasPassed": "15 saniyə keçdi, dil seçimi ləğv edildi.",
-      "notYours": "Bu menyu sənə aid deyil.",
-      "success": "Dil uğurla {{lang}} olaraq təyin edildi."
+    "languagePanel": {
+      "title": "Bot dili",
+      "intro": "Əmrlər, panellər və cavablar burada seçdiyin dildə göstərilir.",
+      "current": "Hazırkı dil",
+      "currentHint": "Əmr adları da dilə görə dəyişir — kömək əmri `{{help}}`.",
+      "pick": "Bir dil seç…",
+      "changed": "Dil **{{lang}}** olaraq təyin edildi. Kömək əmri artıq `{{help}}`.",
+      "same": "Bot onsuz da **{{lang}}** danışır.",
+      "failed": "Dil yadda saxlanmadı, bir azdan yenidən cəhd et.",
+      "refresh": "Yenilə",
+      "webPanel": "Veb panel",
+      "footer": "Yalnız adminlər · hər serverin öz dili var",
+      "noPerm": "Botun dilini dəyişmək üçün **Administrator** icazəsi lazımdır."
     },
     "prefix": {
       "noArgs": "Prefiks: {{prefix}}",

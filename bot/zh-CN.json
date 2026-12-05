@@ -30,42 +30,25 @@
     "message": "你需要投票才能使用此命令。\n在[这里]({{voteUrl}})投票。"
   },
   "botMentioned": {
-    "embed": {
-      "description": "前缀：`{{prefix}}`\n帮助菜单：`{{prefix}}help`",
-      "fields": {
-        "name": "链接",
-        "value": "邀请、支持、投票等都在下方按钮中。"
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "你好，我是 {{bot}}",
+      "intro": "一款守护、管理并活跃你服务器的多功能机器人。",
+      "prefix": "前缀",
+      "prefixHint": "所有命令都以它开头。试试 `{{help}}`。",
+      "commands": "命令",
+      "commandsHint": "`{{help}}` 按类别显示所有命令。",
+      "commandsButton": "命令列表",
+      "language": "语言",
+      "languageHint": "用 `{{lang}}` 更改 — 支持 16 种语言。",
+      "languageButton": "更改",
+      "dashboard": "网页面板",
+      "dashboardHint": "在浏览器中管理此服务器的所有设置。",
+      "dashboardButton": "打开",
+      "invite": "邀请",
+      "support": "支持",
+      "vote": "投票",
+      "docs": "文档"
+    }
   },
   "secondsToTime": {
     "seconds": "秒",
@@ -295,13 +278,19 @@
     "giftOn": "赠送期进行中"
   },
   "settings": {
-    "language": {
-      "select": "选择一种语言。",
-      "desc": "当前语言：{{lang}}\n从菜单中选择以更改。",
-      "warning": "更改语言后，机器人只会使用该语言回复——包括命令名称。例如：土耳其语为 `yardım`，英语为 `help`。",
-      "timeHasPassed": "已过 15 秒，语言选择已取消。",
-      "notYours": "这不是你的菜单。",
-      "success": "语言已设置为 {{lang}}。"
+    "languagePanel": {
+      "title": "机器人语言",
+      "intro": "命令、面板和回复都会使用你在这里选择的语言。",
+      "current": "当前语言",
+      "currentHint": "命令名称也会随语言变化 — 帮助命令是 `{{help}}`。",
+      "pick": "选择语言…",
+      "changed": "语言已设为 **{{lang}}**。帮助命令现在是 `{{help}}`。",
+      "same": "机器人已经在使用 **{{lang}}**。",
+      "failed": "无法保存语言，请稍后再试。",
+      "refresh": "刷新",
+      "webPanel": "网页面板",
+      "footer": "仅限管理员 · 每个服务器都有自己的语言",
+      "noPerm": "需要 **管理员** 权限才能更改机器人语言。"
     },
     "prefix": {
       "noArgs": "前缀：{{prefix}}",

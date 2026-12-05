@@ -30,42 +30,25 @@
     "message": "Tienes que votar para usar este comando.\nVota [aquí]({{voteUrl}})."
   },
   "botMentioned": {
-    "embed": {
-      "description": "Prefijo: `{{prefix}}`\nMenú de ayuda: `{{prefix}}help`",
-      "fields": {
-        "name": "Enlaces",
-        "value": "Invitación, soporte, votos y más en los botones de abajo."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "Hola, soy {{bot}}",
+      "intro": "Un bot multiusos que protege, gestiona y anima tu servidor.",
+      "prefix": "Prefijo",
+      "prefixHint": "Todos los comandos empiezan con él. Prueba `{{help}}`.",
+      "commands": "Comandos",
+      "commandsHint": "`{{help}}` muestra todos los comandos por categoría.",
+      "commandsButton": "Lista de comandos",
+      "language": "Idioma",
+      "languageHint": "Cámbialo con `{{lang}}` — 16 idiomas.",
+      "languageButton": "Cambiar",
+      "dashboard": "Panel web",
+      "dashboardHint": "Todos los ajustes de este servidor en tu navegador.",
+      "dashboardButton": "Abrir",
+      "invite": "Invitar",
+      "support": "Soporte",
+      "vote": "Votar",
+      "docs": "Documentación"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "Periodo de regalo activo"
   },
   "settings": {
-    "language": {
-      "select": "Elige un idioma.",
-      "desc": "Idioma actual: {{lang}}\nElige en el menú para cambiarlo.",
-      "warning": "Después de cambiar el idioma, el bot responde solo en ese idioma — incluidos los nombres de los comandos. Ejemplo: `yardım` en turco, `help` en inglés.",
-      "timeHasPassed": "Pasaron 15 segundos; selección de idioma cancelada.",
-      "notYours": "Este menú no es tuyo.",
-      "success": "Idioma cambiado a {{lang}}."
+    "languagePanel": {
+      "title": "Idioma del bot",
+      "intro": "Los comandos, paneles y respuestas usan el idioma que elijas aquí.",
+      "current": "Idioma actual",
+      "currentHint": "Los nombres de los comandos también cambian — el comando de ayuda es `{{help}}`.",
+      "pick": "Elige un idioma…",
+      "changed": "Idioma cambiado a **{{lang}}**. El comando de ayuda ahora es `{{help}}`.",
+      "same": "El bot ya habla **{{lang}}**.",
+      "failed": "No se pudo guardar el idioma. Inténtalo de nuevo en un momento.",
+      "refresh": "Actualizar",
+      "webPanel": "Panel web",
+      "footer": "Solo administradores · cada servidor tiene su propio idioma",
+      "noPerm": "Necesitas **Administrador** para cambiar el idioma del bot."
     },
     "prefix": {
       "noArgs": "Prefijo: {{prefix}}",

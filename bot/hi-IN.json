@@ -30,42 +30,25 @@
     "message": "इस कमांड के लिए आपको वोट करना होगा।\n[यहाँ]({{voteUrl}}) वोट करें।"
   },
   "botMentioned": {
-    "embed": {
-      "description": "प्रीफ़िक्स: `{{prefix}}`\nहेल्प मेन्यू: `{{prefix}}help`",
-      "fields": {
-        "name": "लिंक",
-        "value": "इनवाइट, सपोर्ट, वोट और बहुत कुछ नीचे के बटनों में है।"
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "नमस्ते, मैं {{bot}} हूँ",
+      "intro": "एक बहुउद्देशीय बॉट जो आपके सर्वर की सुरक्षा, प्रबंधन और रौनक बढ़ाता है।",
+      "prefix": "प्रीफ़िक्स",
+      "prefixHint": "हर कमांड इसी से शुरू होती है। `{{help}}` आज़माएँ।",
+      "commands": "कमांड",
+      "commandsHint": "`{{help}}` सारी कमांड श्रेणी के हिसाब से दिखाता है।",
+      "commandsButton": "कमांड सूची",
+      "language": "भाषा",
+      "languageHint": "`{{lang}}` से बदलें — 16 भाषाएँ।",
+      "languageButton": "बदलें",
+      "dashboard": "वेब पैनल",
+      "dashboardHint": "इस सर्वर की सारी सेटिंग्स आपके ब्राउज़र में।",
+      "dashboardButton": "खोलें",
+      "invite": "जोड़ें",
+      "support": "सपोर्ट",
+      "vote": "वोट",
+      "docs": "डॉक्स"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "गिफ़्ट अवधि चालू है"
   },
   "settings": {
-    "language": {
-      "select": "एक भाषा चुनें।",
-      "desc": "मौजूदा भाषा: {{lang}}\nबदलने के लिए मेन्यू से चुनें।",
-      "warning": "भाषा बदलने के बाद बॉट सिर्फ़ उसी भाषा में जवाब देता है — कमांड के नाम भी। उदाहरण: तुर्की में `yardım`, अंग्रेज़ी में `help`।",
-      "timeHasPassed": "15 सेकंड बीत गए; भाषा चयन रद्द किया गया।",
-      "notYours": "यह मेन्यू आपका नहीं है।",
-      "success": "भाषा {{lang}} पर सेट की गई।"
+    "languagePanel": {
+      "title": "बॉट की भाषा",
+      "intro": "कमांड, पैनल और जवाब यहाँ चुनी गई भाषा में दिखते हैं।",
+      "current": "मौजूदा भाषा",
+      "currentHint": "कमांड के नाम भी भाषा के साथ बदलते हैं — हेल्प कमांड `{{help}}` है।",
+      "pick": "भाषा चुनें…",
+      "changed": "भाषा **{{lang}}** पर सेट हो गई। हेल्प कमांड अब `{{help}}` है।",
+      "same": "बॉट पहले से **{{lang}}** बोलता है।",
+      "failed": "भाषा सेव नहीं हो सकी। थोड़ी देर बाद फिर कोशिश करें।",
+      "refresh": "रीफ़्रेश",
+      "webPanel": "वेब पैनल",
+      "footer": "सिर्फ़ एडमिन · हर सर्वर की अपनी भाषा होती है",
+      "noPerm": "बॉट की भाषा बदलने के लिए **Administrator** अनुमति चाहिए।"
     },
     "prefix": {
       "noArgs": "प्रीफ़िक्स: {{prefix}}",

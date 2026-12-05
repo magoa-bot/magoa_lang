@@ -30,42 +30,25 @@
     "message": "يجب أن تصوّت لاستخدام هذا الأمر.\nصوّت [من هنا]({{voteUrl}})."
   },
   "botMentioned": {
-    "embed": {
-      "description": "البادئة: `{{prefix}}`\nقائمة المساعدة: `{{prefix}}help`",
-      "fields": {
-        "name": "روابط",
-        "value": "الدعوة والدعم والتصويت والمزيد في الأزرار أدناه."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "مرحبًا، أنا {{bot}}",
+      "intro": "بوت متعدد الاستخدامات يحمي سيرفرك ويديره ويضفي عليه الحيوية.",
+      "prefix": "البادئة",
+      "prefixHint": "كل أمر يبدأ بها. جرّب `{{help}}`.",
+      "commands": "الأوامر",
+      "commandsHint": "`{{help}}` يعرض كل الأوامر مرتبة حسب الفئة.",
+      "commandsButton": "قائمة الأوامر",
+      "language": "اللغة",
+      "languageHint": "غيّرها بـ `{{lang}}` — 16 لغة.",
+      "languageButton": "تغيير",
+      "dashboard": "لوحة الويب",
+      "dashboardHint": "كل إعدادات هذا السيرفر في متصفحك.",
+      "dashboardButton": "فتح",
+      "invite": "دعوة",
+      "support": "الدعم",
+      "vote": "تصويت",
+      "docs": "التوثيق"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "فترة الهدية مفعّلة"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "لغة البوت",
+      "intro": "تظهر الأوامر واللوحات والردود باللغة التي تختارها هنا.",
+      "current": "اللغة الحالية",
+      "currentHint": "أسماء الأوامر تتبع اللغة أيضًا — أمر المساعدة هو `{{help}}`.",
+      "pick": "اختر لغة…",
+      "changed": "تم ضبط اللغة على **{{lang}}**. أمر المساعدة الآن `{{help}}`.",
+      "same": "البوت يتحدث **{{lang}}** بالفعل.",
+      "failed": "تعذر حفظ اللغة. حاول مرة أخرى بعد قليل.",
+      "refresh": "تحديث",
+      "webPanel": "لوحة الويب",
+      "footer": "للمشرفين فقط · لكل سيرفر لغته الخاصة",
+      "noPerm": "تحتاج صلاحية **المسؤول** لتغيير لغة البوت."
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

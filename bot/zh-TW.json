@@ -30,42 +30,25 @@
     "message": "你需要投票才能使用此指令。\n[點此]({{voteUrl}})投票。"
   },
   "botMentioned": {
-    "embed": {
-      "description": "前綴：`{{prefix}}`\n說明選單：`{{prefix}}help`",
-      "fields": {
-        "name": "連結",
-        "value": "邀請、支援、投票等都在下方按鈕。"
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "你好，我是 {{bot}}",
+      "intro": "一款守護、管理並活絡你伺服器的多功能機器人。",
+      "prefix": "前綴",
+      "prefixHint": "所有指令都以它開頭。試試 `{{help}}`。",
+      "commands": "指令",
+      "commandsHint": "`{{help}}` 依類別顯示所有指令。",
+      "commandsButton": "指令列表",
+      "language": "語言",
+      "languageHint": "用 `{{lang}}` 更改 — 支援 16 種語言。",
+      "languageButton": "更改",
+      "dashboard": "網頁面板",
+      "dashboardHint": "在瀏覽器中管理此伺服器的所有設定。",
+      "dashboardButton": "開啟",
+      "invite": "邀請",
+      "support": "支援",
+      "vote": "投票",
+      "docs": "文件"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "贈送期進行中"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "機器人語言",
+      "intro": "指令、面板和回覆都會使用你在這裡選擇的語言。",
+      "current": "目前語言",
+      "currentHint": "指令名稱也會隨語言改變 — 說明指令是 `{{help}}`。",
+      "pick": "選擇語言…",
+      "changed": "語言已設為 **{{lang}}**。說明指令現在是 `{{help}}`。",
+      "same": "機器人已經在使用 **{{lang}}**。",
+      "failed": "無法儲存語言，請稍後再試。",
+      "refresh": "重新整理",
+      "webPanel": "網頁面板",
+      "footer": "僅限管理員 · 每個伺服器都有自己的語言",
+      "noPerm": "需要 **管理員** 權限才能更改機器人語言。"
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

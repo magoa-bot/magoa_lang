@@ -30,42 +30,25 @@
     "message": "このコマンドを使うには投票が必要です。\n[ここ]({{voteUrl}})から投票してね。"
   },
   "botMentioned": {
-    "embed": {
-      "description": "プレフィックス: `{{prefix}}`\nヘルプメニュー: `{{prefix}}help`",
-      "fields": {
-        "name": "リンク",
-        "value": "招待、サポート、投票などは下のボタンから。"
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "こんにちは、{{bot}} です",
+      "intro": "サーバーを守り、管理し、盛り上げる多機能ボットです。",
+      "prefix": "プレフィックス",
+      "prefixHint": "すべてのコマンドはこれで始まります。`{{help}}` を試してみてください。",
+      "commands": "コマンド",
+      "commandsHint": "`{{help}}` でカテゴリ別に全コマンドを表示します。",
+      "commandsButton": "コマンド一覧",
+      "language": "言語",
+      "languageHint": "`{{lang}}` で変更 — 16言語に対応。",
+      "languageButton": "変更",
+      "dashboard": "Webパネル",
+      "dashboardHint": "このサーバーのすべての設定をブラウザで。",
+      "dashboardButton": "開く",
+      "invite": "招待",
+      "support": "サポート",
+      "vote": "投票",
+      "docs": "ドキュメント"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "ギフト期間中"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "ボットの言語",
+      "intro": "コマンド、パネル、返信はここで選んだ言語で表示されます。",
+      "current": "現在の言語",
+      "currentHint": "コマンド名も言語に合わせて変わります — ヘルプコマンドは `{{help}}` です。",
+      "pick": "言語を選択…",
+      "changed": "言語を **{{lang}}** に設定しました。ヘルプコマンドは `{{help}}` になりました。",
+      "same": "ボットはすでに **{{lang}}** です。",
+      "failed": "言語を保存できませんでした。少ししてからもう一度お試しください。",
+      "refresh": "更新",
+      "webPanel": "Webパネル",
+      "footer": "管理者のみ · サーバーごとに言語を設定できます",
+      "noPerm": "ボットの言語を変更するには **管理者** 権限が必要です。"
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

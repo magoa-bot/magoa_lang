@@ -30,42 +30,25 @@
     "message": "Bu komut için oy vermen gerekiyor.\nOy vermek için [buraya]({{voteUrl}}) tıkla."
   },
   "botMentioned": {
-    "embed": {
-      "description": "Prefix: `{{prefix}}`\nYardım menüsü: `{{prefix}}yardım`",
-      "fields": {
-        "name": "Bağlantılar",
-        "value": "Davet, destek, oy ve diğer linkler aşağıdaki butonlarda."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Davet Et",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Destek Sunucusu",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Oy Ver",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Web Sitesi",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Dokümantasyon",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "Selam, ben {{bot}}",
+      "intro": "Sunucunu koruyan, yöneten ve hareketlendiren çok amaçlı bir bot.",
+      "prefix": "Önek",
+      "prefixHint": "Bütün komutlar bununla başlar. `{{help}}` yazmayı dene.",
+      "commands": "Komutlar",
+      "commandsHint": "`{{help}}` bütün komutları kategori kategori açar.",
+      "commandsButton": "Komut listesi",
+      "language": "Dil",
+      "languageHint": "`{{lang}}` ile değiştir — 16 dil var.",
+      "languageButton": "Değiştir",
+      "dashboard": "Web panel",
+      "dashboardHint": "Bu sunucunun bütün ayarları tarayıcında.",
+      "dashboardButton": "Aç",
+      "invite": "Davet et",
+      "support": "Destek",
+      "vote": "Oy ver",
+      "docs": "Belgeler"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "Hediye süresi açık"
   },
   "settings": {
-    "language": {
-      "select": "Dilini seç.",
-      "desc": "Şu anki dil: {{lang}}\nDeğiştirmek için menüden seç.",
-      "warning": "Dili değiştirince bot yalnızca o dilde cevap verir; komut adları da değişir. Örnek: Türkçe’de `yardım`, İngilizce’de `help`.",
-      "timeHasPassed": "15 saniye geçti; dil seçimi iptal edildi.",
-      "notYours": "Bu menü sana ait değil.",
-      "success": "Dil {{lang}} olarak ayarlandı."
+    "languagePanel": {
+      "title": "Bot dili",
+      "intro": "Komutlar, paneller ve cevaplar burada seçtiğin dilde gösterilir.",
+      "current": "Şu anki dil",
+      "currentHint": "Komut adları da dile göre değişir — yardım komutu `{{help}}`.",
+      "pick": "Bir dil seç…",
+      "changed": "Dil **{{lang}}** olarak ayarlandı. Yardım komutu artık `{{help}}`.",
+      "same": "Bot zaten **{{lang}}** konuşuyor.",
+      "failed": "Dil kaydedilemedi, birazdan tekrar dene.",
+      "refresh": "Yenile",
+      "webPanel": "Web panel",
+      "footer": "Yalnız yöneticiler · her sunucunun kendi dili vardır",
+      "noPerm": "Botun dilini değiştirmek için **Yönetici** izni gerekir."
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

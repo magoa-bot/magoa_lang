@@ -30,42 +30,25 @@
     "message": "Musisz zagłosować, aby użyć tej komendy.\nZagłosuj [tutaj]({{voteUrl}})."
   },
   "botMentioned": {
-    "embed": {
-      "description": "Prefiks: `{{prefix}}`\nMenu pomocy: `{{prefix}}help`",
-      "fields": {
-        "name": "Linki",
-        "value": "Zaproszenie, wsparcie, głosowanie i więcej pod przyciskami poniżej."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "Cześć, jestem {{bot}}",
+      "intro": "Wszechstronny bot, który chroni, zarządza i ożywia twój serwer.",
+      "prefix": "Prefiks",
+      "prefixHint": "Każda komenda zaczyna się od niego. Spróbuj `{{help}}`.",
+      "commands": "Komendy",
+      "commandsHint": "`{{help}}` pokazuje wszystkie komendy według kategorii.",
+      "commandsButton": "Lista komend",
+      "language": "Język",
+      "languageHint": "Zmień przez `{{lang}}` — 16 języków.",
+      "languageButton": "Zmień",
+      "dashboard": "Panel WWW",
+      "dashboardHint": "Wszystkie ustawienia tego serwera w przeglądarce.",
+      "dashboardButton": "Otwórz",
+      "invite": "Zaproś",
+      "support": "Wsparcie",
+      "vote": "Głosuj",
+      "docs": "Dokumentacja"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "Trwa okres prezentowy"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "Język bota",
+      "intro": "Komendy, panele i odpowiedzi są w języku wybranym tutaj.",
+      "current": "Obecny język",
+      "currentHint": "Nazwy komend też zmieniają się z językiem — komenda pomocy to `{{help}}`.",
+      "pick": "Wybierz język…",
+      "changed": "Ustawiono język **{{lang}}**. Komenda pomocy to teraz `{{help}}`.",
+      "same": "Bot już mówi w języku **{{lang}}**.",
+      "failed": "Nie udało się zapisać języka. Spróbuj ponownie za chwilę.",
+      "refresh": "Odśwież",
+      "webPanel": "Panel WWW",
+      "footer": "Tylko administratorzy · każdy serwer ma własny język",
+      "noPerm": "Potrzebujesz uprawnienia **Administrator**, aby zmienić język bota."
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",

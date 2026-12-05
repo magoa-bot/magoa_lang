@@ -30,42 +30,25 @@
     "message": "이 명령어를 사용하려면 투표가 필요해요.\n[여기]({{voteUrl}})에서 투표하세요."
   },
   "botMentioned": {
-    "embed": {
-      "description": "접두사: `{{prefix}}`\n도움말 메뉴: `{{prefix}}help`",
-      "fields": {
-        "name": "링크",
-        "value": "초대, 지원, 투표 등은 아래 버튼에서 확인하세요."
-      }
-    },
-    "buttons": [
-      {
-        "style": "Link",
-        "name": "Invite",
-        "emoji": "🤖"
-      },
-      {
-        "style": "Link",
-        "name": "Support Server",
-        "tracked": "support",
-        "emoji": "📣"
-      },
-      {
-        "style": "Link",
-        "name": "Vote",
-        "tracked": "vote",
-        "emoji": "🎉"
-      },
-      {
-        "style": "Link",
-        "name": "Website",
-        "emoji": "🌐"
-      },
-      {
-        "style": "Link",
-        "name": "Documentation",
-        "emoji": "📚"
-      }
-    ]
+    "card": {
+      "title": "안녕하세요, {{bot}}입니다",
+      "intro": "서버를 지키고, 관리하고, 활기차게 만드는 다목적 봇입니다.",
+      "prefix": "접두사",
+      "prefixHint": "모든 명령어는 이것으로 시작합니다. `{{help}}`를 입력해 보세요.",
+      "commands": "명령어",
+      "commandsHint": "`{{help}}`는 모든 명령어를 카테고리별로 보여 줍니다.",
+      "commandsButton": "명령어 목록",
+      "language": "언어",
+      "languageHint": "`{{lang}}`로 변경 — 16개 언어.",
+      "languageButton": "변경",
+      "dashboard": "웹 패널",
+      "dashboardHint": "이 서버의 모든 설정을 브라우저에서.",
+      "dashboardButton": "열기",
+      "invite": "초대",
+      "support": "지원",
+      "vote": "투표",
+      "docs": "문서"
+    }
   },
   "secondsToTime": {
     "seconds": "s",
@@ -295,13 +278,19 @@
     "giftOn": "선물 기간 진행 중"
   },
   "settings": {
-    "language": {
-      "select": "Pick a language.",
-      "desc": "Current language: {{lang}}\nChoose from the menu to change it.",
-      "warning": "After you change the language, the bot replies only in that language — including command names. Example: `yardım` in Turkish, `help` in English.",
-      "timeHasPassed": "15 seconds passed; language selection cancelled.",
-      "notYours": "This menu isn't yours.",
-      "success": "Language set to {{lang}}."
+    "languagePanel": {
+      "title": "봇 언어",
+      "intro": "명령어, 패널, 답변이 여기서 고른 언어로 표시됩니다.",
+      "current": "현재 언어",
+      "currentHint": "명령어 이름도 언어에 따라 바뀝니다 — 도움말 명령어는 `{{help}}`입니다.",
+      "pick": "언어 선택…",
+      "changed": "언어가 **{{lang}}**(으)로 설정되었습니다. 이제 도움말 명령어는 `{{help}}`입니다.",
+      "same": "봇은 이미 **{{lang}}**(으)로 설정되어 있습니다.",
+      "failed": "언어를 저장하지 못했습니다. 잠시 후 다시 시도하세요.",
+      "refresh": "새로고침",
+      "webPanel": "웹 패널",
+      "footer": "관리자 전용 · 서버마다 언어를 따로 정할 수 있습니다",
+      "noPerm": "봇 언어를 바꾸려면 **관리자** 권한이 필요합니다."
     },
     "prefix": {
       "noArgs": "Prefix: {{prefix}}",
