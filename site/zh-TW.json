@@ -406,5 +406,8 @@
     "setupBack": "上一步",
     "setupFinish": "儲存並啟動",
     "setupSkip": "略過設定，顯示所有選項"
+  },
+  "bots": {
+    "customTitle": "我的專屬機器人"
   }
 }

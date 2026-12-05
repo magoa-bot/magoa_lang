@@ -2667,6 +2667,7 @@
     "devHint": "Jako deweloper widzisz też ukryte komendy i komendy onlyDev."
   },
   "bots": {
+    "customTitle": "Moje własne boty",
     "balance": "MAG",
     "paid": "Płatny",
     "free": "Darmowy",

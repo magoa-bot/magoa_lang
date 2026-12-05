@@ -406,5 +406,8 @@
     "setupBack": "戻る",
     "setupFinish": "保存して起動",
     "setupSkip": "設定をスキップしてすべての設定を表示"
+  },
+  "bots": {
+    "customTitle": "自分の専用ボット"
   }
 }

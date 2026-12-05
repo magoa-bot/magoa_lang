@@ -406,5 +406,8 @@
     "setupBack": "이전",
     "setupFinish": "저장하고 시작",
     "setupSkip": "설정 건너뛰고 전체 설정 보기"
+  },
+  "bots": {
+    "customTitle": "내 전용 봇"
   }
 }

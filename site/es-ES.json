@@ -2699,6 +2699,7 @@
     "devHint": "Como desarrollador también ves los comandos ocultos y onlyDev."
   },
   "bots": {
+    "customTitle": "Mis bots propios",
     "balance": "MAG",
     "paid": "De pago",
     "free": "Gratis",

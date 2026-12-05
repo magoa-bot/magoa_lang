@@ -406,5 +406,8 @@
     "setupBack": "Voltar",
     "setupFinish": "Salvar e iniciar",
     "setupSkip": "Pular configuração e ver todos os ajustes"
+  },
+  "bots": {
+    "customTitle": "Meus bots próprios"
   }
 }

@@ -2699,6 +2699,7 @@
     "devHint": "作为开发者，你还能看到隐藏和 onlyDev 命令。"
   },
   "bots": {
+    "customTitle": "我的专属机器人",
     "balance": "MAG",
     "paid": "付费",
     "free": "免费",

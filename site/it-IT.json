@@ -406,5 +406,8 @@
     "setupBack": "Indietro",
     "setupFinish": "Salva e avvia",
     "setupSkip": "Salta la configurazione, mostra tutte le impostazioni"
+  },
+  "bots": {
+    "customTitle": "I miei bot personali"
   }
 }

@@ -2667,6 +2667,7 @@
     "devHint": "As a developer you also see hidden and onlyDev commands."
   },
   "bots": {
+    "customTitle": "My custom bots",
     "balance": "MAG",
     "paid": "Paid",
     "free": "Free",
