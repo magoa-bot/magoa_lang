@@ -1310,6 +1310,10 @@
       "mediaBlocked": "This channel uses the media channel info message, so the sticky message is not shown there."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} used",
+      "upgradeHint": "{{level}} allows {{limit}}",
+      "limitReached": "You reached your plan's limit ({{limit}}).",
+      "upgradeLink": "{{level}} allows {{limit}}: [See Premium]({{url}})",
       "on": "On",
       "off": "Off",
       "enable": "Turn on",

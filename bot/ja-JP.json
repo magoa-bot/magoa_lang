@@ -1310,6 +1310,10 @@
       "mediaBlocked": "このチャンネルはメディアチャンネルの案内メッセージを使っているため、固定メッセージは表示されません。"
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} 使用中",
+      "upgradeHint": "{{level}} で {{limit}}",
+      "limitReached": "プランの上限に達しました（{{limit}}）。",
+      "upgradeLink": "{{level}} で {{limit}} に増えます：[Premium を見る]({{url}})",
       "on": "オン",
       "off": "オフ",
       "enable": "オンにする",

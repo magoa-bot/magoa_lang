@@ -1310,6 +1310,10 @@
       "mediaBlocked": "此频道使用媒体频道的说明消息，因此不会显示置底消息。"
     },
     "common": {
+      "limitCount": "已用 {{count}}/{{limit}}",
+      "upgradeHint": "{{level}} 可用 {{limit}}",
+      "limitReached": "已达到当前方案的上限（{{limit}}）。",
+      "upgradeLink": "{{level}} 可用 {{limit}}：[查看 Premium]({{url}})",
       "on": "已开启",
       "off": "已关闭",
       "enable": "开启",

@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Questo canale usa il messaggio informativo del canale media, quindi il messaggio fisso non appare lì."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} usati",
+      "upgradeHint": "{{level}} consente {{limit}}",
+      "limitReached": "Hai raggiunto il limite del tuo piano ({{limit}}).",
+      "upgradeLink": "{{level}} consente {{limit}}: [Vedi Premium]({{url}})",
       "on": "Attivo",
       "off": "Disattivo",
       "enable": "Attiva",

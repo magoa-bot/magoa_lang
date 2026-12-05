@@ -1310,6 +1310,10 @@
       "mediaBlocked": "यह चैनल मीडिया चैनल का सूचना संदेश इस्तेमाल करता है, इसलिए वहाँ स्टिकी संदेश नहीं दिखता।"
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} इस्तेमाल",
+      "upgradeHint": "{{level}} में {{limit}}",
+      "limitReached": "आप अपने प्लान की सीमा तक पहुँच गए ({{limit}})।",
+      "upgradeLink": "{{level}} में {{limit}}: [Premium देखें]({{url}})",
       "on": "चालू",
       "off": "बंद",
       "enable": "चालू करें",

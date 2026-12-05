@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Ten kanał używa wiadomości informacyjnej kanału mediów, więc przyklejona wiadomość się tam nie pokazuje."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} użyte",
+      "upgradeHint": "{{level}} pozwala na {{limit}}",
+      "limitReached": "Osiągnięto limit planu ({{limit}}).",
+      "upgradeLink": "{{level}} pozwala na {{limit}}: [Zobacz Premium]({{url}})",
       "on": "Włączone",
       "off": "Wyłączone",
       "enable": "Włącz",

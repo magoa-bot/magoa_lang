@@ -1310,6 +1310,10 @@
       "mediaBlocked": "이 채널은 미디어 채널 안내 메시지를 사용하므로 고정 메시지가 표시되지 않습니다."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} 사용 중",
+      "upgradeHint": "{{level}}에서 {{limit}}",
+      "limitReached": "플랜 한도에 도달했습니다 ({{limit}}).",
+      "upgradeLink": "{{level}}에서 {{limit}}개: [Premium 보기]({{url}})",
       "on": "켜짐",
       "off": "꺼짐",
       "enable": "켜기",

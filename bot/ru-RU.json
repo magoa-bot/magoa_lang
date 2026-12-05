@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Этот канал использует инфо-сообщение медиаканала, поэтому закреплённое сообщение там не показывается."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} занято",
+      "upgradeHint": "{{level}} даёт {{limit}}",
+      "limitReached": "Достигнут лимит твоего плана ({{limit}}).",
+      "upgradeLink": "{{level}} даёт {{limit}}: [Смотреть Premium]({{url}})",
       "on": "Вкл",
       "off": "Выкл",
       "enable": "Включить",

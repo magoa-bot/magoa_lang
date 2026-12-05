@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Ce salon utilise le message d'info du salon média, le message épinglé n'y est donc pas affiché."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} utilisés",
+      "upgradeHint": "{{level}} permet {{limit}}",
+      "limitReached": "Tu as atteint la limite de ton offre ({{limit}}).",
+      "upgradeLink": "{{level}} permet {{limit}} : [Voir Premium]({{url}})",
       "on": "Activé",
       "off": "Désactivé",
       "enable": "Activer",

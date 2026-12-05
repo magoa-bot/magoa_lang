@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Bu kanal medya kanalı bilgi mesajını kullanıyor, yapışkan mesaj orada gösterilmez."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} kullanıldı",
+      "upgradeHint": "{{level}} ile {{limit}}",
+      "limitReached": "Planındaki sınıra ulaştın ({{limit}}).",
+      "upgradeLink": "{{level}} ile {{limit}} olur: [Premium'a bak]({{url}})",
       "on": "Açık",
       "off": "Kapalı",
       "enable": "Aç",

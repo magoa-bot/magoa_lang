@@ -1310,6 +1310,10 @@
       "mediaBlocked": "هذه القناة تستخدم رسالة معلومات قناة الوسائط، لذا لا تظهر الرسالة المثبتة فيها."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} مستخدم",
+      "upgradeHint": "{{level}} يتيح {{limit}}",
+      "limitReached": "وصلت إلى حد خطتك ({{limit}}).",
+      "upgradeLink": "{{level}} يتيح {{limit}}: [عرض Premium]({{url}})",
       "on": "مفعّل",
       "off": "معطّل",
       "enable": "تفعيل",

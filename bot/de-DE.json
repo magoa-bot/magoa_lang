@@ -1310,6 +1310,10 @@
       "mediaBlocked": "Dieser Kanal nutzt die Info-Nachricht des Medienkanals, daher erscheint die angeheftete Nachricht dort nicht."
     },
     "common": {
+      "limitCount": "{{count}}/{{limit}} genutzt",
+      "upgradeHint": "{{level}} erlaubt {{limit}}",
+      "limitReached": "Du hast das Limit deines Plans erreicht ({{limit}}).",
+      "upgradeLink": "{{level}} erlaubt {{limit}}: [Premium ansehen]({{url}})",
       "on": "An",
       "off": "Aus",
       "enable": "Einschalten",
