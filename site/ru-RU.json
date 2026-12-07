@@ -3,6 +3,8 @@
     "missing": "[нет перевода: {{str}}]"
   },
   "nav": {
+    "levels": "Уровни",
+    "economy": "Экономика",
     "engage": "Вовлечённость",
     "automation": "Автоматизация",
     "home": "Главная",
@@ -62,6 +64,7 @@
     "weatherNotify": "Погодные предупреждения",
     "marketNotify": "Ценовые оповещения",
     "tvNotify": "Серии сериалов",
+    "movieNotify": "Премьеры фильмов",
     "mangaNotify": "Главы манги",
     "steamPriceNotify": "Цены в Steam",
     "patchNotify": "Патчноуты",

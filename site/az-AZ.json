@@ -3,6 +3,8 @@
     "missing": "[yoxdur: {{str}}]"
   },
   "nav": {
+    "levels": "Səviyyələr",
+    "economy": "İqtisadiyyat",
     "engage": "Qarşılıqlı əlaqə",
     "automation": "Avtomatlaşdırma",
     "home": "Ana səhifə",
@@ -65,6 +67,7 @@
     "weatherNotify": "Hava xəbərdarlıqları",
     "marketNotify": "Qiymət xəbərdarlıqları",
     "tvNotify": "Serial seriyaları",
+    "movieNotify": "Film çıxışları",
     "mangaNotify": "Manqa fəsilləri",
     "steamPriceNotify": "Steam qiymət izləmə",
     "patchNotify": "Yamaq qeydləri",

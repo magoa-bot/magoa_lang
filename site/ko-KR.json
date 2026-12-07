@@ -3,6 +3,8 @@
     "missing": "[번역 없음: {{str}}]"
   },
   "nav": {
+    "levels": "레벨",
+    "economy": "경제",
     "engage": "참여",
     "automation": "자동화",
     "home": "홈",
@@ -62,6 +64,7 @@
     "weatherNotify": "날씨 경보",
     "marketNotify": "가격 알림",
     "tvNotify": "드라마 에피소드",
+    "movieNotify": "영화 개봉",
     "mangaNotify": "만화 새 챕터",
     "steamPriceNotify": "Steam 가격 추적",
     "patchNotify": "패치 노트",

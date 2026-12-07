@@ -3,6 +3,8 @@
     "missing": "[缺少翻譯：{{str}}]"
   },
   "nav": {
+    "levels": "等級",
+    "economy": "經濟",
     "engage": "互動",
     "automation": "自動化",
     "home": "首頁",
@@ -62,6 +64,7 @@
     "weatherNotify": "天氣警報",
     "marketNotify": "價格提醒",
     "tvNotify": "劇集更新",
+    "movieNotify": "電影上映",
     "mangaNotify": "漫畫章節",
     "steamPriceNotify": "Steam 價格追蹤",
     "patchNotify": "更新說明",

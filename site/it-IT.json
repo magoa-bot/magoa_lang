@@ -3,6 +3,8 @@
     "missing": "[mancante: {{str}}]"
   },
   "nav": {
+    "levels": "Livelli",
+    "economy": "Economia",
     "engage": "Coinvolgimento",
     "automation": "Automazione",
     "home": "Home",
@@ -62,6 +64,7 @@
     "weatherNotify": "Allerte meteo",
     "marketNotify": "Allerte prezzi",
     "tvNotify": "Episodi delle serie",
+    "movieNotify": "Uscite di film",
     "mangaNotify": "Capitoli manga",
     "steamPriceNotify": "Prezzi Steam",
     "patchNotify": "Note delle patch",

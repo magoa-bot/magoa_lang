@@ -3,6 +3,8 @@
     "missing": "[未翻訳: {{str}}]"
   },
   "nav": {
+    "levels": "レベル",
+    "economy": "経済",
     "engage": "エンゲージメント",
     "automation": "自動化",
     "home": "ホーム",
@@ -62,6 +64,7 @@
     "weatherNotify": "気象アラート",
     "marketNotify": "価格アラート",
     "tvNotify": "ドラマのエピソード",
+    "movieNotify": "映画の公開",
     "mangaNotify": "漫画の新章",
     "steamPriceNotify": "Steam 価格トラッカー",
     "patchNotify": "パッチノート",

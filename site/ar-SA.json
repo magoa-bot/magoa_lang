@@ -3,6 +3,8 @@
     "missing": "[غير مترجم: {{str}}]"
   },
   "nav": {
+    "levels": "المستويات",
+    "economy": "الاقتصاد",
     "engage": "التفاعل",
     "automation": "الأتمتة",
     "home": "الرئيسية",
@@ -62,6 +64,7 @@
     "weatherNotify": "تنبيهات الطقس",
     "marketNotify": "تنبيهات الأسعار",
     "tvNotify": "حلقات المسلسلات",
+    "movieNotify": "إصدارات الأفلام",
     "mangaNotify": "فصول المانغا",
     "steamPriceNotify": "أسعار Steam",
     "patchNotify": "ملاحظات التحديث",
