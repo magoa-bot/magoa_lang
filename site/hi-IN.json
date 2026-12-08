@@ -3338,7 +3338,7 @@
   },
   "market": {
     "title": "Market",
-    "subtitle": "iyzico से MAG पैक ख़रीदें। Premium पेज पर MAG को Premium प्लान और कस्टम बॉट पर ख़र्च करें।",
+    "subtitle": "कार्ड से MAG पैक ख़रीदें; भुगतान पक्का होते ही वे आपके खाते में जुड़ जाते हैं। Premium पेज पर MAG को Premium प्लान और कस्टम बॉट पर खर्च करें।",
     "balance": "MAG",
     "goPremium": "Premium पर ख़र्च करें",
     "packsSection": "MAG पैक",
@@ -3401,7 +3401,7 @@
     "magCredit": "जमा होने वाला MAG",
     "payTry": "भुगतान पर आगे बढ़ें",
     "payMag": "MAG से भुगतान करें",
-    "payProTry": "10 TRY भुगतान करें (iyzico)",
+    "payProTry": "कार्ड से 10 TRY भुगतान करें",
     "loginPay": "भुगतान के लिए लॉग इन करें",
     "paying": "काम चल रहा है…",
     "back": "वापस",

@@ -3338,7 +3338,7 @@
   },
   "market": {
     "title": "商店",
-    "subtitle": "用 iyzico 购买 MAG 礼包。在 Premium 页面把 MAG 用于 Premium 套餐和自定义机器人。",
+    "subtitle": "用银行卡购买 MAG 礼包，付款确认后立即到账。在 Premium 页面把 MAG 用于 Premium 套餐和自定义机器人。",
     "balance": "MAG",
     "goPremium": "用于 Premium",
     "packsSection": "MAG 礼包",
@@ -3401,7 +3401,7 @@
     "magCredit": "将到账的 MAG",
     "payTry": "继续付款",
     "payMag": "用 MAG 支付",
-    "payProTry": "支付 10 TRY（iyzico）",
+    "payProTry": "用银行卡支付 10 TRY",
     "loginPay": "登录后付款",
     "paying": "处理中…",
     "back": "返回",

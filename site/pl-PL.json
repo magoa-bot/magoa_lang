@@ -3306,7 +3306,7 @@
   },
   "market": {
     "title": "Market",
-    "subtitle": "Kupuj pakiety MAG przez iyzico. Wydawaj MAG na plany Premium i własnego bota na stronie Premium.",
+    "subtitle": "Kupuj pakiety MAG kartą; trafiają na konto od razu po potwierdzeniu płatności. Wydawaj MAG na plany Premium i własnego bota na stronie Premium.",
     "balance": "MAG",
     "goPremium": "Wydaj w Premium",
     "packsSection": "Pakiety MAG",
@@ -3369,7 +3369,7 @@
     "magCredit": "MAG do dodania",
     "payTry": "Przejdź do płatności",
     "payMag": "Zapłać MAG",
-    "payProTry": "Zapłać 10 TRY (iyzico)",
+    "payProTry": "Zapłać 10 TRY kartą",
     "loginPay": "Zaloguj się, aby zapłacić",
     "paying": "Przetwarzanie…",
     "back": "Wstecz",

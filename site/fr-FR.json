@@ -3338,7 +3338,7 @@
   },
   "market": {
     "title": "Market",
-    "subtitle": "Achète des packs de MAG avec iyzico. Dépense tes MAG dans les offres Premium et le bot personnalisé depuis la page Premium.",
+    "subtitle": "Achète des packs de MAG par carte ; ils arrivent sur ton compte dès que le paiement est confirmé. Dépense tes MAG dans les offres Premium et le bot personnalisé depuis la page Premium.",
     "balance": "MAG",
     "goPremium": "Dépenser dans Premium",
     "packsSection": "Packs de MAG",
@@ -3401,7 +3401,7 @@
     "magCredit": "MAG à créditer",
     "payTry": "Continuer vers le paiement",
     "payMag": "Payer en MAG",
-    "payProTry": "Payer 10 TRY (iyzico)",
+    "payProTry": "Payer 10 TRY par carte",
     "loginPay": "Connecte-toi pour payer",
     "paying": "En cours…",
     "back": "Retour",
