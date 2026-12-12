@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "中文",
     "missing": "缺少翻译：{{str}}"
@@ -265,7 +265,7 @@
     "title": "高级版",
     "intro": "你的等级、特权和席位。",
     "you": "你",
-    "server": "此服务器",
+    "server": "本服务器",
     "userNone": "没有生效的高级版。",
     "serverNone": "本服务器没有高级版。",
     "ends": "到期 {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "将创建一个新分类、隐藏的管理频道和语音频道。",
       "yesSetup": "是，设置",
       "created": "已就绪。成员进入 {{channel}} 即会获得房间。",
-      "staffHello": "私人房间已设置好。此频道仅工作人员可见。",
+      "staffHello": "私人房间已设置好。此频道仅工作人员可见；新房间会沿用 {{channel}} 的设置。",
       "limitReached": "已达到设置上限。",
       "noManageChannels": "机器人需要管理频道权限才能创建频道。",
       "hubTitle": "私人房间设置",

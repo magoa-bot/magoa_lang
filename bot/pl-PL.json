@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Polski",
     "missing": "Brak tłumaczenia: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "Premium",
     "intro": "Twój poziom, korzyści i miejsca.",
-    "you": "You",
-    "server": "This server",
+    "you": "Ty",
+    "server": "Ten serwer",
     "userNone": "Brak aktywnego premium.",
     "serverNone": "Ten serwer nie ma premium.",
     "ends": "Koniec {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Zostaną utworzone kategoria, ukryty kanał ekipy i kanał głosowy.",
       "yesSetup": "Tak, skonfiguruj",
       "created": "Gotowe. Członkowie dostają pokój po wejściu na {{channel}}.",
-      "staffHello": "Prywatne pokoje są skonfigurowane. Ten kanał widzi tylko ekipa.",
+      "staffHello": "Prywatne pokoje są skonfigurowane. Ten kanał widzi tylko ekipa; nowe pokoje przejmują ustawienia z {{channel}}.",
       "limitReached": "Osiągnąłeś limit konfiguracji.",
       "noManageChannels": "Bot potrzebuje Zarządzania kanałami, by tworzyć kanały.",
       "hubTitle": "Konfiguracja prywatnych pokoi",

@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Português",
     "missing": "Tradução ausente: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "Premium",
     "intro": "Seu nível, vantagens e vagas.",
-    "you": "You",
-    "server": "This server",
+    "you": "Você",
+    "server": "Este servidor",
     "userNone": "Nenhum premium ativo.",
     "serverNone": "Este servidor não tem premium.",
     "ends": "Termina {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Serão criados uma categoria, um canal da equipe oculto e um canal de voz.",
       "yesSetup": "Sim, configurar",
       "created": "Pronto. Os membros ganham uma sala ao entrar em {{channel}}.",
-      "staffHello": "As salas privadas estão configuradas. Só a equipe vê este canal.",
+      "staffHello": "As salas privadas estão configuradas. Só a equipe vê este canal; as salas novas herdam as configurações de {{channel}}.",
       "limitReached": "Você chegou ao limite de configurações.",
       "noManageChannels": "O bot precisa de Gerenciar canais para criar canais.",
       "hubTitle": "Configuração de salas privadas",

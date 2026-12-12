@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Español",
     "missing": "Falta la traducción: {{str}}"
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Se crearán una categoría nueva, un canal de staff oculto y un canal de voz.",
       "yesSetup": "Sí, configurar",
       "created": "Listo. Los miembros reciben una sala al entrar en {{channel}}.",
-      "staffHello": "Las salas privadas están configuradas. Solo el staff ve este canal.",
+      "staffHello": "Las salas privadas están configuradas. Solo el staff ve este canal; las salas nuevas heredan los ajustes de {{channel}}.",
       "limitReached": "Llegaste a tu límite de configuraciones.",
       "noManageChannels": "El bot necesita Gestionar canales para crear canales.",
       "hubTitle": "Configuración de salas privadas",

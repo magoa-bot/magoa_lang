@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Italiano",
     "missing": "Traduzione mancante: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "Premium",
     "intro": "Il tuo livello, vantaggi e posti.",
-    "you": "You",
-    "server": "This server",
+    "you": "Tu",
+    "server": "Questo server",
     "userNone": "Nessun premium attivo.",
     "serverNone": "Questo server non ha premium.",
     "ends": "Scade {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Verranno creati una categoria, un canale staff nascosto e un canale vocale.",
       "yesSetup": "Sì, configura",
       "created": "Pronto. I membri ricevono una stanza entrando in {{channel}}.",
-      "staffHello": "Le stanze private sono configurate. Solo lo staff vede questo canale.",
+      "staffHello": "Le stanze private sono configurate. Solo lo staff vede questo canale; le nuove stanze ereditano le impostazioni di {{channel}}.",
       "limitReached": "Hai raggiunto il limite di configurazioni.",
       "noManageChannels": "Il bot ha bisogno di Gestire i canali per crearli.",
       "hubTitle": "Configurazione stanze private",

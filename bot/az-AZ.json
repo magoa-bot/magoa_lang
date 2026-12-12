@@ -470,7 +470,7 @@
       "noDuration": "Zəhmət olmasa bir müddət göstərin (məsələn: 10m, 1h, 1d).",
       "invalidDuration": "Zəhmət olmasa 10 saniyə ilə 28 gün arasında etibarlı bir müddət göstərin.",
       "error": "İstifadəçi susdurula bilmədi. İcazələrimi və ya rol iyerarxiyasını yoxlayın.",
-      "success": "Uğurla **{{user}}**, {{duration}} müddətinə susduruldu. (Vaka #{{caseId}})",
+      "success": "Uğurla **{{user}}**, {{duration}} müddətinə susduruldu. Bitmə: {{until}}. (Vaka #{{caseId}})",
       "roleOnly": "Yalnızca mute rolü verildi; Discord timeout uygulanamadı.",
       "roleFailed": "Mute rolü verilemedi — bot rolü mute rolünün üstünde olmalı.",
       "noMuteRole": "Mute rolü seçilmemiş. Panel → Moderasyon’dan mute rolü seç veya yöntemi Timeout yap."
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Yeni kateqoriya, gizli idarə kanalı və səs kanalı yaradılacaq.",
       "yesSetup": "Bəli, qur",
       "created": "Quraşdırma hazırdır. Üzvlər {{channel}} kanalına girəndə otaq açılır.",
-      "staffHello": "Xüsusi otaq sistemi quruldu. Bu kanalı yalnız səlahiyyətlilər görür.",
+      "staffHello": "Xüsusi otaq sistemi quruldu. Bu kanalı yalnız səlahiyyətlilər görür; yeni otaqlar {{channel}} kanalının ayarları ilə açılır.",
       "limitReached": "Quraşdırma limitinə çatdın.",
       "noManageChannels": "Kanal yaratmaq üçün botun Kanalları idarə et icazəsi olmalıdır.",
       "hubTitle": "Xüsusi otaq quraşdırması",
