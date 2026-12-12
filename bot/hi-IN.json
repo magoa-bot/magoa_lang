@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "आपको यह कमांड इस्तेमाल करने की अनुमति नहीं है।",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "कोई कारण नहीं दिया गया",
     "notInServer": "यूज़र सर्वर में नहीं है।",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} इस्तेमाल",
+      "frozenTag": "रुका हुआ: Premium सीमा से बाहर",
+      "frozenNote": "{{count}} आइटम Premium सीमा से बाहर होने के कारण रोके गए हैं। कुछ भी हटाया नहीं गया; Premium नवीनीकरण पर ये फिर चलेंगे, या जगह बनाने के लिए एक हटाएँ।",
       "upgradeHint": "{{level}} में {{limit}}",
       "limitReached": "आप अपने प्लान की सीमा तक पहुँच गए ({{limit}})।",
       "upgradeLink": "{{level}} में {{limit}}: [Premium देखें]({{url}})",

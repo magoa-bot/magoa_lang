@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "Bu komutu istifadə etmək üçün icazəniz yoxdur.",
+    "targetHigher": "Bu üyenin rolü seninkine eşit ya da daha yüksek; ona işlem yapamazsın.",
+    "roleHigher": "Bu rol senin en yüksek rolüne eşit ya da daha yüksek; veremezsin.",
     "noReason": "Səbəb göstərilməyib",
     "notInServer": "İstifadəçi serverdə tapılmadı.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} istifadə olunub",
+      "frozenTag": "Dayandırıldı: Premium limitindən kənar",
+      "frozenNote": "{{count}} element Premium limitindən kənarda olduğu üçün dayandırıldı. Heç nə silinmədi; Premium yenilənəndə özü başlayır və ya birini silib yer aça bilərsən.",
       "upgradeHint": "{{level}} ilə {{limit}}",
       "limitReached": "Planının limitinə çatdın ({{limit}}).",
       "upgradeLink": "{{level}} ilə {{limit}} olur: [Premium-a bax]({{url}})",

@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "You don't have permission to use this command.",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "No reason provided",
     "notInServer": "User isn't in the server.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} مستخدم",
+      "frozenTag": "متوقف: خارج حد Premium",
+      "frozenNote": "تم إيقاف {{count}} عنصر لأنها خارج حد Premium. لم يُحذف شيء؛ تعود للعمل عند تجديد Premium، أو احذف واحدًا لإفساح المجال.",
       "upgradeHint": "{{level}} يتيح {{limit}}",
       "limitReached": "وصلت إلى حد خطتك ({{limit}}).",
       "upgradeLink": "{{level}} يتيح {{limit}}: [عرض Premium]({{url}})",

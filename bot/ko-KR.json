@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "You don't have permission to use this command.",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "No reason provided",
     "notInServer": "User isn't in the server.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} 사용 중",
+      "frozenTag": "일시 중지: Premium 한도 밖",
+      "frozenNote": "{{count}}개 항목이 Premium 한도를 넘어 일시 중지되었습니다. 삭제된 것은 없으며 Premium을 갱신하면 다시 작동합니다. 하나를 삭제해 자리를 비울 수도 있습니다.",
       "upgradeHint": "{{level}}에서 {{limit}}",
       "limitReached": "플랜 한도에 도달했습니다 ({{limit}}).",
       "upgradeLink": "{{level}}에서 {{limit}}개: [Premium 보기]({{url}})",

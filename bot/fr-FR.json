@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "Tu n’as pas la permission d’utiliser cette commande.",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "Aucune raison fournie",
     "notInServer": "Cet utilisateur n’est pas sur le serveur.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} utilisés",
+      "frozenTag": "En pause : hors de ta limite Premium",
+      "frozenNote": "{{count}} élément(s) sont en pause car ils dépassent ta limite Premium. Rien n'a été supprimé ; ils reprennent au renouvellement de Premium, ou retire-en un pour libérer une place.",
       "upgradeHint": "{{level}} permet {{limit}}",
       "limitReached": "Tu as atteint la limite de ton offre ({{limit}}).",
       "upgradeLink": "{{level}} permet {{limit}} : [Voir Premium]({{url}})",

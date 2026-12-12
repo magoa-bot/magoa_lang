@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "You don't have permission to use this command.",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "No reason provided",
     "notInServer": "User isn't in the server.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} 使用中",
+      "frozenTag": "停止中: Premium の上限外",
+      "frozenNote": "{{count}} 件が Premium の上限を超えているため停止中です。削除はされていません。Premium を更新すると再開します。1 件削除して枠を空けることもできます。",
       "upgradeHint": "{{level}} で {{limit}}",
       "limitReached": "プランの上限に達しました（{{limit}}）。",
       "upgradeLink": "{{level}} で {{limit}} に増えます：[Premium を見る]({{url}})",

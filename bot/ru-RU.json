@@ -446,6 +446,8 @@
   },
   "moderation": {
     "noPermission": "You don't have permission to use this command.",
+    "targetHigher": "This member's top role is equal to or higher than yours, so you can't act on them.",
+    "roleHigher": "This role is equal to or higher than your top role, so you can't give it.",
     "noReason": "No reason provided",
     "notInServer": "User isn't in the server.",
     "warn": {
@@ -2395,6 +2397,8 @@
     },
     "common": {
       "limitCount": "{{count}}/{{limit}} занято",
+      "frozenTag": "Приостановлено: вне лимита Premium",
+      "frozenNote": "{{count}} элемент(ов) приостановлено, так как они вне лимита Premium. Ничего не удалено; они заработают после продления Premium, или удалите один, чтобы освободить место.",
       "upgradeHint": "{{level}} даёт {{limit}}",
       "limitReached": "Достигнут лимит твоего плана ({{limit}}).",
       "upgradeLink": "{{level}} даёт {{limit}}: [Смотреть Premium]({{url}})",
