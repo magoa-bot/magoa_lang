@@ -684,6 +684,23 @@
     "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "Pong!",
+      "measuring": "測定中…",
+      "good": "すべて快適に動いています。",
+      "ok": "少し遅いですが動いています。",
+      "bad": "現在遅くなっています。Discordかサーバーが混雑している可能性があります。",
+      "roundTrip": "メッセージの往復",
+      "roundTripHint": "メッセージが届いて返信が戻るまで",
+      "gateway": "Discord接続",
+      "gatewayHint": "ボットとDiscordの常時接続",
+      "database": "データベース",
+      "databaseHint": "設定を読み書きする場所",
+      "noAnswer": "応答なし",
+      "shard": "シャード {{n}}/{{total}}",
+      "uptime": "起動 {{time}}",
+      "again": "もう一度測る"
+    },
     "botCards": {
       "supportTitle": "サポート",
       "supportIntro": "問題や質問がありますか？ こちらからご連絡ください。",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "1時間の警告上限 (1-100)",
       "badRule": "3つの値はすべて1〜100の整数にしてください。",
       "muteLabel": "ミュート時間 (例: 10m, 2h, 1d)",
-      "badMute": "時間は1秒〜30日です (例: 30s, 10m, 2h, 1d)。"
+      "badMute": "時間は1秒〜28日です (例: 30s, 10m, 2h, 1d)。"
     },
     "prefix": {
       "title": "プレフィックス",

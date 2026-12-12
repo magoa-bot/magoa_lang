@@ -684,6 +684,23 @@
     "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "Pong!",
+      "measuring": "Misurazione…",
+      "good": "Tutto è veloce.",
+      "ok": "Un po' lento, ma funziona.",
+      "bad": "Lento in questo momento; Discord o il server potrebbero essere carichi.",
+      "roundTrip": "Andata e ritorno del messaggio",
+      "roundTripHint": "Il tuo messaggio all'andata e la risposta al ritorno",
+      "gateway": "Connessione a Discord",
+      "gatewayHint": "Il collegamento continuo del bot con Discord",
+      "database": "Database",
+      "databaseHint": "Dove le impostazioni vengono lette e salvate",
+      "noAnswer": "nessuna risposta",
+      "shard": "Shard {{n}}/{{total}}",
+      "uptime": "avviato {{time}}",
+      "again": "Misura di nuovo"
+    },
     "botCards": {
       "supportTitle": "Supporto",
       "supportIntro": "Hai un problema o una domanda? Scrivici qui.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "Avvisi all'ora (1-100)",
       "badRule": "I tre valori devono essere interi da 1 a 100.",
       "muteLabel": "Durata (es. 10m, 2h, 1d)",
-      "badMute": "La durata va da 1 secondo a 30 giorni (es. 30s, 10m, 2h, 1d)."
+      "badMute": "La durata va da 1 secondo a 28 giorni (es. 30s, 10m, 2h, 1d)."
     },
     "prefix": {
       "title": "Prefisso",

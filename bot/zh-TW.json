@@ -684,6 +684,23 @@
     "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "Pong！",
+      "measuring": "正在測量…",
+      "good": "一切運作很快。",
+      "ok": "有點慢，但還能用。",
+      "bad": "現在較慢；Discord 或伺服器可能很忙。",
+      "roundTrip": "訊息往返",
+      "roundTripHint": "你的訊息送出到回覆返回",
+      "gateway": "Discord 連線",
+      "gatewayHint": "機器人與 Discord 的持續連線",
+      "database": "資料庫",
+      "databaseHint": "讀取和儲存設定的地方",
+      "noAnswer": "無回應",
+      "shard": "分片 {{n}}/{{total}}",
+      "uptime": "啟動於 {{time}}",
+      "again": "重新測量"
+    },
     "botCards": {
       "supportTitle": "支援",
       "supportIntro": "遇到問題或有疑問？在這裡聯絡我們。",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "每小時警告上限 (1-100)",
       "badRule": "三個值都必須是 1 到 100 的整數。",
       "muteLabel": "禁言時長（如 10m、2h、1d）",
-      "badMute": "時長須在 1 秒到 30 天之間（如 30s、10m、2h、1d）。"
+      "badMute": "時長須在 1 秒到 28 天之間（如 30s、10m、2h、1d）。"
     },
     "prefix": {
       "title": "前綴",

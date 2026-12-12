@@ -684,6 +684,23 @@
     "logSync": "Eşitleme bitti. {{added}} üyeye rol verildi, {{removed}} üyeden alındı."
   },
   "panels": {
+    "ping": {
+      "title": "Pong!",
+      "measuring": "Ölçülür…",
+      "good": "Hər şey sürətli işləyir.",
+      "ok": "Bir az yavaşdır, amma işləyir.",
+      "bad": "Hazırda yavaşdır; Discord və ya server yüklü ola bilər.",
+      "roundTrip": "Mesajın gediş-gəlişi",
+      "roundTripHint": "Mesajın getməsi və cavabın gəlməsi",
+      "gateway": "Discord bağlantısı",
+      "gatewayHint": "Botun Discord ilə daimi bağlantısı",
+      "database": "Verilənlər bazası",
+      "databaseHint": "Ayarların oxunub yazıldığı yer",
+      "noAnswer": "cavab yoxdur",
+      "shard": "Shard {{n}}/{{total}}",
+      "uptime": "başladı {{time}}",
+      "again": "Yenidən ölç"
+    },
     "botCards": {
       "supportTitle": "Dəstək",
       "supportIntro": "Problem və ya sualın var? Bizə buradan yaz.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "Saatlıq xəbərdarlıq limiti (1-100)",
       "badRule": "Üç dəyər də 1 ilə 100 arasında tam ədəd olmalıdır.",
       "muteLabel": "Səssizləşdirmə müddəti (məs. 10m, 2h, 1d)",
-      "badMute": "Müddət 1 saniyə ilə 30 gün arasında olmalıdır (məs. 30s, 10m, 2h, 1d)."
+      "badMute": "Müddət 1 saniyə ilə 28 gün arasında olmalıdır (məs. 30s, 10m, 2h, 1d)."
     },
     "prefix": {
       "title": "Prefiks",

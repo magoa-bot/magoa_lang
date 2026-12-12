@@ -684,6 +684,23 @@
     "logSync": "Sincronización terminada. Rol dado a {{added}} miembros y quitado a {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "¡Pong!",
+      "measuring": "Midiendo…",
+      "good": "Todo va rápido.",
+      "ok": "Algo lento, pero funciona.",
+      "bad": "Ahora va lento; Discord o el servidor pueden estar ocupados.",
+      "roundTrip": "Ida y vuelta del mensaje",
+      "roundTripHint": "Tu mensaje de ida y la respuesta de vuelta",
+      "gateway": "Conexión con Discord",
+      "gatewayHint": "El enlace continuo del bot con Discord",
+      "database": "Base de datos",
+      "databaseHint": "Donde se leen y guardan los ajustes",
+      "noAnswer": "sin respuesta",
+      "shard": "Shard {{n}}/{{total}}",
+      "uptime": "iniciado {{time}}",
+      "again": "Medir otra vez"
+    },
     "botCards": {
       "supportTitle": "Soporte",
       "supportIntro": "¿Tienes un problema o una pregunta? Escríbenos aquí.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "Avisos por hora (1-100)",
       "badRule": "Los tres valores deben ser enteros de 1 a 100.",
       "muteLabel": "Duración (p. ej. 10m, 2h, 1d)",
-      "badMute": "La duración debe ir de 1 segundo a 30 días (p. ej. 30s, 10m, 2h, 1d)."
+      "badMute": "La duración debe ir de 1 segundo a 28 días (p. ej. 30s, 10m, 2h, 1d)."
     },
     "prefix": {
       "title": "Prefijo",

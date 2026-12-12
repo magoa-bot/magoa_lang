@@ -684,6 +684,23 @@
     "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "Pong!",
+      "measuring": "측정 중…",
+      "good": "모두 빠르게 작동하고 있어요.",
+      "ok": "조금 느리지만 작동해요.",
+      "bad": "지금 느려요. Discord나 서버가 바쁠 수 있어요.",
+      "roundTrip": "메시지 왕복",
+      "roundTripHint": "메시지가 가고 답장이 오기까지",
+      "gateway": "Discord 연결",
+      "gatewayHint": "봇과 Discord의 상시 연결",
+      "database": "데이터베이스",
+      "databaseHint": "설정을 읽고 저장하는 곳",
+      "noAnswer": "응답 없음",
+      "shard": "샤드 {{n}}/{{total}}",
+      "uptime": "시작 {{time}}",
+      "again": "다시 측정"
+    },
     "botCards": {
       "supportTitle": "지원",
       "supportIntro": "문제나 질문이 있나요? 여기에서 문의하세요.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "시간당 경고 (1-100)",
       "badRule": "세 값 모두 1~100 사이 정수여야 합니다.",
       "muteLabel": "뮤트 시간 (예: 10m, 2h, 1d)",
-      "badMute": "시간은 1초~30일이어야 합니다 (예: 30s, 10m, 2h, 1d)."
+      "badMute": "시간은 1초~28일이어야 합니다 (예: 30s, 10m, 2h, 1d)."
     },
     "prefix": {
       "title": "접두사",

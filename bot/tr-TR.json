@@ -684,6 +684,23 @@
     "logSync": "Eşitleme bitti. {{added}} üyeye rol verildi, {{removed}} üyeden alındı."
   },
   "panels": {
+    "ping": {
+      "title": "Pong!",
+      "measuring": "Ölçülüyor…",
+      "good": "Her şey hızlı çalışıyor.",
+      "ok": "Biraz yavaş ama çalışıyor.",
+      "bad": "Şu an yavaş; Discord ya da sunucu yoğun olabilir.",
+      "roundTrip": "Mesaj gidiş-dönüşü",
+      "roundTripHint": "Mesajın gidip yanıtın gelmesi",
+      "gateway": "Discord bağlantısı",
+      "gatewayHint": "Botun Discord'la sürekli bağlantısı",
+      "database": "Veritabanı",
+      "databaseHint": "Ayarların okunup yazıldığı yer",
+      "noAnswer": "yanıt yok",
+      "shard": "Shard {{n}}/{{total}}",
+      "uptime": "açılış {{time}}",
+      "again": "Tekrar ölç"
+    },
     "botCards": {
       "supportTitle": "Destek",
       "supportIntro": "Bir sorun mu var, bir şey mi soracaksın? Buradan bize ulaşabilirsin.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "Saatlik uyarı sınırı (1-100)",
       "badRule": "Üç değer de 1 ile 100 arasında tam sayı olmalı.",
       "muteLabel": "Susturma süresi (ör. 10m, 2h, 1d)",
-      "badMute": "Süre 1 saniye ile 30 gün arasında olmalı (ör. 30s, 10m, 2h, 1d)."
+      "badMute": "Süre 1 saniye ile 28 gün arasında olmalı (ör. 30s, 10m, 2h, 1d)."
     },
     "prefix": {
       "title": "Prefix",

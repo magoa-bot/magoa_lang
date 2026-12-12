@@ -684,6 +684,23 @@
     "logSync": "Sync finished. Role given to {{added}} members, removed from {{removed}}."
   },
   "panels": {
+    "ping": {
+      "title": "بونغ!",
+      "measuring": "جارٍ القياس…",
+      "good": "كل شيء يعمل بسرعة.",
+      "ok": "بطيء قليلاً لكنه يعمل.",
+      "bad": "بطيء الآن؛ قد يكون Discord أو الخادم مشغولاً.",
+      "roundTrip": "ذهاب وإياب الرسالة",
+      "roundTripHint": "ذهاب رسالتك وعودة الرد",
+      "gateway": "الاتصال بـ Discord",
+      "gatewayHint": "اتصال البوت الدائم بـ Discord",
+      "database": "قاعدة البيانات",
+      "databaseHint": "حيث تُقرأ الإعدادات وتُحفظ",
+      "noAnswer": "لا يوجد رد",
+      "shard": "الشارد {{n}}/{{total}}",
+      "uptime": "بدأ {{time}}",
+      "again": "قِس مرة أخرى"
+    },
     "botCards": {
       "supportTitle": "الدعم",
       "supportIntro": "لديك مشكلة أو سؤال؟ تواصل معنا هنا.",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "التحذيرات في الساعة (1-100)",
       "badRule": "يجب أن تكون القيم الثلاث أعدادًا صحيحة من 1 إلى 100.",
       "muteLabel": "مدة الكتم (مثل 10m أو 2h أو 1d)",
-      "badMute": "المدة من ثانية واحدة إلى 30 يومًا (مثل 30s أو 10m أو 2h أو 1d)."
+      "badMute": "المدة من ثانية واحدة إلى 28 يومًا (مثل 30s أو 10m أو 2h أو 1d)."
     },
     "prefix": {
       "title": "البادئة",

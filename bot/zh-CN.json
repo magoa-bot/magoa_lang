@@ -684,6 +684,23 @@
     "logSync": "同步完成。{{added}} 名成员获得了角色，{{removed}} 名成员被移除了角色。"
   },
   "panels": {
+    "ping": {
+      "title": "Pong！",
+      "measuring": "正在测量…",
+      "good": "一切运行很快。",
+      "ok": "有点慢，但还能用。",
+      "bad": "现在较慢；Discord 或服务器可能很忙。",
+      "roundTrip": "消息往返",
+      "roundTripHint": "你的消息发出到回复返回",
+      "gateway": "Discord 连接",
+      "gatewayHint": "机器人与 Discord 的持续连接",
+      "database": "数据库",
+      "databaseHint": "读取和保存设置的地方",
+      "noAnswer": "无响应",
+      "shard": "分片 {{n}}/{{total}}",
+      "uptime": "启动于 {{time}}",
+      "again": "重新测量"
+    },
     "botCards": {
       "supportTitle": "支持",
       "supportIntro": "遇到问题或有疑问？在这里联系我们。",
@@ -1980,7 +1997,7 @@
       "warnsLabel": "每小时警告上限 (1-100)",
       "badRule": "三个值都必须是 1 到 100 的整数。",
       "muteLabel": "禁言时长（如 10m、2h、1d）",
-      "badMute": "时长须在 1 秒到 30 天之间（如 30s、10m、2h、1d）。"
+      "badMute": "时长须在 1 秒到 28 天之间（如 30s、10m、2h、1d）。"
     },
     "prefix": {
       "title": "前缀",
