@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "日本語",
     "missing": "翻訳がありません: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "プレミアム",
     "intro": "あなたのレベル、特典、枠です。",
-    "you": "You",
-    "server": "This server",
+    "you": "あなた",
+    "server": "このサーバー",
     "userNone": "有効なプレミアムはありません。",
     "serverNone": "このサーバーにプレミアムはありません。",
     "ends": "終了 {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "新しいカテゴリー、非公開のスタッフ用チャンネル、ボイスチャンネルを作成します。",
       "yesSetup": "はい、設定する",
       "created": "準備完了。{{channel}} に入ると部屋が作られます。",
-      "staffHello": "プライベートルームを設定しました。このチャンネルはスタッフだけが見られます。",
+      "staffHello": "プライベートルームを設定しました。このチャンネルはスタッフだけが見られます。新しいルームは {{channel}} の設定を引き継ぎます。",
       "limitReached": "設定の上限に達しました。",
       "noManageChannels": "チャンネルを作るにはボットにチャンネル管理の権限が必要です。",
       "hubTitle": "プライベートルームの設定",

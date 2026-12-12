@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Français",
     "missing": "Traduction manquante : {{str}}"
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Une catégorie, un salon staff caché et un salon vocal vont être créés.",
       "yesSetup": "Oui, installer",
       "created": "C'est prêt. Les membres ont un salon en rejoignant {{channel}}.",
-      "staffHello": "Les salons privés sont installés. Seul le staff voit ce salon.",
+      "staffHello": "Les salons privés sont installés. Seul le staff voit ce salon ; les nouveaux salons reprennent les réglages de {{channel}}.",
       "limitReached": "Tu as atteint ta limite d'installations.",
       "noManageChannels": "Le bot a besoin de Gérer les salons pour créer des salons.",
       "hubTitle": "Installation des salons privés",

@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "한국어",
     "missing": "번역 없음: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "프리미엄",
     "intro": "내 레벨, 혜택, 자리입니다.",
-    "you": "You",
-    "server": "This server",
+    "you": "나",
+    "server": "이 서버",
     "userNone": "활성 프리미엄이 없습니다.",
     "serverNone": "이 서버에는 프리미엄이 없습니다.",
     "ends": "종료 {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "새 카테고리, 숨긴 스태프 채널, 음성 채널이 만들어집니다.",
       "yesSetup": "네, 설정",
       "created": "준비됐습니다. {{channel}}에 들어가면 방이 생깁니다.",
-      "staffHello": "개인 방 설정이 끝났습니다. 이 채널은 스태프만 봅니다.",
+      "staffHello": "개인 방 설정이 끝났습니다. 이 채널은 스태프만 봅니다. 새 방은 {{channel}}의 설정을 이어받습니다.",
       "limitReached": "설정 한도에 도달했습니다.",
       "noManageChannels": "채널을 만들려면 봇에 채널 관리 권한이 필요합니다.",
       "hubTitle": "개인 방 설정",

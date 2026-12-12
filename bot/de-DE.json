@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "Deutsch",
     "missing": "Übersetzung fehlt: {{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "Premium",
     "intro": "Dein Level, deine Vorteile und Plätze.",
-    "you": "You",
-    "server": "This server",
+    "you": "Du",
+    "server": "Dieser Server",
     "userNone": "Kein aktives Premium.",
     "serverNone": "Dieser Server hat kein Premium.",
     "ends": "Endet {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "Eine neue Kategorie, ein versteckter Team-Kanal und ein Sprachkanal werden erstellt.",
       "yesSetup": "Ja, einrichten",
       "created": "Setup fertig. Mitglieder bekommen einen Raum, wenn sie {{channel}} beitreten.",
-      "staffHello": "Private Räume sind eingerichtet. Nur das Team sieht diesen Kanal.",
+      "staffHello": "Private Räume sind eingerichtet. Nur das Team sieht diesen Kanal; neue Räume übernehmen die Einstellungen von {{channel}}.",
       "limitReached": "Du hast dein Setup-Limit erreicht.",
       "noManageChannels": "Der Bot braucht Kanäle verwalten, um Kanäle zu erstellen.",
       "hubTitle": "Setup für private Räume",

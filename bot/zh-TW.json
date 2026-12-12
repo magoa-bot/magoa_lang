@@ -1,7 +1,7 @@
 {
   "translate": {
     "translators": [
-      "seind#3011"
+      "Kutay (seind)"
     ],
     "lang": "繁體中文",
     "missing": "缺少翻譯：{{str}}"
@@ -264,8 +264,8 @@
   "premium": {
     "title": "進階版",
     "intro": "你的等級、特權和席位。",
-    "you": "You",
-    "server": "This server",
+    "you": "你",
+    "server": "本伺服器",
     "userNone": "沒有生效的進階版。",
     "serverNone": "本伺服器沒有進階版。",
     "ends": "到期 {{date}}",
@@ -1735,7 +1735,7 @@
       "setupQuestion": "將建立一個新分類、隱藏的管理頻道和語音頻道。",
       "yesSetup": "是，設定",
       "created": "已就緒。成員進入 {{channel}} 即會獲得房間。",
-      "staffHello": "私人房間已設定好。此頻道僅工作人員可見。",
+      "staffHello": "私人房間已設定好。此頻道僅工作人員可見；新房間會沿用 {{channel}} 的設定。",
       "limitReached": "已達到設定上限。",
       "noManageChannels": "機器人需要管理頻道權限才能建立頻道。",
       "hubTitle": "私人房間設定",
