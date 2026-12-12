@@ -3922,6 +3922,16 @@
     "errBadLabel": "Le libellé ne peut pas être vide."
   },
   "blog": {
+    "try": {
+      "title": "Essaie maintenant",
+      "magoaTitle": "Ajoute Mágoa à ton serveur",
+      "magoaText": "Ajoute-le gratuitement et configure-le en quelques clics. Tout ce qui est décrit ici se gère depuis le panel web et Discord.",
+      "musicTitle": "Ajoute les bots musique à ton serveur",
+      "musicText": "Ajoute l'un des cinq bots musique et joue de la musique dans plusieurs salons vocaux à la fois.",
+      "add": "Ajouter à Discord",
+      "panel": "Ouvrir le panel",
+      "premium": "Offres Premium"
+    },
     "title": "Blog",
     "subtitle": "Actus, guides et nouveautés de Magoa.",
     "all": "Tout",

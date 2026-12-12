@@ -5810,6 +5810,16 @@
     "saveError": "Could not save."
   },
   "blog": {
+    "try": {
+      "title": "Try it now",
+      "magoaTitle": "Add Mágoa to your server",
+      "magoaText": "Add it for free and set it up in a few clicks. Everything in this post is managed from the web panel and Discord.",
+      "musicTitle": "Add the music bots to your server",
+      "musicText": "Add any of the five music bots and play music in several voice channels at once.",
+      "add": "Add to Discord",
+      "panel": "Open the panel",
+      "premium": "Premium plans"
+    },
     "title": "Blog",
     "subtitle": "News, guides, and Magoa updates.",
     "all": "All",

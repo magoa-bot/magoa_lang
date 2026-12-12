@@ -311,6 +311,18 @@
     "faqSubtitle": "重點問題一次看——其他都在常見問題頁。",
     "faqMore": "查看更多"
   },
+  "blog": {
+    "try": {
+      "title": "立即試用",
+      "magoaTitle": "把 Mágoa 加入你的伺服器",
+      "magoaText": "免費加入，幾步即可設定。本文介紹的一切都能在網頁面板和 Discord 中管理。",
+      "musicTitle": "把音樂機器人加入你的伺服器",
+      "musicText": "加入五個音樂機器人中的任一個，在多個語音頻道同時播放音樂。",
+      "add": "加入 Discord",
+      "panel": "開啟面板",
+      "premium": "Premium 方案"
+    }
+  },
   "premiumLimits": {
     "title": "各方案的上限",
     "subtitle": "免費方案即可使用全部功能；計數類功能的上限隨進階等級提升。專屬機器人使用最高上限。",

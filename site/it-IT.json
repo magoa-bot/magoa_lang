@@ -311,6 +311,18 @@
     "faqSubtitle": "Le domande principali in breve — il resto è nelle FAQ.",
     "faqMore": "Vedi altro"
   },
+  "blog": {
+    "try": {
+      "title": "Provalo ora",
+      "magoaTitle": "Aggiungi Mágoa al tuo server",
+      "magoaText": "Aggiungilo gratis e configuralo in pochi clic. Tutto ciò che trovi qui si gestisce dal pannello web e da Discord.",
+      "musicTitle": "Aggiungi i bot musicali al tuo server",
+      "musicText": "Aggiungi uno dei cinque bot musicali e riproduci musica in più canali vocali insieme.",
+      "add": "Aggiungi a Discord",
+      "panel": "Vai al pannello",
+      "premium": "Piani Premium"
+    }
+  },
   "premiumLimits": {
     "title": "Limiti per piano",
     "subtitle": "Nel piano gratuito funziona tutto; le funzioni contate crescono a ogni livello premium. Il bot personale usa i limiti massimi.",

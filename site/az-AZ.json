@@ -311,6 +311,18 @@
     "faqSubtitle": "Ən çox maraqlananlar — hamısı üçün TVS səhifəsinə bax.",
     "faqMore": "Daha çox"
   },
+  "blog": {
+    "try": {
+      "title": "İndi sına",
+      "magoaTitle": "Mágoa-nı serverinə əlavə et",
+      "magoaText": "Pulsuz əlavə et, paneldən bir neçə kliklə qur. Bu yazıdakı hər şey veb paneldən və Discord-dan idarə olunur.",
+      "musicTitle": "Musiqi botlarını serverinə əlavə et",
+      "musicText": "Beş musiqi botundan istədiyini əlavə et; bir neçə səs kanalında eyni anda musiqi çalsın.",
+      "add": "Discord-a əlavə et",
+      "panel": "Panelə keç",
+      "premium": "Premium planlar"
+    }
+  },
   "premiumLimits": {
     "title": "Planlara görə limitlər",
     "subtitle": "Pulsuz planda hər şey açıqdır; premium səviyyəsi artdıqca sayılan funksiyaların limiti böyüyür. Xüsusi bot ən yüksək limitləri istifadə edir.",

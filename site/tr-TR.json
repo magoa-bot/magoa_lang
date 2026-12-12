@@ -5811,6 +5811,16 @@
     "saveError": "Kaydedilemedi."
   },
   "blog": {
+    "try": {
+      "title": "Hemen dene",
+      "magoaTitle": "Mágoa'yı sunucuna ekle",
+      "magoaText": "Ücretsiz ekle, panelden birkaç tıkla kur. Bu yazıda anlatılan her şey web panelden ve Discord'dan yönetilir.",
+      "musicTitle": "Müzik botlarını sunucuna ekle",
+      "musicText": "Beş müzik botundan istediğini ekle; birden fazla ses kanalında aynı anda müzik çalsın.",
+      "add": "Discord'a ekle",
+      "panel": "Panele git",
+      "premium": "Premium planlar"
+    },
     "title": "Blog",
     "subtitle": "Haberler, rehberler ve Magoa güncellemeleri.",
     "all": "Tümü",

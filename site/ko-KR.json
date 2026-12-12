@@ -311,6 +311,18 @@
     "faqSubtitle": "주요 질문을 한눈에 — 나머지는 FAQ에 있어요.",
     "faqMore": "더 보기"
   },
+  "blog": {
+    "try": {
+      "title": "지금 사용해 보기",
+      "magoaTitle": "Mágoa를 서버에 추가하세요",
+      "magoaText": "무료로 추가하고 몇 번의 클릭으로 설정하세요. 이 글의 모든 기능은 웹 패널과 Discord에서 관리합니다.",
+      "musicTitle": "음악 봇을 서버에 추가하세요",
+      "musicText": "다섯 개의 음악 봇 중 원하는 봇을 추가해 여러 음성 채널에서 동시에 음악을 재생하세요.",
+      "add": "Discord에 추가",
+      "panel": "패널 열기",
+      "premium": "Premium 플랜"
+    }
+  },
   "premiumLimits": {
     "title": "플랜별 한도",
     "subtitle": "무료 플랜에서도 모두 쓸 수 있고, 개수가 있는 기능은 프리미엄 레벨마다 한도가 늘어납니다. 전용 봇은 최고 한도를 씁니다.",

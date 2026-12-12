@@ -3922,6 +3922,16 @@
     "errBadLabel": "标签不能为空。"
   },
   "blog": {
+    "try": {
+      "title": "立即试用",
+      "magoaTitle": "把 Mágoa 加入你的服务器",
+      "magoaText": "免费添加，几步即可设置。本文介绍的一切都可以在网页面板和 Discord 中管理。",
+      "musicTitle": "把音乐机器人加入你的服务器",
+      "musicText": "添加五个音乐机器人中的任意一个，在多个语音频道同时播放音乐。",
+      "add": "添加到 Discord",
+      "panel": "打开面板",
+      "premium": "Premium 方案"
+    },
     "title": "博客",
     "subtitle": "Magoa 的新闻、指南和更新。",
     "all": "全部",

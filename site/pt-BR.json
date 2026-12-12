@@ -311,6 +311,18 @@
     "faqSubtitle": "As principais perguntas num relance — o FAQ completo tem o resto.",
     "faqMore": "Ver mais"
   },
+  "blog": {
+    "try": {
+      "title": "Experimente agora",
+      "magoaTitle": "Adicione o Mágoa ao seu servidor",
+      "magoaText": "Adicione de graça e configure em poucos cliques. Tudo deste post é gerenciado pelo painel web e pelo Discord.",
+      "musicTitle": "Adicione os bots de música ao seu servidor",
+      "musicText": "Adicione qualquer um dos cinco bots de música e toque música em vários canais de voz ao mesmo tempo.",
+      "add": "Adicionar ao Discord",
+      "panel": "Ir para o painel",
+      "premium": "Planos Premium"
+    }
+  },
   "premiumLimits": {
     "title": "Limites por plano",
     "subtitle": "No plano grátis tudo funciona; os recursos contados aumentam a cada nível premium. O bot próprio usa os limites máximos.",

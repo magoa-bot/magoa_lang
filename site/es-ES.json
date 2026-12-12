@@ -3922,6 +3922,16 @@
     "errBadLabel": "La etiqueta no puede estar vacía."
   },
   "blog": {
+    "try": {
+      "title": "Pruébalo ahora",
+      "magoaTitle": "Añade Mágoa a tu servidor",
+      "magoaText": "Añádelo gratis y configúralo en pocos clics. Todo lo de este artículo se gestiona desde el panel web y Discord.",
+      "musicTitle": "Añade los bots de música a tu servidor",
+      "musicText": "Añade cualquiera de los cinco bots de música y reproduce música en varios canales de voz a la vez.",
+      "add": "Añadir a Discord",
+      "panel": "Ir al panel",
+      "premium": "Planes Premium"
+    },
     "title": "Blog",
     "subtitle": "Noticias, guías y novedades de Magoa.",
     "all": "Todo",

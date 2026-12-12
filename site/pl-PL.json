@@ -3890,6 +3890,16 @@
     "errBadLabel": "Etykieta nie może być pusta."
   },
   "blog": {
+    "try": {
+      "title": "Wypróbuj teraz",
+      "magoaTitle": "Dodaj Mágoa do swojego serwera",
+      "magoaText": "Dodaj za darmo i skonfiguruj w kilku kliknięciach. Wszystkim z tego wpisu zarządzasz w panelu WWW i na Discordzie.",
+      "musicTitle": "Dodaj boty muzyczne do serwera",
+      "musicText": "Dodaj dowolnego z pięciu botów muzycznych i graj muzykę na kilku kanałach głosowych naraz.",
+      "add": "Dodaj do Discorda",
+      "panel": "Przejdź do panelu",
+      "premium": "Plany Premium"
+    },
     "title": "Blog",
     "subtitle": "Nowości, poradniki i aktualizacje Mágoa.",
     "all": "Wszystkie",
