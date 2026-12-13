@@ -241,9 +241,9 @@
       "proName": "PRO (personal)",
       "proValue": "• **2x MAG** al votar\n• **1.5x MAG** en los juegos\n• Tiempos de espera de comandos **50%** más cortos\n• **Sin necesidad de votar** (personal)\n• **Racha de 30 días de votos** → 1 mes de PRO (`-streak`)\n• Vinculado a tu cuenta (no a un servidor)",
       "premiumName": "Server Premium",
-      "premiumValue": "• Gestión avanzada del servidor\n• Límites más altos (**50** respuestas automáticas, **8** roles automáticos, **15** mensajes programados)\n• Tiempos de espera de comandos **50%** más cortos\n• Sin necesidad de votar\n• Reembolso completo en 7 días",
+      "premiumValue": "• Gestión avanzada del servidor\n• Límites más altos (**50** respuestas automáticas, **8** roles automáticos, **15** mensajes programados)\n• Tiempos de espera de comandos **50%** más cortos\n• Sin necesidad de votar\n• Reembolso completo si el pedido no se entrega",
       "customName": "Custom Bot",
-      "customValue": "• Bot personalizado (nombre, avatar, estado)\n• Todas las funciones desbloqueadas\n• Funciones Premium incluidas\n• Se puede usar en 15 servidores\n• 99.9% de disponibilidad objetivo\n• Reembolso completo en 7 días",
+      "customValue": "• Bot personalizado (nombre, avatar, estado)\n• Todas las funciones desbloqueadas\n• Funciones Premium incluidas\n• Se puede usar en 15 servidores\n• 99.9% de disponibilidad objetivo\n• Reembolso completo si el pedido no se entrega",
       "buyName": "Compra",
       "buyValue": "[Página Premium]({{url}})",
       "footer": "Detalles y precios en la web"

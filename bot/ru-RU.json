@@ -241,9 +241,9 @@
       "proName": "PRO (personal)",
       "proValue": "• **2x MAG** when you vote\n• **1.5x MAG** from games\n• **50%** shorter command cooldowns\n• **No voting required** (personal)\n• **30-day vote streak** → 1 month PRO (`-streak`)\n• Attached to your account (not a server)",
       "premiumName": "Server Premium",
-      "premiumValue": "• Advanced server management\n• Higher limits (**50** auto-replies, **8** autoroles, **15** scheduled messages)\n• **50%** shorter command cooldowns\n• No voting required\n• Full refund within 7 days",
+      "premiumValue": "• Advanced server management\n• Higher limits (**50** auto-replies, **8** autoroles, **15** scheduled messages)\n• **50%** shorter command cooldowns\n• No voting required\n• Full refund if your order isn't delivered",
       "customName": "Custom Bot",
-      "customValue": "• Personalized custom bot (name, avatar, status)\n• Unlock all features\n• Premium features included\n• Usable on 15 servers\n• 99.9% target uptime\n• Full refund within 7 days",
+      "customValue": "• Personalized custom bot (name, avatar, status)\n• Unlock all features\n• Premium features included\n• Usable on 15 servers\n• 99.9% target uptime\n• Full refund if your order isn't delivered",
       "buyName": "Purchase",
       "buyValue": "[Premium page]({{url}})",
       "footer": "Details and pricing on the website"

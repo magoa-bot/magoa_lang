@@ -241,9 +241,9 @@
       "proName": "PRO (kişisel)",
       "proValue": "• Oy verince **2x MAG**\n• Oyunlarda **1.5x MAG** kazanç\n• Komut bekleme süresi **%50** daha kısa\n• **Oy zorunluluğu yok** (kişisel)\n• **30 gün üst üste oy** → 1 ay PRO (`-streak`)\n• Hesabına tanımlanır (sunucuya değil)",
       "premiumName": "Sunucu Premium",
-      "premiumValue": "• Gelişmiş sunucu yönetimi\n• Daha yüksek limitler (**50** oto cevap, **8** otorol, **15** zamanlanmış mesaj)\n• Komut bekleme süresi **%50** daha kısa\n• Oy zorunluluğu yok\n• 7 gün içinde tam iade",
+      "premiumValue": "• Gelişmiş sunucu yönetimi\n• Daha yüksek limitler (**50** oto cevap, **8** otorol, **15** zamanlanmış mesaj)\n• Komut bekleme süresi **%50** daha kısa\n• Oy zorunluluğu yok\n• Teslim edilmeyen siparişte tam iade",
       "customName": "Özel Bot",
-      "customValue": "• Kişiselleştirilmiş özel bot (isim, avatar, durum)\n• Tüm özelliklerin kilidi açık\n• Premium özellikler dahil\n• 15 sunucuda kullanılabilir\n• %99.9 hedef aktiflik\n• 7 gün içinde tam iade",
+      "customValue": "• Kişiselleştirilmiş özel bot (isim, avatar, durum)\n• Tüm özelliklerin kilidi açık\n• Premium özellikler dahil\n• 15 sunucuda kullanılabilir\n• %99.9 hedef aktiflik\n• Teslim edilmeyen siparişte tam iade",
       "buyName": "Satın alma",
       "buyValue": "[Premium sayfası]({{url}})",
       "footer": "Detay ve fiyatlar sitede"
