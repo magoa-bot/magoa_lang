@@ -1037,6 +1037,8 @@
     "inviteTrackerDesc": "When someone joins with an invite, the channel says who invited them.",
     "logsTitle": "Log system",
     "logsDesc": "Manage server event log channels.",
+    "serverSetupDesc": "Set up categories, channels, roles and permissions at once from a ready template.",
+    "standbyBotsDesc": "Your own bots take over protection if Mágoa is kicked or loses its permissions.",
     "scheduledTitle": "Scheduled messages",
     "scheduledDesc": "Send automatic announcements at set times or intervals.",
     "userPanelDesc": "Members use buttons to see their own info: join date, roles, and the fields you pick.",

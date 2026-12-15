@@ -1044,6 +1044,8 @@
     "inviteTrackerDesc": "Biri davetle gelince kanala kim çağırdığını yazar.",
     "logsTitle": "Log sistemi",
     "logsDesc": "Sunucu olay log kanallarını yönet.",
+    "serverSetupDesc": "Hazır şablonla kategori, kanal, rol ve izinleri tek seferde kur.",
+    "standbyBotsDesc": "Mágoa atılır ya da yetkisi alınırsa korumayı kendi botların devralsın.",
     "scheduledTitle": "Zamanlanmış mesaj",
     "scheduledDesc": "Belirli saatlerde veya aralıklarla otomatik duyuru gönder.",
     "userPanelDesc": "Üyeler butonlarla kendi bilgilerini görür. Giriş tarihi, roller ve seçtiğin alanlar.",
