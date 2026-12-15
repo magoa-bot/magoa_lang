@@ -113,6 +113,21 @@
     "language": "語言",
     "socialLinks": "連結"
   },
+  "legal": {
+    "terms": "服務條款",
+    "privacy": "隱私權政策",
+    "cookies": "Cookie 政策",
+    "preInfo": "購前資訊表",
+    "distanceSales": "遠距銷售合約",
+    "refund": "取消與退款",
+    "delivery": "交付",
+    "contact": "聯絡我們",
+    "eyebrow": "法律資訊",
+    "onThisPage": "本頁內容",
+    "empty": "此頁面尚未準備好。",
+    "updated": "最後更新：{{date}}",
+    "questions": "對本文件有疑問嗎？請聯絡我們，我們會協助您。"
+  },
   "cookies": {
     "bannerTitle": "Cookie",
     "bannerMessage": "我們使用網站運作所需的 Cookie。繼續瀏覽即表示你同意我們的 Cookie 政策。",

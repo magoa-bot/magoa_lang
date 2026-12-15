@@ -347,6 +347,7 @@
     "eventReminders": "Etkinlik hatırlatıcı",
     "specialDays": "Özel günler",
     "mediaChannels": "Medya kanalları",
+    "subscriberSS": "Abone SS",
     "serverTag": "Sunucu etiketi",
     "userProfile": "Profil",
     "shortLinks": "Kısa link",
@@ -1030,6 +1031,8 @@
     "spamProtectionDesc": "Hızlı mesaj ve spam koruması ayarları.",
     "mediaChannelsTitle": "Medya kanalları",
     "mediaChannelsDesc": "Kanala göre yalnız resim, GIF veya video. Yorum alt başlıkta.",
+    "subscriberSSTitle": "Abone SS",
+    "subscriberSSDesc": "Üyeler abonelik ekran görüntüsü atar, onaylanınca abone rolünü alır.",
     "serverTagTitle": "Sunucu etiketi",
     "serverTagDesc": "Etiketi takınca rol verilir, bırakınca geri alınır.",
     "roleMenusDesc": "Kanala bir menü yollar. Üyeler ordan rol alır ve bırakır.",
@@ -1494,7 +1497,8 @@
       "channelCreateDelete": "Kanal oluştur/sil/düzenle",
       "emojiCreateDelete": "Emoji oluştur/sil/düzenle",
       "guildEdit": "Sunucu düzenleme",
-      "messageEditDelete": "Mesaj düzenle/sil"
+      "messageEditDelete": "Mesaj düzenle/sil",
+      "subscriberDecision": "Abone kararları"
     },
     "guildProfile": "Sunucu profili",
     "userProfile": "Profilim",
@@ -1668,6 +1672,74 @@
     "tabsAria": "Komut ayarları sekmeleri",
     "tabManage": "Komut kapat",
     "tabBan": "Kanal yasağı"
+  },
+  "subscriberSS": {
+    "title": "Abone SS",
+    "help": "Üyeler SS kanalına abonelik ekran görüntüsünü atar. Yetkililer onay kanalındaki kartta Onayla / Reddet ile karar verir ya da tam otomatik modda yapay zekâ kanal adını ve Abone olundu düğmesini okuyup karar verir. Sonuç üyeye DM ile gider, her karar Sunucu Logları'na düşer. Discord'da -abone komutuyla da yönetilir.",
+    "setup": "Kanallar ve roller",
+    "ssChannel": "SS kanalı",
+    "ssChannelHint": "Üyeler ekran görüntüsünü buraya atar. Bot mesajı işleyip kanaldan siler.",
+    "reviewChannel": "Onay kanalı",
+    "reviewChannelHint": "Her istek için Onayla / Reddet düğmeli kart buraya düşer. Yalnızca yetkililer görebilmeli.",
+    "role": "Abone rolü",
+    "roleHint": "Onaylanan üyeye verilir. Botun rolünden aşağıda olmalı.",
+    "reviewerRole": "Yetkili rolü",
+    "reviewerRoleHint": "İsteğe bağlı. Rolleri Yönet izni olmayan ama karar verebilecek ekip.",
+    "mode": "Mod",
+    "manual": "Elle onay",
+    "auto": "Tam otomatik",
+    "manualHint": "Yetkililer her isteği Onayla / Reddet düğmesiyle karara bağlar.",
+    "autoHint": "Yapay zekâ kanal adını ve Abone olundu düğmesini okur. Emin olamazsa ya da görsel başka bir üyeninkine çok benziyorsa istek yetkililere düşer.",
+    "autoPremium": "Tam otomatik mod Premium'a özel.",
+    "aiOff": "Yapay zekâ şu an kullanılamıyor; istekler elle onaya düşer.",
+    "aiQuota": "Bugün {used} / {limit} görsel yapay zekâyla kontrol edildi.",
+    "youtube": "YouTube kanalları",
+    "youtubeHint": "Abone olunacak kanalların adı, her satıra bir tane. Yapay zekâ bu adları arar.",
+    "youtubeCount": "{count} / {limit} kanal",
+    "rules": "Kurallar",
+    "cooldown": "Ret sonrası bekleme (saat)",
+    "cooldownHint": "Reddedilen üye bu süre dolmadan yeni ekran görüntüsü atamaz. 0 = bekleme yok.",
+    "age": "En düşük hesap yaşı (gün)",
+    "ageHint": "Bundan yeni Discord hesaplarının isteği otomatik reddedilir. 0 = sınır yok.",
+    "roleDays": "Rol süresi (gün)",
+    "roleDaysHint": "0 = süresiz. Gün yazarsan süre dolunca rol alınır, üye yeni ekran görüntüsü atar.",
+    "stats": "İstatistik",
+    "last30": "Son 30 gün",
+    "allTime": "Tüm zamanlar",
+    "pending": "{count} bekleyen istek",
+    "approved": "Onay",
+    "rejected": "Ret",
+    "aiLine": "Yapay zekâ: {approved} onay, {rejected} ret · Otomatik ret: {system}",
+    "topApprovers": "En çok onaylayanlar",
+    "topRejecters": "En çok reddedenler",
+    "avg": "Ort. karar süresi",
+    "noData": "Henüz karar yok.",
+    "minutes": "{count} dk",
+    "hours": "{count} sa",
+    "lessMinute": "<1 dk",
+    "saved": "Kaydedildi.",
+    "failed": "Kaydedilemedi, tekrar dene.",
+    "limit": "En fazla {limit} YouTube kanalı ekleyebilirsin.",
+    "roleBad": "Bu rol verilemez (bot rolü ya da @everyone).",
+    "roleHigh": "Bu rol botun rolünden yukarıda; bot veremez.",
+    "needYoutube": "Tam otomatik için en az bir YouTube kanal adı ekle.",
+    "needSetup": "Modülü açmadan önce SS kanalı, onay kanalı ve abone rolünü seç.",
+    "none": "Seçilmedi",
+    "channelSearch": "Kanal ara…",
+    "roleSearch": "Rol ara…",
+    "clear": "Temizle",
+    "like": "Beğeni zorunluluğu",
+    "likeHint": "Açıkken üyeler kanalın bir videosunu beğenir ve beğeninin göründüğü ekran görüntüsünü atar.",
+    "comment": "Yorum zorunluluğu",
+    "commentHint": "Açıkken üyeler kanalın bir videosuna yorum yazar ve yorumun göründüğü ekran görüntüsünü de atar (bir mesajda en fazla 3 görsel).",
+    "guide": "Rehber mesajı",
+    "guideHint": "SS kanalına üyelere nasıl ekran görüntüsü alacaklarını anlatan bir mesaj gönderilir ve sabitlenir. Mesajdaki Örnek Görseller düğmesine basan kişiye telefon ve bilgisayar örnekleri yalnızca kendisinin göreceği şekilde gelir. Ayarları kaydettiğinde mesaj kendiliğinden güncellenir.",
+    "guideSend": "Rehberi gönder",
+    "guideRefresh": "Rehberi yeniden gönder",
+    "guideOpen": "Mesajı aç",
+    "guideOk": "Rehber mesajı gönderildi ve sabitlendi.",
+    "guideNoPin": "Rehber gönderildi ama sabitlenemedi. Botun SS kanalında Mesajları Yönet izni olmalı.",
+    "guideFail": "Rehber gönderilemedi. Önce SS kanalını seçip kaydet; botun o kanalda mesaj ve dosya gönderme izni olmalı."
   },
   "mediaChannels": {
     "title": "Medya kanalları",
@@ -2677,6 +2749,9 @@
     "modmailGreetingPlaceholder": "Mesajın yetkililere iletildi. Buraya yazdıkların onlara gider.",
     "hlTitle": "Kelime bildirimi",
     "hlHelp": "Üyeler {prefix}bildirim panelinden en çok 10 kelime seçer; kelime geçince özelden haber alır. Kanalda yeni yazmış olana ve aynı kanaldan 5 dakikada birden fazla bildirim gitmez.",
+    "fmTitle": "FiveM sunucu durumu",
+    "fmHelp": "Sunucunun açık olup olmadığını ve oyuncu sayısını metin kanalına canlı embed olarak gönderir ve günceller. İstersen bir ses kanalında oyuncu sayacı da açabilirsin. {prefix}fivemdurum paneli anlık durumu gösterir.",
+    "fmHost": "cfx.re/join bağlantısı ya da IP",
     "mcTitle": "Minecraft sunucu durumu",
     "mcHelp": "Sunucu bilgilerini (durum, oyuncu sayısı, sürüm, gecikme, MOTD) metin kanalına canlı embed olarak gönderir ve günceller. İstersen yalnızca bir ses kanalında oyuncu sayacı da açabilirsin. {prefix}mcdurum paneli anlık durumu gösterir.",
     "mcHost": "Sunucu adresi",
@@ -2954,7 +3029,9 @@
     "groups": {
       "colors": "renk menüsü",
       "games": "oyun menüsü",
-      "notify": "bildirim menüsü"
+      "notify": "bildirim menüsü",
+      "ranks": "rank menüsü",
+      "interests": "ilgi alanı menüsü"
     },
     "access": {
       "public": "Herkese açık",
@@ -2968,7 +3045,14 @@
       "estate": "Emlakçılar",
       "crewlog": "Log yetkilileri",
       "mechlog": "Mekanik + log",
-      "estatelog": "Emlak + log"
+      "estatelog": "Emlak + log",
+      "counter": "Sayaç, bağlanılamaz",
+      "police": "Polisler",
+      "ems": "Sağlık ekibi",
+      "rp": "Kayıtlı oyuncular",
+      "customer": "Müşteriler",
+      "team": "Takım üyeleri",
+      "dev": "Geliştirici ekip"
     },
     "systemsTitle": "3. Mágoa sistemleri",
     "systemsHelp": "Kurulan kanallara bağlanacak sistemler. Ayrıntılarını sonra kendi sayfalarından değiştirebilirsin.",
@@ -2997,9 +3081,19 @@
       "logs": {
         "label": "Log kanalları",
         "hint": "Ceza, giriş-çıkış, mesaj ve sunucu kayıtları kendi kanallarına akar."
+      },
+      "gamestatus": {
+        "label": "Canlı sunucu durumu",
+        "hint": "Durum kartı ve oyuncu sayacı 6 dakikada bir güncellenir."
       }
     },
     "optionsTitle": "4. Seçenekler",
+    "addressTitle": "Oyun sunucusu adresi",
+    "addressHint": "Girersen durum kartı ve oyuncu sayacı kurulumla birlikte açılır. Boş bırakırsan sonra ekleyebilirsin.",
+    "addressPlaceholder": {
+      "minecraft": "play.sunucun.com",
+      "fivem": "cfx.re/join/abc123 ya da 1.2.3.4:30120"
+    },
     "emojiTitle": "Kanal adlarında emoji",
     "emojiHint": "Açıkken kanallar 💬・sohbet gibi, kapalıyken sohbet gibi kurulur.",
     "cleanTitle": "Var olan kanallar ve roller",
@@ -3023,6 +3117,20 @@
     "yesCleanSetup": "Temizle ve kur",
     "cancel": "Vazgeç",
     "running": "Kuruluyor… Büyük şablonlar bir iki dakika sürebilir, sayfayı kapatma.",
+    "runningTitle": "Sunucu kuruluyor",
+    "runningHelp": "Discord sınırına takılmamak için işlemler sırayla ve aralıklı yapılıyor. Sayfayı kapatsan da devam eder.",
+    "progress": "{done} / {total} işlem",
+    "aboutSeconds": "Tahmini süre: yaklaşık {n} saniye",
+    "aboutMinutes": "Tahmini süre: yaklaşık {n} dakika",
+    "stages": {
+      "prepare": "Hazırlanıyor",
+      "backup": "Yedek alınıyor",
+      "cleanChannels": "Kanallar siliniyor",
+      "cleanRoles": "Roller siliniyor",
+      "roles": "Roller oluşturuluyor",
+      "channels": "Kanallar oluşturuluyor",
+      "systems": "Sistemler bağlanıyor"
+    },
     "doneToast": "Sunucu kuruldu.",
     "doneTitle": "Sunucu kuruldu",
     "doneHelp": "{channels} kanal ve {roles} rol oluşturuldu.",
@@ -3042,7 +3150,9 @@
       "permsSkipped": "Botta olmayan bazı izinler rollere verilemedi. Bota Yönetici verip rollerin izinlerini elle tamamlayabilirsin.",
       "roleMenuLimit": "Rol menüsü sınırına ulaşıldı; bazı menüler gönderilmedi.",
       "communityChannels": "Topluluk sunucusunun zorunlu kanalları (kurallar, güncellemeler) silinmedi.",
-      "rolesAbove": "Botun rolünden yukarıdaki roller silinemedi. Sunucu ayarlarından botun rolünü en üste taşıyıp tekrar deneyebilirsin."
+      "cleanPartial": "Bazı kanal ya da roller silinemedi; botun izinlerini kontrol et.",
+      "rolesAbove": "Botun rolünden yukarıdaki roller silinemedi. Sunucu ayarlarından botun rolünü en üste taşıyıp tekrar deneyebilirsin.",
+      "gameAddress": "Sunucu adresi girilmediği için canlı durum kapalı. Etkileşim sayfasından adresi ekleyip açabilirsin."
     },
     "reasons": {
       "owner": "Bunu yalnız sunucu sahibi yapabilir.",
@@ -3052,8 +3162,10 @@
       "empty": "Hiç bölüm ya da rol seçilmedi.",
       "channelCap": "Sunucuda yeterli kanal yeri yok (sınır 500). Temizliği açıp tekrar dene.",
       "roleCap": "Sunucuda yeterli rol yeri yok (sınır 250).",
+      "address": "Sunucu adresi geçersiz. Düzeltip tekrar dene.",
       "backup": "Temizlikten önce yedek alınamadı; hiçbir şey silinmedi.",
-      "none": "Geri alınacak kurulum yok."
+      "none": "Geri alınacak kurulum yok.",
+      "limit": "Discord bu sunucuda işlemleri geçici olarak sınırladı, iş durduruldu. Birkaç saat sonra tekrar dene; temizlik yapıldıysa yedek duruyor."
     }
   },
   "guard": {
@@ -5818,6 +5930,11 @@
     "saveError": "Kaydedilemedi."
   },
   "blog": {
+    "translations": "Çeviriler",
+    "translationsHelp": "Yayınlanan yazı birkaç dakika içinde İngilizce, Almanca ve Fransızcaya otomatik çevrilir. Türkçe metni güncellersen çeviriler de yenilenir. EN sekmesine kendin yazarsan o metin kullanılır.",
+    "translationAuto": "otomatik çeviri hazır",
+    "translationManual": "elle yazıldı",
+    "translationNone": "henüz çevrilmedi",
     "try": {
       "title": "Hemen dene",
       "magoaTitle": "Mágoa'yı sunucuna ekle",
@@ -6084,6 +6201,8 @@
       "autoReply": "Otomatik cevap",
       "autoRole": "Otorol (liste başına rol)",
       "mediaChannels": "Medya kanalı",
+      "subscriberChannels": "Abone SS YouTube kanalı",
+      "subscriberAiDaily": "Abone SS yapay zekâ kontrolü (günlük)",
       "stickyMessages": "Sabit mesaj",
       "roleMenus": "Rol menüsü",
       "giveaways": "Aktif çekiliş",

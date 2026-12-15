@@ -347,6 +347,7 @@
     "eventReminders": "Event reminders",
     "specialDays": "Special days",
     "mediaChannels": "Media channels",
+    "subscriberSS": "Subscriber SS",
     "serverTag": "Server tag",
     "userProfile": "Profile",
     "shortLinks": "Short links",
@@ -1023,6 +1024,8 @@
     "spamProtectionDesc": "Fast message flooding and anti-spam settings.",
     "mediaChannelsTitle": "Media channels",
     "mediaChannelsDesc": "Images, GIFs, or videos per channel. Comments go in a thread.",
+    "subscriberSSTitle": "Subscriber SS",
+    "subscriberSSDesc": "Members post a subscription screenshot and get the subscriber role once approved.",
     "serverTagTitle": "Server tag",
     "serverTagDesc": "Wearing this server's tag gives a role. Taking it off removes the role.",
     "roleMenusDesc": "Posts a menu in a channel. Members take and drop roles from it.",
@@ -1494,7 +1497,8 @@
       "channelCreateDelete": "Channel create/delete/edit",
       "emojiCreateDelete": "Emoji create/delete/edit",
       "guildEdit": "Server edit",
-      "messageEditDelete": "Message edit/delete"
+      "messageEditDelete": "Message edit/delete",
+      "subscriberDecision": "Subscriber decisions"
     },
     "guildProfile": "Server profile",
     "userProfile": "My profile",
@@ -1668,6 +1672,74 @@
     "tabsAria": "Command settings tabs",
     "tabManage": "Disable command",
     "tabBan": "Channel ban"
+  },
+  "subscriberSS": {
+    "title": "Subscriber SS",
+    "help": "Members post a subscription screenshot in the screenshot channel. Staff decide with Approve / Reject on the card in the review channel, or in fully automatic mode the AI reads the channel name and the Subscribed button and decides. The result goes to the member by DM and every decision goes to the server logs. You can also manage it in Discord with -subscriber.",
+    "setup": "Channels and roles",
+    "ssChannel": "Screenshot channel",
+    "ssChannelHint": "Members post their screenshot here. The bot processes it and removes the message.",
+    "reviewChannel": "Review channel",
+    "reviewChannelHint": "A card with Approve / Reject buttons lands here for each request. Keep it staff-only.",
+    "role": "Subscriber role",
+    "roleHint": "Given to approved members. Must be below the bot's role.",
+    "reviewerRole": "Reviewer role",
+    "reviewerRoleHint": "Optional. Staff who may decide without the Manage Roles permission.",
+    "mode": "Mode",
+    "manual": "Manual review",
+    "auto": "Fully automatic",
+    "manualHint": "Staff decide every request with the Approve / Reject buttons.",
+    "autoHint": "The AI reads the channel name and the Subscribed button. When unsure, or when the image looks very similar to another member's, the request goes to staff.",
+    "autoPremium": "Fully automatic mode is Premium only.",
+    "aiOff": "AI is unavailable right now; requests go to manual review.",
+    "aiQuota": "{used} / {limit} screenshots checked by AI today.",
+    "youtube": "YouTube channels",
+    "youtubeHint": "Names of the channels to subscribe to, one per line. The AI looks for these names.",
+    "youtubeCount": "{count} / {limit} channels",
+    "rules": "Rules",
+    "cooldown": "Wait after rejection (hours)",
+    "cooldownHint": "A rejected member can't post a new screenshot until this passes. 0 = no wait.",
+    "age": "Minimum account age (days)",
+    "ageHint": "Requests from newer Discord accounts are rejected automatically. 0 = no limit.",
+    "roleDays": "Role duration (days)",
+    "roleDaysHint": "0 = no expiry. With a number of days, the role is removed when it runs out and the member posts a new screenshot.",
+    "stats": "Statistics",
+    "last30": "Last 30 days",
+    "allTime": "All time",
+    "pending": "{count} pending requests",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "aiLine": "AI: {approved} approved, {rejected} rejected · Auto-rejected: {system}",
+    "topApprovers": "Top approvers",
+    "topRejecters": "Top rejecters",
+    "avg": "Avg. decision time",
+    "noData": "No decisions yet.",
+    "minutes": "{count} min",
+    "hours": "{count} h",
+    "lessMinute": "<1 min",
+    "saved": "Saved.",
+    "failed": "Couldn't save, try again.",
+    "limit": "You can add at most {limit} YouTube channels.",
+    "roleBad": "This role can't be given (bot role or @everyone).",
+    "roleHigh": "This role is above the bot's role, so the bot can't give it.",
+    "needYoutube": "Add at least one YouTube channel name for automatic mode.",
+    "needSetup": "Pick the screenshot channel, review channel and subscriber role before turning the module on.",
+    "none": "Not set",
+    "channelSearch": "Search channels…",
+    "roleSearch": "Search roles…",
+    "clear": "Clear",
+    "like": "Like required",
+    "likeHint": "When on, members like one of the channel's videos and send a screenshot showing the like.",
+    "comment": "Comment required",
+    "commentHint": "When on, members comment on one of the channel's videos and also send a screenshot showing it (up to 3 images in one message).",
+    "guide": "Guide message",
+    "guideHint": "A pinned message in the SS channel tells members how to take the screenshot. Its Example Images button shows phone and desktop examples only to the member who presses it. It updates by itself when you save settings.",
+    "guideSend": "Send guide",
+    "guideRefresh": "Send guide again",
+    "guideOpen": "Open message",
+    "guideOk": "Guide message sent and pinned.",
+    "guideNoPin": "Guide sent but could not be pinned. The bot needs Manage Messages in the SS channel.",
+    "guideFail": "Guide could not be sent. Pick and save the SS channel first; the bot needs to send messages and files there."
   },
   "mediaChannels": {
     "title": "Media channels",
@@ -2677,6 +2749,9 @@
     "modmailGreetingPlaceholder": "Your message was sent to the staff. Keep writing here.",
     "hlTitle": "Highlights",
     "hlHelp": "Members pick up to 10 words from the {prefix}highlight panel and get a DM when one is said. No DM if they just wrote in that channel, and at most one per channel every 5 minutes.",
+    "fmTitle": "FiveM server status",
+    "fmHelp": "Posts a live embed with the server's status and player count in a text channel and keeps it updated. Optionally also updates a voice channel's name as a player counter. The {prefix}fivemstatus panel shows live status.",
+    "fmHost": "cfx.re/join link or IP",
     "mcTitle": "Minecraft server status",
     "mcHelp": "Posts and updates a live status embed (status, players, version, ping, MOTD) in a text channel. Optionally also updates a voice channel's name as a player counter. The {prefix}mcstatus panel shows live status.",
     "mcHost": "Server address",
@@ -2954,7 +3029,9 @@
     "groups": {
       "colors": "color menu",
       "games": "game menu",
-      "notify": "ping menu"
+      "notify": "ping menu",
+      "ranks": "rank menu",
+      "interests": "interest menu"
     },
     "access": {
       "public": "Public",
@@ -2968,7 +3045,14 @@
       "estate": "Real estate",
       "crewlog": "Log viewers",
       "mechlog": "Mechanics + logs",
-      "estatelog": "Real estate + logs"
+      "estatelog": "Real estate + logs",
+      "counter": "Counter, no joining",
+      "police": "Police",
+      "ems": "EMS",
+      "rp": "Registered players",
+      "customer": "Customers",
+      "team": "Team members",
+      "dev": "Developers"
     },
     "systemsTitle": "3. Mágoa systems",
     "systemsHelp": "Systems to connect to the new channels. You can fine-tune each one on its own page later.",
@@ -2997,9 +3081,19 @@
       "logs": {
         "label": "Log channels",
         "hint": "Mod, join-leave, message and server logs flow into their own channels."
+      },
+      "gamestatus": {
+        "label": "Live server status",
+        "hint": "The status card and player counter update every 6 minutes."
       }
     },
     "optionsTitle": "4. Options",
+    "addressTitle": "Game server address",
+    "addressHint": "If set, the status card and player counter start with the setup. You can leave it empty and add it later.",
+    "addressPlaceholder": {
+      "minecraft": "play.yourserver.com",
+      "fivem": "cfx.re/join/abc123 or 1.2.3.4:30120"
+    },
     "emojiTitle": "Emoji in channel names",
     "emojiHint": "On: channels look like 💬・general. Off: general.",
     "cleanTitle": "Existing channels and roles",
@@ -3023,6 +3117,20 @@
     "yesCleanSetup": "Clean and set up",
     "cancel": "Cancel",
     "running": "Setting up… Large templates can take a minute or two; keep this page open.",
+    "runningTitle": "Setting up the server",
+    "runningHelp": "Actions run one by one with short breaks to stay within Discord's limits. It continues even if you close this page.",
+    "progress": "{done} / {total} actions",
+    "aboutSeconds": "Estimated time: about {n} seconds",
+    "aboutMinutes": "Estimated time: about {n} min",
+    "stages": {
+      "prepare": "Preparing",
+      "backup": "Taking a backup",
+      "cleanChannels": "Deleting channels",
+      "cleanRoles": "Deleting roles",
+      "roles": "Creating roles",
+      "channels": "Creating channels",
+      "systems": "Connecting systems"
+    },
     "doneToast": "Server is ready.",
     "doneTitle": "Server is ready",
     "doneHelp": "Created {channels} channels and {roles} roles.",
@@ -3042,7 +3150,9 @@
       "permsSkipped": "Some permissions the bot lacks were not given to roles. Give the bot Administrator and complete the role permissions by hand.",
       "roleMenuLimit": "Role menu limit reached; some menus were not posted.",
       "communityChannels": "Required community channels (rules, updates) were not deleted.",
-      "rolesAbove": "Roles above the bot role could not be deleted. Move the bot role to the top in server settings and try again."
+      "cleanPartial": "Some channels or roles could not be deleted; check the bot's permissions.",
+      "rolesAbove": "Roles above the bot role could not be deleted. Move the bot role to the top in server settings and try again.",
+      "gameAddress": "Live status is off because no server address was set. Add it and turn it on from the Engagement page."
     },
     "reasons": {
       "owner": "Only the server owner can do this.",
@@ -3052,8 +3162,10 @@
       "empty": "No section or role selected.",
       "channelCap": "Not enough channel slots (limit 500). Turn on cleanup and try again.",
       "roleCap": "Not enough role slots (limit 250).",
+      "address": "The server address is not valid. Fix it and try again.",
       "backup": "Could not take a backup before cleanup; nothing was deleted.",
-      "none": "There is no setup to undo."
+      "none": "There is no setup to undo.",
+      "limit": "Discord is temporarily limiting actions on this server, so the job was stopped. Try again in a few hours; if cleanup ran, the backup is still there."
     }
   },
   "guard": {
@@ -5818,6 +5930,11 @@
     "saveError": "Could not save."
   },
   "blog": {
+    "translations": "Translations",
+    "translationsHelp": "A published post is translated into English, German and French automatically within a few minutes. Updating the Turkish text updates the translations too. If you write the EN tab yourself, that text is used.",
+    "translationAuto": "automatic translation ready",
+    "translationManual": "written by hand",
+    "translationNone": "not translated yet",
     "try": {
       "title": "Try it now",
       "magoaTitle": "Add Mágoa to your server",
@@ -6084,6 +6201,8 @@
       "autoReply": "Auto replies",
       "autoRole": "Auto roles (per list)",
       "mediaChannels": "Media channels",
+      "subscriberChannels": "Subscriber SS YouTube channel",
+      "subscriberAiDaily": "Subscriber SS AI checks (daily)",
       "stickyMessages": "Sticky messages",
       "roleMenus": "Role menus",
       "giveaways": "Active giveaways",

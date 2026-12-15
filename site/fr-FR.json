@@ -175,6 +175,10 @@
     "socialLinks": "Liens"
   },
   "legal": {
+    "preInfo": "Formulaire d’information préalable",
+    "distanceSales": "Contrat de vente à distance",
+    "refund": "Annulation et remboursement",
+    "delivery": "Livraison",
     "terms": "Conditions d’utilisation",
     "privacy": "Politique de confidentialité",
     "cookies": "Politique relative aux cookies",
@@ -3919,6 +3923,25 @@
     "errBadLabel": "Le libellé ne peut pas être vide."
   },
   "blog": {
+    "toc": "Sur cette page",
+    "tocToggle": "Afficher le sommaire",
+    "related": "Articles similaires",
+    "prevPost": "Article précédent",
+    "nextPost": "Article suivant",
+    "searchPlaceholder": "Rechercher dans le blog…",
+    "searchButton": "Rechercher",
+    "searchAria": "Rechercher des articles",
+    "searchResults": "{{n}} résultats pour « {{q}} »",
+    "searchEmpty": "Aucun article ne correspond à la recherche. Essaie un autre mot.",
+    "clearSearch": "Effacer la recherche",
+    "featured": "À la une",
+    "latest": "Derniers articles",
+    "backToTop": "Haut de page",
+    "translations": "Traductions",
+    "translationsHelp": "Un article publié est traduit automatiquement en anglais, en allemand et en français en quelques minutes. Si vous modifiez le texte turc, les traductions sont aussi mises à jour. Si vous rédigez vous-même l’onglet EN, c’est ce texte qui est utilisé.",
+    "translationAuto": "traduction automatique prête",
+    "translationManual": "rédigé à la main",
+    "translationNone": "pas encore traduit",
     "try": {
       "title": "Essaie maintenant",
       "magoaTitle": "Ajoute Mágoa à ton serveur",

@@ -175,6 +175,10 @@
     "socialLinks": "Enlaces"
   },
   "legal": {
+    "preInfo": "Formulario de información previa",
+    "distanceSales": "Contrato de venta a distancia",
+    "refund": "Cancelación y reembolsos",
+    "delivery": "Entrega",
     "terms": "Términos del servicio",
     "privacy": "Política de privacidad",
     "cookies": "Política de cookies",

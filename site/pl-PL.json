@@ -241,6 +241,10 @@
     "socialLinks": "Linki"
   },
   "legal": {
+    "preInfo": "Formularz informacji przedumownych",
+    "distanceSales": "Umowa sprzedaży na odległość",
+    "refund": "Anulowanie i zwroty",
+    "delivery": "Dostawa",
     "terms": "Regulamin",
     "privacy": "Polityka prywatności",
     "cookies": "Polityka cookies",

@@ -175,6 +175,10 @@
     "socialLinks": "链接"
   },
   "legal": {
+    "preInfo": "购前信息表",
+    "distanceSales": "远程销售合同",
+    "refund": "取消与退款",
+    "delivery": "交付",
     "terms": "服务条款",
     "privacy": "隐私政策",
     "cookies": "Cookie 政策",

@@ -113,6 +113,21 @@
     "language": "Lingua",
     "socialLinks": "Link"
   },
+  "legal": {
+    "terms": "Termini di servizio",
+    "privacy": "Informativa sulla privacy",
+    "cookies": "Cookie policy",
+    "preInfo": "Modulo di informazioni preliminari",
+    "distanceSales": "Contratto di vendita a distanza",
+    "refund": "Annullamento e rimborsi",
+    "delivery": "Consegna",
+    "contact": "Contatti",
+    "eyebrow": "Note legali",
+    "onThisPage": "In questa pagina",
+    "empty": "Questa pagina non è ancora pronta.",
+    "updated": "Ultimo aggiornamento: {{date}}",
+    "questions": "Domande su questo documento? Scrivici e ti aiuteremo."
+  },
   "cookies": {
     "bannerTitle": "Cookie",
     "bannerMessage": "Usiamo cookie essenziali per far funzionare il sito. Continuando, accetti la nostra cookie policy.",

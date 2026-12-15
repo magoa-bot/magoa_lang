@@ -113,6 +113,21 @@
     "language": "言語",
     "socialLinks": "リンク"
   },
+  "legal": {
+    "terms": "利用規約",
+    "privacy": "プライバシーポリシー",
+    "cookies": "Cookie ポリシー",
+    "preInfo": "事前情報フォーム",
+    "distanceSales": "通信販売契約",
+    "refund": "キャンセルと返金",
+    "delivery": "お届け",
+    "contact": "お問い合わせ",
+    "eyebrow": "法的情報",
+    "onThisPage": "このページの内容",
+    "empty": "このページはまだ準備中です。",
+    "updated": "最終更新日: {{date}}",
+    "questions": "この文書についてご質問がありますか？お気軽にお問い合わせください。"
+  },
   "cookies": {
     "bannerTitle": "Cookie",
     "bannerMessage": "サイトの動作に必要な Cookie を使用しています。続けると Cookie ポリシーに同意したことになります。",
