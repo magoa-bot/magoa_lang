@@ -785,6 +785,7 @@
     "inviteBot": "Dodaj bota do serwera",
     "backToList": "Wróć do listy serwerów",
     "notInGuild": "Bota nie ma na tym serwerze albo serwera nie znaleziono",
+    "autoCheck": "Panel otworzy się sam, gdy bot dołączy — nie trzeba odświeżać.",
     "startingTitle": "Bot się uruchamia",
     "retryChecking": "Ponowne sprawdzenie za {{seconds}} s…",
     "retryNow": "Sprawdź teraz",

@@ -817,6 +817,7 @@
     "inviteBot": "Ajoute le bot à ton serveur",
     "backToList": "Retour à la liste des serveurs",
     "notInGuild": "Le bot n’est pas sur ce serveur, ou le serveur est introuvable",
+    "autoCheck": "Le panneau s’ouvrira tout seul dès que le bot aura rejoint, inutile de recharger.",
     "startingTitle": "Le bot démarre",
     "retryChecking": "Nouvelle vérification dans {{seconds}} s…",
     "retryNow": "Vérifier maintenant",

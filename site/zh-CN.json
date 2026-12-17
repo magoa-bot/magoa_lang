@@ -817,6 +817,7 @@
     "inviteBot": "把机器人添加到你的服务器",
     "backToList": "返回服务器列表",
     "notInGuild": "机器人不在此服务器中，或找不到该服务器",
+    "autoCheck": "机器人加入后面板会自动打开，无需刷新。",
     "startingTitle": "机器人正在启动",
     "retryChecking": "{{seconds}} 秒后再次检查…",
     "retryNow": "立即检查",
