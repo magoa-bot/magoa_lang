@@ -815,6 +815,8 @@
       "musicHere": "このサーバーにいます",
       "musicNotHere": "このサーバーにいません",
       "musicOffline": "現在オフライン",
+      "registerTitle": "Mágoa Register",
+      "registerHint": "ウェルカムカード、すばやい登録、スタッフ統計、セルフ登録。管理者権限は不要です。",
       "support": "サポート",
       "vote": "投票",
       "site": "サイト",

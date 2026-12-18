@@ -815,6 +815,8 @@
       "musicHere": "已在本伺服器",
       "musicNotHere": "不在本伺服器",
       "musicOffline": "目前離線",
+      "registerTitle": "Mágoa Register",
+      "registerHint": "歡迎卡片、快速註冊、管理員統計與自助註冊。無需管理員權限。",
       "support": "支援",
       "vote": "投票",
       "site": "網站",

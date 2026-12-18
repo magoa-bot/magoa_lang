@@ -815,6 +815,8 @@
       "musicHere": "이 서버에 있음",
       "musicNotHere": "이 서버에 없음",
       "musicOffline": "지금 오프라인",
+      "registerTitle": "Mágoa Register",
+      "registerHint": "환영 카드, 빠른 등록, 스태프 통계, 셀프 등록. 관리자 권한이 필요 없습니다.",
       "support": "지원",
       "vote": "투표",
       "site": "웹사이트",

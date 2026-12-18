@@ -815,6 +815,8 @@
       "musicHere": "in this server",
       "musicNotHere": "not in this server",
       "musicOffline": "offline right now",
+      "registerTitle": "Mágoa Register",
+      "registerHint": "Welcome cards, quick registration, staff stats and self-register. No Administrator permission needed.",
       "support": "Support",
       "vote": "Vote",
       "site": "Website",
