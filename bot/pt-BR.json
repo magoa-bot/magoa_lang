@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} players tocando",
       "lavalinkDown": "desconectado",
       "musicUnreachable": "Não dá para falar com os bots de música agora.",
+      "registerSection": "Mágoa Registro",
+      "registerOnline": "online",
+      "registerOffline": "offline",
+      "registerLine": "{{servers}} servidores · {{members}} membros",
+      "registerCounts": "Últimas 24 h: {{today}} registros · 30 dias: {{month}} · ativo em {{active}} servidores",
+      "registerUnreachable": "O bot de registro não está acessível agora.",
       "statusPage": "Página de status",
       "footer": "Os números atualizam ao tocar em Atualizar."
     },

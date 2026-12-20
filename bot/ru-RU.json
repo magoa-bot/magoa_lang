@@ -846,6 +846,12 @@
       "lavalinkOk": "играет {{playing}}/{{total}} плееров",
       "lavalinkDown": "не подключён",
       "musicUnreachable": "Музыкальные боты сейчас недоступны.",
+      "registerSection": "Mágoa Регистрация",
+      "registerOnline": "в сети",
+      "registerOffline": "не в сети",
+      "registerLine": "{{servers}} серверов · {{members}} участников",
+      "registerCounts": "За 24 ч: {{today}} регистраций · за 30 дней: {{month}} · включена на {{active}} серверах",
+      "registerUnreachable": "Бот регистрации сейчас недоступен.",
       "statusPage": "Страница статуса",
       "footer": "Цифры обновляются по кнопке «Обновить»."
     },

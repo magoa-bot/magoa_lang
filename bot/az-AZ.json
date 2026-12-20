@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} pleyer çalır",
       "lavalinkDown": "qoşulmayıb",
       "musicUnreachable": "Musiqi botlarına hazırda çatmaq olmur.",
+      "registerSection": "Mágoa Qeydiyyat",
+      "registerOnline": "onlayn",
+      "registerOffline": "oflayn",
+      "registerLine": "{{servers}} server · {{members}} üzv",
+      "registerCounts": "Son 24 saat: {{today}} qeydiyyat · 30 gün: {{month}} · qeydiyyatı açıq {{active}} server",
+      "registerUnreachable": "Qeydiyyat botuna hazırda çatmaq olmur.",
       "statusPage": "Status səhifəsi",
       "footer": "Rəqəmlər Yenilə ilə yenilənir."
     },

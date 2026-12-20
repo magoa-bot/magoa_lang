@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} مشغّل يعمل",
       "lavalinkDown": "غير متصل",
       "musicUnreachable": "لا يمكن الوصول إلى بوتات الموسيقى الآن.",
+      "registerSection": "Mágoa التسجيل",
+      "registerOnline": "متصل",
+      "registerOffline": "غير متصل",
+      "registerLine": "{{servers}} خادم · {{members}} عضو",
+      "registerCounts": "آخر 24 ساعة: {{today}} تسجيل · 30 يومًا: {{month}} · مفعّل في {{active}} خادم",
+      "registerUnreachable": "لا يمكن الوصول إلى بوت التسجيل حاليًا.",
       "statusPage": "صفحة الحالة",
       "footer": "تتحدّث الأرقام عند الضغط على تحديث."
     },

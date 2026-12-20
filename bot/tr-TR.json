@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} oynatıcı çalıyor",
       "lavalinkDown": "bağlı değil",
       "musicUnreachable": "Müzik botlarına şu an ulaşılamıyor.",
+      "registerSection": "Mágoa Kayıt",
+      "registerOnline": "çevrimiçi",
+      "registerOffline": "çevrimdışı",
+      "registerLine": "{{servers}} sunucu · {{members}} üye",
+      "registerCounts": "Son 24 saat: {{today}} kayıt · 30 gün: {{month}} · kaydı açık {{active}} sunucu",
+      "registerUnreachable": "Kayıt botuna şu an ulaşılamıyor.",
       "statusPage": "Durum sayfası",
       "footer": "Sayılar Yenile ile güncellenir."
     },

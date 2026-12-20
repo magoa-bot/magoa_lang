@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} プレイヤーが再生中",
       "lavalinkDown": "未接続",
       "musicUnreachable": "現在ミュージック Bot に接続できません。",
+      "registerSection": "Mágoa 登録",
+      "registerOnline": "オンライン",
+      "registerOffline": "オフライン",
+      "registerLine": "{{servers}} サーバー · {{members}} メンバー",
+      "registerCounts": "過去24時間: {{today}} 件の登録 · 30日: {{month}} 件 · {{active}} サーバーで有効",
+      "registerUnreachable": "登録ボットに現在接続できません。",
       "statusPage": "ステータスページ",
       "footer": "更新を押すと数値が更新されます。"
     },

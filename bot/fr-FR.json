@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} lecteurs en cours",
       "lavalinkDown": "non connecté",
       "musicUnreachable": "Les bots de musique sont injoignables pour le moment.",
+      "registerSection": "Mágoa Inscription",
+      "registerOnline": "en ligne",
+      "registerOffline": "hors ligne",
+      "registerLine": "{{servers}} serveurs · {{members}} membres",
+      "registerCounts": "Dernières 24 h : {{today}} inscriptions · 30 jours : {{month}} · active sur {{active}} serveurs",
+      "registerUnreachable": "Le bot d'inscription est injoignable pour le moment.",
       "statusPage": "Page de statut",
       "footer": "Les chiffres se mettent à jour avec Actualiser."
     },

@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} 个播放器正在播放",
       "lavalinkDown": "未连接",
       "musicUnreachable": "目前无法连接音乐机器人。",
+      "registerSection": "Mágoa 注册",
+      "registerOnline": "在线",
+      "registerOffline": "离线",
+      "registerLine": "{{servers}} 个服务器 · {{members}} 名成员",
+      "registerCounts": "过去 24 小时：{{today}} 次注册 · 30 天：{{month}} 次 · {{active}} 个服务器已开启",
+      "registerUnreachable": "暂时无法连接注册机器人。",
       "statusPage": "状态页面",
       "footer": "点击刷新以更新数据。"
     },

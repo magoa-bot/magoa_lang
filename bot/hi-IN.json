@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} प्लेयर बज रहे हैं",
       "lavalinkDown": "कनेक्ट नहीं",
       "musicUnreachable": "अभी म्यूज़िक बॉट्स तक नहीं पहुँचा जा सकता।",
+      "registerSection": "Mágoa रजिस्टर",
+      "registerOnline": "ऑनलाइन",
+      "registerOffline": "ऑफ़लाइन",
+      "registerLine": "{{servers}} सर्वर · {{members}} सदस्य",
+      "registerCounts": "पिछले 24 घंटे: {{today}} रजिस्ट्रेशन · 30 दिन: {{month}} · {{active}} सर्वरों में चालू",
+      "registerUnreachable": "रजिस्टर बॉट से अभी संपर्क नहीं हो पा रहा।",
       "statusPage": "स्टेटस पेज",
       "footer": "रिफ़्रेश दबाने पर आँकड़े अपडेट होते हैं।"
     },

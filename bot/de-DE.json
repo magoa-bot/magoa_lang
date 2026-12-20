@@ -846,6 +846,12 @@
       "lavalinkOk": "{{playing}}/{{total}} Player spielen",
       "lavalinkDown": "nicht verbunden",
       "musicUnreachable": "Die Musik-Bots sind gerade nicht erreichbar.",
+      "registerSection": "Mágoa Registrierung",
+      "registerOnline": "online",
+      "registerOffline": "offline",
+      "registerLine": "{{servers}} Server · {{members}} Mitglieder",
+      "registerCounts": "Letzte 24 Std.: {{today}} Registrierungen · 30 Tage: {{month}} · aktiv auf {{active}} Servern",
+      "registerUnreachable": "Der Registrierungs-Bot ist gerade nicht erreichbar.",
       "statusPage": "Statusseite",
       "footer": "Die Zahlen werden mit Aktualisieren erneuert."
     },
