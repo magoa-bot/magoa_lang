@@ -963,7 +963,7 @@
     "leftHours": "{{h}} sa {{m}} dk kaldı",
     "leftMinutes": "{{m}} dk kaldı",
     "all": "Hepsi",
-    "filterLabel": "Platforma göre süz",
+    "filterLabel": "Platform",
     "nowTitle": "Şu an bedava",
     "nowCount": "{{n}} oyun",
     "emptyTitle": "Şu an süreli bedava oyun yok",
@@ -973,6 +973,18 @@
     "archiveEmpty": "Arşiv yeni başladı. Süresi biten oyunlar burada birikecek.",
     "freeForDays": "{{d}} gün bedavaydı",
     "endedOn": "{{date}} bitti",
+    "searchLabel": "Oyun ara",
+    "searchPlaceholder": "Oyun adı yaz...",
+    "categoryLabel": "Kategoriye göre süz",
+    "allCategories": "Tümü",
+    "category_pc": "PC",
+    "category_console": "Konsol",
+    "category_mobile": "Mobil",
+    "clearFilters": "Filtreleri temizle",
+    "noMatchTitle": "Bu filtreye uyan bedava oyun yok",
+    "noMatchText": "Başka bir platform seç ya da aramayı değiştir.",
+    "noMatchArchive": "Arşivde bu filtreye uyan oyun yok.",
+    "showMore": "Daha fazla göster ({{n}})",
     "ctaEyebrow": "Discord sunucun için",
     "ctaTitle": "Bir dahakini kaçırma",
     "ctaText": "Mágoa bir oyun bedava olduğu anda seçtiğin kanala kapağı, eski fiyatı ve bitiş tarihiyle yazar, istersen bir rolü de etiketler. Siteye bakmayı unutsan bile sunucun haberdar olur.",
@@ -3067,7 +3079,60 @@
     "viewPublic": "Herkese açık profilimi gör",
     "errorInvalid": "Bu geçerli bir link değil.",
     "errorHost": "Bu link bu platforma ait değil.",
-    "errorTooLong": "Çok uzun, biraz kısalt."
+    "errorTooLong": "Çok uzun, biraz kısalt.",
+    "pageTitle": "Profili düzenle",
+    "pageIntro": "Biyografini, sosyal linklerini, görünümünü ve vitrinindeki başarımları düzenle. Değişikliklerini canlı önizlemeden anlık takip et.",
+    "sectionAbout": "Hakkında",
+    "sectionAppearance": "Görünüm",
+    "sectionShowcase": "Başarımlar",
+    "previewToggleShow": "Önizleme",
+    "previewToggleHide": "Önizlemeyi gizle",
+    "previewTitle": "Canlı önizleme",
+    "previewDisabledNote": "Profilin şu an kapalı; ziyaretçiler gizli olarak görür.",
+    "unsavedChanges": "Kaydedilmemiş değişiklikler",
+    "resetChanges": "Geri al",
+    "retry": "Tekrar dene",
+    "accentLabel": "Vurgu rengi",
+    "accentHelp": "Özel banner yoksa profil başlığında bu renk görünür.",
+    "accentCustom": "Özel renk",
+    "accentReset": "Varsayılan",
+    "accentErrorInvalid": "Geçerli bir renk kodu seç (#rrggbb).",
+    "bannerLabel": "Özel banner",
+    "bannerHelp": "PNG, JPEG, WebP veya GIF · en fazla 2 MB",
+    "bannerUpload": "Banner yükle",
+    "bannerChange": "Banner değiştir",
+    "bannerUploading": "Yükleniyor...",
+    "bannerRemove": "Kaldır",
+    "bannerUploaded": "Banner yüklendi. Uygulamak için Kaydet'e bas.",
+    "bannerEmpty": "Henüz özel banner yüklemedin.",
+    "bannerLockedTitle": "Pro veya Premium özelliği",
+    "bannerLockedDesc": "Özel profil bannerı yüklemek için Mágoa Pro veya sunucu Premium üyeliği gerekir.",
+    "bannerUpgrade": "Planları incele",
+    "bannerErrorMissing": "Yüklenecek bir görsel seç.",
+    "bannerErrorType": "Yalnızca PNG, JPEG, WebP veya GIF yükleyebilirsin.",
+    "bannerErrorLarge": "Görsel en fazla 2 MB olabilir.",
+    "bannerErrorRate": "Çok sık banner yükledin, biraz bekleyip tekrar dene.",
+    "bannerErrorLocked": "Özel banner yalnız Pro veya Premium üyeler içindir.",
+    "bannerErrorInvalid": "Bu banner adresi geçerli değil.",
+    "bannerErrorFailed": "Banner yüklenemedi, tekrar dene.",
+    "layoutLabel": "Bölüm düzeni",
+    "layoutHelp": "Profilindeki bölümlerin sırasını değiştir veya istemediklerini gizle.",
+    "layout_about": "Hakkında ve bağlantılar",
+    "layout_achievements": "Başarımlar",
+    "layout_stats": "İstatistikler",
+    "layout_commands": "En çok kullanılan komutlar",
+    "layoutMoveUp": "Yukarı taşı",
+    "layoutMoveDown": "Aşağı taşı",
+    "layoutVisible": "Göster",
+    "layoutHiddenBadge": "Gizli",
+    "showcaseTitle": "Vitrin başarımları",
+    "showcaseHelp": "Kilidini açtığın en fazla {{max}} başarımı seç. Hiç seçmezsen açık olanların tamamı görünür.",
+    "showcaseCount": "{{count}}/{{max}} seçili",
+    "showcaseClear": "Seçimi temizle",
+    "showcaseNoneUnlocked": "Henüz kilidi açılmış başarımın yok. Mágoa'yı kullandıkça başarımların burada açılır.",
+    "showcaseEmpty": "Gösterilecek başarım bulunamadı.",
+    "showcaseErrorLocked": "Yalnızca kilidini açtığın başarımları seçebilirsin.",
+    "showcaseErrorTooMany": "En fazla {{max}} başarım seçebilirsin."
   },
   "publicTop": {
     "title": "Sıralama",
@@ -3086,6 +3151,12 @@
     "empty": "Bu dönemde kayıt yok."
   },
   "publicProfile": {
+    "achievementsTitle": "Başarımlar",
+    "allAchievementsTitle": "Tüm başarımlar",
+    "allAchievementsHint": "Bu bölümü yalnızca sen görürsün. Kilidi açılan başarımları profil düzenleme sayfasından vitrine ekleyebilirsin.",
+    "achievementsUnlockedCount": "{{unlocked}}/{{total}} açık",
+    "emptyProfile": "Bu profilde şu an gösterilecek bir bölüm yok.",
+    "views": "görüntülenme",
     "disabledUserTitle": "Bu profil kapalı",
     "disabledUserText": "Bu kullanıcı herkese açık profilini kapatmış.",
     "disabledServerTitle": "Bu sunucu profili kapalı",
@@ -4683,7 +4754,10 @@
     "apiKeysHint": "Mágoa API için anahtar oluştur ve yönet",
     "walletHint": "MAG bakiyen, yüklemeler ve faturalar",
     "privacyStatusPublic": "Görünür",
-    "privacyStatusHidden": "Gizli"
+    "privacyStatusHidden": "Gizli",
+    "publicPreviewTitle": "Herkese açık profil önizlemesi",
+    "noShowcaseYet": "Henüz vitrinde başarım yok",
+    "profileHiddenNote": "Herkese açık profilin şu an gizli veya kapalı."
   },
   "links": {
     "title": "Kısa link",
@@ -5536,7 +5610,7 @@
     "embedColorsSaveError": "Renk kaydedilemedi. # ile 6 haneli bir kod gir.",
     "specialDaysManage": "Özel günler",
     "specialDaysTitle": "Özel gün profili",
-    "specialDaysHelp": "Günü ve zemini buradan seçersin. Bayrakta düz renk hilal ve yıldız olur. Siyahta zemin kararır, göz ve ağız beyaz kalır. Yılbaşında gece zemini, havai fişek ve yıl yazar. Profil, durum ve embed rengi günden bir hafta önce değişir. Günün üzerinden üç gün geçince eski haline döner. Bayram ve yılbaşında aynı aralıkta premium kilitler açılır. 10 Kasım'da kilit durur. Canary’de göster ile bugün bakabilirsin.",
+    "specialDaysHelp": "Günü, özel profil resmini, takvim tipini ve zemini buradan yönetirsin. Hicrî (Ramazan ve Kurban Bayramı) ile hafta gününe bağlı günler (Anneler ve Babalar Günü) her yıl otomatik hesaplanır. Profil resmi, durum ve embed rengi günden 15 gün önce aktif olur; günün üzerinden üç gün geçince eski haline döner. Milli ve dini bayramlar ile yılbaşında aynı aralıkta premium kilitler açılır; 10 Kasım'da kilit durur. Canary’de göster ile bugün bakabilirsin.",
     "specialDaysAvatarUrl": "Profil resmi URL",
     "specialDaysAvatarUrlHint": "Özel tasarım PP yolu (/assets/special-days/... veya https://...)",
     "specialDaysName": "Gün adı",
@@ -7062,5 +7136,46 @@
       "q4": "Başvuru formu doldurmam veya ücret ödemem gerekiyor mu?",
       "a4": "Hayır, program tamamen ücretsizdir ve ayrı bir başvuru formu yoktur. Destek Discord sunucumuzdan ekibe yazman yeterlidir."
     }
+  },
+  "profileAchievements": {
+    "commander": {
+      "name": "Komutan",
+      "desc": "{{n}} komut kullan"
+    },
+    "voice": {
+      "name": "Ses Kurdu",
+      "desc": "Seste {{n}} saat geçir"
+    },
+    "voter": {
+      "name": "Destekçi",
+      "desc": "{{n}} kez oy ver"
+    },
+    "streak": {
+      "name": "İstikrarlı",
+      "desc": "{{n}} günlük oy serisi yap"
+    },
+    "veteran": {
+      "name": "Emektar",
+      "desc": "{{n}} yıllık Discord hesabı"
+    },
+    "popular": {
+      "name": "Popüler",
+      "desc": "Profilin {{n}} kez görüntülensin"
+    },
+    "patron": {
+      "name": "Patron",
+      "desc": "Pro veya Premium sahibi ol"
+    },
+    "creator": {
+      "name": "Yayıncı",
+      "desc": "Mágoa Yayıncı Programı'na katıl"
+    },
+    "developer": {
+      "name": "Geliştirici",
+      "desc": "Mágoa ekibinden"
+    },
+    "tier": "Seviye {{tier}}/{{max}}",
+    "locked": "Kilitli",
+    "maxed": "Tamamlandı"
   }
 }

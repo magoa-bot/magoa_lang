@@ -963,7 +963,7 @@
     "leftHours": "{{h}}h {{m}}m left",
     "leftMinutes": "{{m}}m left",
     "all": "All",
-    "filterLabel": "Filter by platform",
+    "filterLabel": "Platform",
     "nowTitle": "Free right now",
     "nowCount": "{{n}} games",
     "emptyTitle": "No limited-time giveaways right now",
@@ -973,6 +973,18 @@
     "archiveEmpty": "The archive just started. Ended giveaways will collect here.",
     "freeForDays": "free for {{d}} days",
     "endedOn": "ended {{date}}",
+    "searchLabel": "Search games",
+    "searchPlaceholder": "Type a game name...",
+    "categoryLabel": "Filter by category",
+    "allCategories": "Everything",
+    "category_pc": "PC",
+    "category_console": "Console",
+    "category_mobile": "Mobile",
+    "clearFilters": "Clear filters",
+    "noMatchTitle": "No free games match this filter",
+    "noMatchText": "Pick another platform or change the search.",
+    "noMatchArchive": "Nothing in the archive matches this filter.",
+    "showMore": "Show more ({{n}})",
     "ctaEyebrow": "For your Discord server",
     "ctaTitle": "Never miss the next one",
     "ctaText": "The moment a game goes free, Mágoa posts it to the channel you pick with its cover, old price and end date, and can ping a role too. Your server hears about it even if you forget to check.",
@@ -3067,7 +3079,60 @@
     "viewPublic": "View my public profile",
     "errorInvalid": "This is not a valid link.",
     "errorHost": "This link does not belong to this platform.",
-    "errorTooLong": "Too long, please shorten it."
+    "errorTooLong": "Too long, please shorten it.",
+    "pageTitle": "Edit profile",
+    "pageIntro": "Customize your bio, social links, appearance, and showcased achievements. Watch your changes update live in the preview.",
+    "sectionAbout": "About",
+    "sectionAppearance": "Appearance",
+    "sectionShowcase": "Achievements",
+    "previewToggleShow": "Preview",
+    "previewToggleHide": "Hide preview",
+    "previewTitle": "Live preview",
+    "previewDisabledNote": "Your profile is currently off; visitors see it as private.",
+    "unsavedChanges": "Unsaved changes",
+    "resetChanges": "Discard",
+    "retry": "Try again",
+    "accentLabel": "Accent color",
+    "accentHelp": "Shown on your profile header when no custom banner is set.",
+    "accentCustom": "Custom color",
+    "accentReset": "Default",
+    "accentErrorInvalid": "Pick a valid hex color (#rrggbb).",
+    "bannerLabel": "Custom banner",
+    "bannerHelp": "PNG, JPEG, WebP or GIF · max 2 MB",
+    "bannerUpload": "Upload banner",
+    "bannerChange": "Change banner",
+    "bannerUploading": "Uploading...",
+    "bannerRemove": "Remove",
+    "bannerUploaded": "Banner uploaded. Click Save to apply.",
+    "bannerEmpty": "No custom banner uploaded yet.",
+    "bannerLockedTitle": "Pro or Premium feature",
+    "bannerLockedDesc": "Uploading a custom profile banner requires Mágoa Pro or server Premium.",
+    "bannerUpgrade": "View plans",
+    "bannerErrorMissing": "Choose an image to upload.",
+    "bannerErrorType": "Only PNG, JPEG, WebP, or GIF files are allowed.",
+    "bannerErrorLarge": "Image must be 2 MB or smaller.",
+    "bannerErrorRate": "You are uploading banners too quickly, try again later.",
+    "bannerErrorLocked": "Custom banners are only available to Pro or Premium members.",
+    "bannerErrorInvalid": "This banner URL is not valid.",
+    "bannerErrorFailed": "Could not upload banner, please try again.",
+    "layoutLabel": "Section layout",
+    "layoutHelp": "Reorder sections on your profile or hide the ones you don't want.",
+    "layout_about": "About and links",
+    "layout_achievements": "Achievements",
+    "layout_stats": "Stats",
+    "layout_commands": "Top commands",
+    "layoutMoveUp": "Move up",
+    "layoutMoveDown": "Move down",
+    "layoutVisible": "Visible",
+    "layoutHiddenBadge": "Hidden",
+    "showcaseTitle": "Showcase achievements",
+    "showcaseHelp": "Pick up to {{max}} unlocked achievements to highlight. If none are selected, all unlocked ones are shown.",
+    "showcaseCount": "{{count}}/{{max}} selected",
+    "showcaseClear": "Clear selection",
+    "showcaseNoneUnlocked": "You haven't unlocked any achievements yet. Keep using Mágoa to earn them.",
+    "showcaseEmpty": "No achievements available.",
+    "showcaseErrorLocked": "You can only showcase achievements you have unlocked.",
+    "showcaseErrorTooMany": "You can select at most {{max}} achievements."
   },
   "publicTop": {
     "title": "Leaderboard",
@@ -3086,6 +3151,12 @@
     "empty": "Nothing recorded in this period."
   },
   "publicProfile": {
+    "achievementsTitle": "Achievements",
+    "allAchievementsTitle": "All achievements",
+    "allAchievementsHint": "Only you can see this section. You can pin unlocked achievements to your showcase from the profile editor.",
+    "achievementsUnlockedCount": "{{unlocked}}/{{total}} unlocked",
+    "emptyProfile": "There are no visible sections on this profile right now.",
+    "views": "views",
     "disabledUserTitle": "This profile is turned off",
     "disabledUserText": "This user turned off their public profile.",
     "disabledServerTitle": "This server profile is turned off",
@@ -4683,7 +4754,10 @@
     "apiKeysHint": "Create and manage keys for the Mágoa API",
     "walletHint": "Your MAG balance, top-ups and invoices",
     "privacyStatusPublic": "Visible",
-    "privacyStatusHidden": "Hidden"
+    "privacyStatusHidden": "Hidden",
+    "publicPreviewTitle": "Public profile preview",
+    "noShowcaseYet": "No showcased achievements yet",
+    "profileHiddenNote": "Your public profile is currently hidden or turned off."
   },
   "links": {
     "title": "Short links",
@@ -5536,7 +5610,7 @@
     "embedColorsSaveError": "Couldn’t save. Use a 6-digit hex code.",
     "specialDaysManage": "Special days",
     "specialDaysTitle": "Special day avatar",
-    "specialDaysHelp": "Pick the day and the background. The flag turns the flat color into a crescent and star. Black darkens the background and keeps the eyes and mouth white. New Year paints a night sky, fireworks, and the year. The picture, status, and embed color change one week before the day. Three days after that day they go back. On national holidays and New Year, premium locks open for that same stretch. On 10 November the locks stay. Use Show on Canary to look today.",
+    "specialDaysHelp": "Manage each special day's custom avatar, calendar rule, background, status and embed color here. Hijri holidays (Eid al-Fitr & Eid al-Adha) and nth-weekday holidays (Mother's & Father's Day) compute automatically every year. They activate 15 days before the date and return to normal three days after. On national holidays, religious holidays and New Year, premium locks open during the same window; on 10 November locks stay closed. Use Show on Canary to preview today.",
     "specialDaysAvatarUrl": "Avatar image URL",
     "specialDaysAvatarUrlHint": "Custom avatar path (/assets/special-days/... or https://...)",
     "specialDaysName": "Day name",
@@ -7062,5 +7136,46 @@
       "q4": "Is there an application form or any fee?",
       "a4": "No. The program is completely free and has no form — just reach out to the team in our support Discord with your channel link."
     }
+  },
+  "profileAchievements": {
+    "commander": {
+      "name": "Commander",
+      "desc": "Use {{n}} commands"
+    },
+    "voice": {
+      "name": "Voice Addict",
+      "desc": "Spend {{n}} hours in voice"
+    },
+    "voter": {
+      "name": "Supporter",
+      "desc": "Vote {{n}} times"
+    },
+    "streak": {
+      "name": "Consistent",
+      "desc": "Reach a {{n}}-day vote streak"
+    },
+    "veteran": {
+      "name": "Veteran",
+      "desc": "Discord account {{n}} years old"
+    },
+    "popular": {
+      "name": "Popular",
+      "desc": "Get {{n}} profile views"
+    },
+    "patron": {
+      "name": "Patron",
+      "desc": "Own Pro or Premium"
+    },
+    "creator": {
+      "name": "Creator",
+      "desc": "Join the Mágoa Creator Program"
+    },
+    "developer": {
+      "name": "Developer",
+      "desc": "Mágoa team member"
+    },
+    "tier": "Tier {{tier}}/{{max}}",
+    "locked": "Locked",
+    "maxed": "Completed"
   }
 }
