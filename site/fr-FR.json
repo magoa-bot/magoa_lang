@@ -4196,5 +4196,82 @@
     "finalSub": "Crée ton bot en quelques minutes et garde tous les systèmes Mágoa.",
     "ownedCta": "Configurer mon bot",
     "unavailable": "Le bot perso n'est pas en vente pour le moment."
+  },
+  "creators": {
+    "metaTitle": "Programme créateurs : packs YouTuber, Streamer et TikToker | Mágoa",
+    "metaDescription": "Rejoignez le programme créateurs Mágoa : Premium L4 permanent avec 3 serveurs, accès bot perso, rôle Créateur sur le Discord support et badge de profil.",
+    "eyebrow": "Programme créateurs",
+    "title": "Des packs Mágoa gratuits pour les créateurs",
+    "subtitle": "Vous créez sur YouTube, Twitch, Kick ou TikTok ? Profitez gratuitement du meilleur de Mágoa pour votre communauté.",
+    "ctaSupport": "Rejoindre le Discord support",
+    "ctaPremium": "Découvrir Premium L4",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "Streamer",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "Trois packs, les mêmes avantages",
+    "packagesSub": "Recevez le badge correspondant à votre plateforme. Tous les packs offrent exactement les mêmes avantages ; seul le badge de profil change.",
+    "packagesSamePerks": "Tous les avantages du programme inclus",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "Pack complet avec le badge YouTuber pour les vidéastes et propriétaires de chaînes."
+      },
+      "streamer": {
+        "title": "Streamer",
+        "platform": "Twitch / Kick",
+        "desc": "Pack complet avec le badge Streamer pour les lives sur Twitch et Kick."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "Pack complet avec le badge TikToker pour les créateurs TikTok et formats courts."
+      }
+    },
+    "perksTitle": "Ce qui est inclus",
+    "perksSub": "Tous les avantages activés sur votre compte dès votre entrée dans le programme :",
+    "perks": {
+      "premiumTitle": "Mágoa Premium L4 permanent",
+      "premiumDesc": "Le niveau Premium le plus élevé reste actif sans limite de durée, avec tous les avantages personnels et serveur.",
+      "premiumLink": "Voir les fonctions Premium L4",
+      "seatsTitle": "3 emplacements serveur Premium",
+      "seatsDesc": "Activez Premium L4 simultanément sur jusqu'à 3 serveurs Discord de votre choix.",
+      "customBotTitle": "Accès bot personnalisé",
+      "customBotDesc": "Configurez Mágoa avec votre propre nom, avatar et statut pour votre communauté.",
+      "customBotLink": "Découvrir le bot perso",
+      "discordRoleTitle": "Rôle Créateur sur le Discord support",
+      "discordRoleDesc": "Obtenez le rôle dédié sur le Discord support de Mágoa et un lien direct avec l'équipe.",
+      "badgeTitle": "Badge de profil",
+      "badgeDesc": "Affichez votre badge YouTuber, Streamer ou TikToker sur votre profil Mágoa."
+    },
+    "requirementsTitle": "Conditions d'accès",
+    "requirementsSub": "Deux critères simples pour garder le programme équilibré :",
+    "reqFollowersTitle": "Au moins {{minFollowers}} abonnés ou followers",
+    "reqFollowersDesc": "Votre chaîne YouTube, Twitch, Kick ou TikTok doit compter au moins {{minFollowers}} abonnés ou followers actifs.",
+    "reqPromoTitle": "Mise en avant de Mágoa",
+    "reqPromoDesc": "Ajoutez un lien vers Mágoa dans la description de votre chaîne ou mentionnez Mágoa régulièrement en live ou en vidéo.",
+    "reqReviewNote": "Les packs sont attribués manuellement par l'équipe et peuvent être retirés si les conditions ne sont plus remplies.",
+    "howTitle": "Comment rejoindre ?",
+    "howSub": "Aucun formulaire ni paiement. Tout se fait directement avec l'équipe sur notre Discord support.",
+    "howStep1Title": "Rejoignez le Discord support",
+    "howStep1Desc": "Connectez-vous au serveur Discord support de Mágoa et contactez l'équipe.",
+    "howStep2Title": "Partagez votre chaîne",
+    "howStep2Desc": "Indiquez le lien de votre chaîne et le pack souhaité (YouTuber, Streamer ou TikToker).",
+    "howStep3Title": "Activation manuelle",
+    "howStep3Desc": "Après vérification, l'équipe active votre Premium L4, vos 3 serveurs, votre bot perso, votre rôle Discord et votre badge.",
+    "howCta": "Aller sur le Discord support",
+    "faqTitle": "Questions fréquentes",
+    "faq": {
+      "q1": "Le pack est-il vraiment permanent ?",
+      "a1": "Oui. Tant que vous faites partie du programme et respectez les conditions, Premium L4, les 3 serveurs et le bot perso restent actifs sans date d'expiration.",
+      "q2": "Le pack peut-il être retiré ?",
+      "a2": "Oui. L'équipe attribue et suit les packs manuellement. Si le lien ou les mentions disparaissent, ou si les conditions ne sont plus réunies, le pack peut être révoqué.",
+      "q3": "Que devient mon abonnement Premium actuel ?",
+      "a3": "L'équipe s'en occupe directement. Le pack créateur s'ajoute par-dessus votre Premium existant afin que vous ne perdiez rien.",
+      "q4": "Y a-t-il un formulaire ou des frais ?",
+      "a4": "Non. Le programme est entièrement gratuit et sans formulaire : contactez simplement l'équipe sur le Discord support."
+    }
   }
 }

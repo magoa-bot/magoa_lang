@@ -457,5 +457,82 @@
   },
   "bots": {
     "customTitle": "내 전용 봇"
+  },
+  "creators": {
+    "metaTitle": "크리에이터 프로그램: YouTuber, 스트리머, TikToker 패키지 | Mágoa",
+    "metaDescription": "Mágoa 크리에이터 프로그램에 참여해 무기한 Premium L4(서버 3개), 전용 봇, 지원 Discord 역할, 프로필 배지를 무료로 받아보세요.",
+    "eyebrow": "크리에이터 프로그램",
+    "title": "크리에이터를 위한 무료 Mágoa 패키지",
+    "subtitle": "YouTube, Twitch, Kick, TikTok에서 활동 중이라면 비용 없이 Mágoa 최고 등급 기능으로 커뮤니티를 키워보세요.",
+    "ctaSupport": "지원 Discord 참여하기",
+    "ctaPremium": "Premium L4 혜택 보기",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "스트리머",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "세 가지 패키지, 동일한 혜택",
+    "packagesSub": "활동 플랫폼에 맞는 배지를 받게 됩니다. 모든 패키지의 혜택은 완전히 같고 프로필 배지만 다릅니다.",
+    "packagesSamePerks": "모든 프로그램 혜택 포함",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "영상 크리에이터와 채널 운영자를 위한 YouTuber 배지 포함 풀 패키지."
+      },
+      "streamer": {
+        "title": "스트리머",
+        "platform": "Twitch / Kick",
+        "desc": "Twitch 및 Kick 라이브 방송인을 위한 스트리머 배지 포함 풀 패키지."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "TikTok 및 숏폼 영상 크리에이터를 위한 TikToker 배지 포함 풀 패키지."
+      }
+    },
+    "perksTitle": "포함된 혜택",
+    "perksSub": "프로그램에 합류하면 계정에 적용되는 모든 혜택입니다:",
+    "perks": {
+      "premiumTitle": "무기한 Mágoa Premium L4",
+      "premiumDesc": "최고 등급인 Premium L4가 기간 제한 없이 유지되며 모든 개인 및 서버 혜택을 사용할 수 있습니다.",
+      "premiumLink": "Premium L4 기능 보기",
+      "seatsTitle": "프리미엄 서버 슬롯 3개",
+      "seatsDesc": "원하는 Discord 서버 최대 3곳에 동시에 Premium L4를 적용할 수 있습니다.",
+      "customBotTitle": "전용 봇 이용권",
+      "customBotDesc": "나만의 이름, 아바타, 상태로 동작하는 전용 Mágoa 봇을 운영할 수 있습니다.",
+      "customBotLink": "전용 봇 살펴보기",
+      "discordRoleTitle": "지원 Discord 크리에이터 역할",
+      "discordRoleDesc": "Mágoa 지원 Discord 서버에서 전용 크리에이터 역할과 팀과의 빠른 소통을 지원받습니다.",
+      "badgeTitle": "프로필 배지",
+      "badgeDesc": "Mágoa 프로필에 YouTuber, 스트리머 또는 TikToker 배지가 표시됩니다."
+    },
+    "requirementsTitle": "참여 조건",
+    "requirementsSub": "프로그램을 꾸준히 운영하기 위한 두 가지 기본 조건입니다:",
+    "reqFollowersTitle": "팔로워 또는 구독자 {{minFollowers}}명 이상",
+    "reqFollowersDesc": "YouTube, Twitch, Kick 또는 TikTok 채널에 최소 {{minFollowers}}명 이상의 활성 팔로워나 구독자가 있어야 합니다.",
+    "reqPromoTitle": "Mágoa 홍보",
+    "reqPromoDesc": "채널 설명란에 Mágoa 링크를 넣거나 방송 및 영상에서 정기적으로 Mágoa를 언급해 주세요.",
+    "reqReviewNote": "패키지는 팀이 수동으로 부여하며, 조건을 더 이상 충족하지 않으면 회수될 수 있습니다.",
+    "howTitle": "참여 방법",
+    "howSub": "별도 신청서나 비용은 없습니다. 지원 Discord 서버에서 팀과 바로 진행합니다.",
+    "howStep1Title": "지원 Discord 입장",
+    "howStep1Desc": "Mágoa 지원 Discord 서버에 들어와 팀에게 문의해 주세요.",
+    "howStep2Title": "채널 공유",
+    "howStep2Desc": "채널 링크와 해당하는 패키지(YouTuber, 스트리머, TikToker)를 알려주세요.",
+    "howStep3Title": "수동 지급 완료",
+    "howStep3Desc": "확인이 끝나면 팀이 Premium L4, 서버 슬롯 3개, 전용 봇, Discord 역할, 프로필 배지를 직접 열어드립니다.",
+    "howCta": "지원 Discord로 이동",
+    "faqTitle": "자주 묻는 질문",
+    "faq": {
+      "q1": "정말 무기한인가요?",
+      "a1": "네. 프로그램에 참여하고 조건을 계속 충족하는 동안 Premium L4, 서버 슬롯 3개, 전용 봇 이용권이 기간 제한 없이 유지됩니다.",
+      "q2": "나중에 취소될 수도 있나요?",
+      "a2": "네. 팀이 수동으로 지급하고 관리합니다. 링크가 삭제되거나 홍보가 중단되는 등 조건에 맞지 않게 되면 회수될 수 있습니다.",
+      "q3": "이미 Premium을 사용 중이면 어떻게 되나요?",
+      "a3": "팀이 직접 처리해 드립니다. 크리에이터 패키지는 기존 Premium 위에 적용되므로 기존 혜택이 사라지지 않습니다.",
+      "q4": "신청서 작성이나 결제가 필요한가요?",
+      "a4": "아니요. 완전 무료이며 신청서도 없습니다. 지원 Discord에서 팀에게 채널 링크만 전달해 주시면 됩니다."
+    }
   }
 }

@@ -4177,5 +4177,82 @@
     "finalSub": "几分钟建好专属机器人，带上 Mágoa 的全部系统。",
     "ownedCta": "设置机器人",
     "unavailable": "专属机器人暂未开售。"
+  },
+  "creators": {
+    "metaTitle": "创作者计划：YouTuber、主播与 TikToker 专属方案 | Mágoa",
+    "metaDescription": "加入 Mágoa 创作者计划，免费获得永久 Premium L4（含 3 个服务器名额）、专属机器人权限、支持 Discord 创作者身份组和个人资料徽章。",
+    "eyebrow": "创作者计划",
+    "title": "面向内容创作者的免费 Mágoa 方案",
+    "subtitle": "如果你在 YouTube、Twitch、Kick 或 TikTok 创作内容，可免费使用 Mágoa 最高级别功能运营你的社区。",
+    "ctaSupport": "加入支持 Discord",
+    "ctaPremium": "查看 Premium L4 包含内容",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "主播",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "三种方案，权益完全一致",
+    "packagesSub": "根据你的创作平台发放对应徽章。所有方案权益完全相同，仅个人资料徽章不同。",
+    "packagesSamePerks": "包含计划全部权益",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "面向视频创作者与频道主的完整方案，附带 YouTuber 徽章。"
+      },
+      "streamer": {
+        "title": "主播",
+        "platform": "Twitch / Kick",
+        "desc": "面向 Twitch 与 Kick 直播主的完整方案，附带主播徽章。"
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "面向 TikTok 与短视频创作者的完整方案，附带 TikToker 徽章。"
+      }
+    },
+    "perksTitle": "包含哪些权益",
+    "perksSub": "加入计划后，你的账号将解锁以下全部权益：",
+    "perks": {
+      "premiumTitle": "永久 Mágoa Premium L4",
+      "premiumDesc": "最高等级 Premium L4 长期有效，解锁全部个人与服务器特权。",
+      "premiumLink": "查看 Premium L4 功能",
+      "seatsTitle": "3 个高级服务器名额",
+      "seatsDesc": "可同时在你选择的最多 3 个 Discord 服务器中启用 Premium L4。",
+      "customBotTitle": "专属机器人权限",
+      "customBotDesc": "使用你自己的名称、头像和状态运行专属 Mágoa 机器人。",
+      "customBotLink": "了解专属机器人",
+      "discordRoleTitle": "支持 Discord 创作者身份组",
+      "discordRoleDesc": "在 Mágoa 支持 Discord 服务器获得专属身份组，并与团队直接沟通。",
+      "badgeTitle": "个人资料徽章",
+      "badgeDesc": "在你的 Mágoa 个人资料中展示 YouTuber、主播或 TikToker 徽章。"
+    },
+    "requirementsTitle": "加入条件",
+    "requirementsSub": "保持计划长期稳定运行的两项基本要求：",
+    "reqFollowersTitle": "至少 {{minFollowers}} 位粉丝或订阅者",
+    "reqFollowersDesc": "你的 YouTube、Twitch、Kick 或 TikTok 频道需拥有至少 {{minFollowers}} 位活跃粉丝或订阅者。",
+    "reqPromoTitle": "宣传 Mágoa",
+    "reqPromoDesc": "在频道简介中添加 Mágoa 链接，或在直播和视频中定期提及 Mágoa。",
+    "reqReviewNote": "方案由团队手动发放；若不再满足条件，团队有权收回方案。",
+    "howTitle": "如何加入",
+    "howSub": "无需填写申请表，也无需付费。一切在支持 Discord 中直接与团队沟通完成。",
+    "howStep1Title": "加入支持 Discord",
+    "howStep1Desc": "进入 Mágoa 支持 Discord 服务器并联系团队。",
+    "howStep2Title": "分享你的频道",
+    "howStep2Desc": "发送你的频道链接，并说明适合的方案（YouTuber、主播或 TikToker）。",
+    "howStep3Title": "团队手动开通",
+    "howStep3Desc": "审核通过后，团队将为你手动开通 Premium L4、3 个服务器名额、专属机器人、Discord 身份组和资料徽章。",
+    "howCta": "前往支持 Discord",
+    "faqTitle": "常见问题",
+    "faq": {
+      "q1": "方案真的是永久的吗？",
+      "a1": "是的。只要你持续参与计划并满足条件，Premium L4、3 个服务器名额和专属机器人权限都没有时间限制。",
+      "q2": "方案之后会被取消吗？",
+      "a2": "会。方案由团队手动发放并跟进，如果移除链接、停止宣传或不再满足要求，团队可能会收回方案。",
+      "q3": "我现有的 Premium 会怎样？",
+      "a3": "团队会直接为你处理。创作者方案会叠加在你现有的 Premium 之上，不会浪费已有权益。",
+      "q4": "需要填写表单或付费吗？",
+      "a4": "不需要。本计划完全免费，也没有申请表，只需在支持 Discord 联系团队即可。"
+    }
   }
 }

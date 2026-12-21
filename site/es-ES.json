@@ -4177,5 +4177,82 @@
     "finalSub": "Crea tu bot en minutos y llévate todos los sistemas de Mágoa.",
     "ownedCta": "Configurar tu bot",
     "unavailable": "El bot propio no está a la venta ahora."
+  },
+  "creators": {
+    "metaTitle": "Programa de creadores: paquetes YouTuber, Streamer y TikToker | Mágoa",
+    "metaDescription": "Únete al Programa de creadores de Mágoa y consigue Premium L4 permanente con 3 servidores, acceso a bot propio, rol de Creador en el Discord de soporte e insignia de perfil.",
+    "eyebrow": "Programa de creadores",
+    "title": "Paquetes gratuitos de Mágoa para creadores",
+    "subtitle": "Si creas contenido en YouTube, Twitch, Kick o TikTok, impulsa tu comunidad con el nivel más alto de Mágoa sin coste.",
+    "ctaSupport": "Unirse al Discord de soporte",
+    "ctaPremium": "Ver qué incluye Premium L4",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "Streamer",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "Tres paquetes, las mismas ventajas",
+    "packagesSub": "Recibes la insignia de tu plataforma. Todos los paquetes incluyen exactamente las mismas funciones; solo cambia tu insignia de perfil.",
+    "packagesSamePerks": "Todas las ventajas del programa incluidas",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "Paquete completo con insignia de YouTuber para creadores de vídeo y dueños de canales."
+      },
+      "streamer": {
+        "title": "Streamer",
+        "platform": "Twitch / Kick",
+        "desc": "Paquete completo con insignia de Streamer para emisiones en directo en Twitch y Kick."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "Paquete completo con insignia de TikToker para creadores de TikTok y vídeos cortos."
+      }
+    },
+    "perksTitle": "Qué incluye el paquete",
+    "perksSub": "Todo lo que se activa en tu cuenta al entrar en el programa:",
+    "perks": {
+      "premiumTitle": "Mágoa Premium L4 permanente",
+      "premiumDesc": "El nivel más alto de Premium permanece activo sin límite de tiempo con todas las ventajas personales y de servidor.",
+      "premiumLink": "Ver funciones de Premium L4",
+      "seatsTitle": "3 plazas de servidor Premium",
+      "seatsDesc": "Activa Premium L4 al mismo tiempo en hasta 3 servidores de Discord que tú elijas.",
+      "customBotTitle": "Acceso a bot propio",
+      "customBotDesc": "Usa Mágoa con tu propio nombre, avatar y estado para tu comunidad.",
+      "customBotLink": "Ver bot propio",
+      "discordRoleTitle": "Rol de Creador en el Discord de soporte",
+      "discordRoleDesc": "Consigue un rol exclusivo en el Discord de soporte de Mágoa y trato directo con el equipo.",
+      "badgeTitle": "Insignia de perfil",
+      "badgeDesc": "Muestra tu insignia de YouTuber, Streamer o TikToker directamente en tu perfil de Mágoa."
+    },
+    "requirementsTitle": "Requisitos",
+    "requirementsSub": "Dos requisitos sencillos para mantener el programa activo:",
+    "reqFollowersTitle": "Al menos {{minFollowers}} seguidores o suscriptores",
+    "reqFollowersDesc": "Tu canal de YouTube, Twitch, Kick o TikTok debe tener al menos {{minFollowers}} seguidores o suscriptores activos.",
+    "reqPromoTitle": "Promoción de Mágoa",
+    "reqPromoDesc": "Añade un enlace a Mágoa en la descripción de tu canal o menciona Mágoa habitualmente en tus directos o vídeos.",
+    "reqReviewNote": "El equipo asigna los paquetes manualmente y puede revocarlos si dejan de cumplirse los requisitos.",
+    "howTitle": "Cómo unirte",
+    "howSub": "No hay formulario ni ningún pago. Todo se gestiona directamente con el equipo en nuestro Discord de soporte.",
+    "howStep1Title": "Entra al Discord de soporte",
+    "howStep1Desc": "Únete al servidor de soporte de Mágoa y escribe al equipo.",
+    "howStep2Title": "Comparte tu canal",
+    "howStep2Desc": "Envía el enlace de tu canal e indica qué paquete encaja contigo (YouTuber, Streamer o TikToker).",
+    "howStep3Title": "Activación manual",
+    "howStep3Desc": "Tras la revisión, el equipo activa tu Premium L4, 3 servidores, bot propio, rol de Discord e insignia de perfil.",
+    "howCta": "Ir al Discord de soporte",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": {
+      "q1": "¿El paquete es realmente permanente?",
+      "a1": "Sí. Mientras sigas en el programa y cumplas los requisitos, Premium L4, los 3 servidores y el acceso al bot propio no caducan.",
+      "q2": "¿Se puede cancelar el paquete más adelante?",
+      "a2": "Sí. El equipo concede y revisa los paquetes manualmente. Si se quita el enlace, dejan de hacerse menciones o ya no se cumplen los requisitos, el equipo puede revocarlo.",
+      "q3": "¿Qué ocurre si ya tengo Premium?",
+      "a3": "El equipo se encarga directamente. El paquete de creador se aplica encima de tu Premium actual para que no pierdas nada.",
+      "q4": "¿Hay que rellenar un formulario o pagar algo?",
+      "a4": "No. El programa es totalmente gratuito y no tiene formulario; solo contacta con el equipo en nuestro Discord de soporte."
+    }
   }
 }

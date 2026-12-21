@@ -488,5 +488,82 @@
   },
   "bots": {
     "customTitle": "Meine eigenen Bots"
+  },
+  "creators": {
+    "metaTitle": "Creator-Programm: YouTuber-, Streamer- & TikToker-Pakete | Mágoa",
+    "metaDescription": "Sichere dir im Mágoa Creator-Programm dauerhaft Premium L4 mit 3 Server-Slots, Zugang zum eigenen Bot, die Creator-Rolle im Support-Discord und ein Profilabzeichen.",
+    "eyebrow": "Creator-Programm",
+    "title": "Kostenlose Mágoa-Pakete für Content Creator",
+    "subtitle": "Wenn du auf YouTube, Twitch, Kick oder TikTok aktiv bist, bekommst du die höchsten Mágoa-Funktionen kostenlos für deine Community.",
+    "ctaSupport": "Support-Discord beitreten",
+    "ctaPremium": "Was enthält Premium L4?",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "Streamer",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "Drei Pakete, identische Vorteile",
+    "packagesSub": "Wähle das Abzeichen passend zu deiner Plattform. Alle drei Pakete bieten genau dieselben Vorteile — nur das Profilabzeichen unterscheidet sich.",
+    "packagesSamePerks": "Alle Programm-Vorteile enthalten",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "Das volle Creator-Paket mit YouTuber-Abzeichen für Videoproduzenten und Kanalbetreiber."
+      },
+      "streamer": {
+        "title": "Streamer",
+        "platform": "Twitch / Kick",
+        "desc": "Das volle Creator-Paket mit Streamer-Abzeichen für Live-Streamer auf Twitch und Kick."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "Das volle Creator-Paket mit TikToker-Abzeichen für TikTok- und Kurzvideo-Creator."
+      }
+    },
+    "perksTitle": "Was ist enthalten?",
+    "perksSub": "Alle Vorteile, die nach der Aufnahme für dein Konto freigeschaltet werden:",
+    "perks": {
+      "premiumTitle": "Dauerhaftes Mágoa Premium L4",
+      "premiumDesc": "Die höchste Premium-Stufe L4 bleibt unbefristet aktiv und schaltet alle persönlichen und Server-Vorteile frei.",
+      "premiumLink": "Premium-L4-Funktionen ansehen",
+      "seatsTitle": "3 Premium-Server-Slots",
+      "seatsDesc": "Nutze Premium L4 gleichzeitig auf bis zu 3 Discord-Servern deiner Wahl.",
+      "customBotTitle": "Zugang zum eigenen Bot",
+      "customBotDesc": "Betreibe Mágoa mit deinem eigenen Bot-Namen, Avatar und Status für deine Community.",
+      "customBotLink": "Eigenen Bot ansehen",
+      "discordRoleTitle": "Creator-Rolle im Support-Discord",
+      "discordRoleDesc": "Erhalte die exklusive Creator-Rolle auf dem Mágoa Support-Discord und direkten Kontakt zum Team.",
+      "badgeTitle": "Profilabzeichen",
+      "badgeDesc": "Dein YouTuber-, Streamer- oder TikToker-Abzeichen wird direkt auf deinem Mágoa-Profil angezeigt."
+    },
+    "requirementsTitle": "Voraussetzungen",
+    "requirementsSub": "Zwei klare Bedingungen halten das Programm fair und nachhaltig:",
+    "reqFollowersTitle": "Mindestens {{minFollowers}} Follower oder Abonnenten",
+    "reqFollowersDesc": "Dein YouTube-, Twitch-, Kick- oder TikTok-Kanal benötigt mindestens {{minFollowers}} aktive Follower oder Abonnenten.",
+    "reqPromoTitle": "Mágoa-Erwähnung",
+    "reqPromoDesc": "Verlinke Mágoa in deiner Kanalbeschreibung oder erwähne Mágoa regelmäßig in deinen Streams oder Videos.",
+    "reqReviewNote": "Pakete werden manuell vom Team vergeben und können entzogen werden, wenn die Voraussetzungen nicht mehr erfüllt sind.",
+    "howTitle": "So machst du mit",
+    "howSub": "Kein Bewerbungsformular und keine Kosten. Alles läuft direkt über unser Team auf dem Support-Discord.",
+    "howStep1Title": "Support-Discord beitreten",
+    "howStep1Desc": "Tritt dem Mágoa Support-Server bei und melde dich beim Team.",
+    "howStep2Title": "Kanal teilen",
+    "howStep2Desc": "Sende deinen Kanallink und sag uns, welches Paket passt (YouTuber, Streamer oder TikToker).",
+    "howStep3Title": "Manuelle Freischaltung",
+    "howStep3Desc": "Nach der Prüfung schaltet das Team Premium L4, 3 Server-Slots, eigenen Bot, Discord-Rolle und Profilabzeichen für dich frei.",
+    "howCta": "Zum Support-Discord",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": {
+      "q1": "Ist das Paket wirklich dauerhaft?",
+      "a1": "Ja. Solange du im Programm bleibst und die Voraussetzungen erfüllst, bleiben Premium L4, 3 Server-Slots und der eigene Bot ohne Zeitlimit aktiv.",
+      "q2": "Kann das Paket widerrufen werden?",
+      "a2": "Ja. Das Team vergibt und prüft die Pakete manuell. Wenn der Link oder Erwähnungen entfernt werden oder die Voraussetzungen nicht mehr zutreffen, kann das Paket entzogen werden.",
+      "q3": "Was passiert mit meinem bestehenden Premium?",
+      "a3": "Darum kümmert sich unser Team direkt. Das Creator-Paket liegt über deinem bestehenden Premium, sodass dir nichts verloren geht.",
+      "q4": "Gibt es ein Formular oder Gebühren?",
+      "a4": "Nein. Das Programm ist komplett kostenlos und braucht kein Formular — schreib dem Team einfach auf dem Support-Discord."
+    }
   }
 }

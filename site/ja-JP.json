@@ -457,5 +457,82 @@
   },
   "bots": {
     "customTitle": "自分の専用ボット"
+  },
+  "creators": {
+    "metaTitle": "クリエイタープログラム：YouTuber・配信者・TikToker 向けパッケージ | Mágoa",
+    "metaDescription": "Mágoa クリエイタープログラムに参加して、無期限 Premium L4（3 サーバー枠）、専用ボット、サポート Discord ロール、プロフィールバッジを獲得しよう。",
+    "eyebrow": "クリエイタープログラム",
+    "title": "クリエイター向けの無料 Mágoa パッケージ",
+    "subtitle": "YouTube・Twitch・Kick・TikTok で活動しているなら、Mágoa の最上位機能を無料でコミュニティに導入できます。",
+    "ctaSupport": "サポート Discord に参加",
+    "ctaPremium": "Premium L4 の内容を見る",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "配信者",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "3 つのパッケージ、特典はすべて同じ",
+    "packagesSub": "活動プラットフォームに合わせたバッジが付与されます。特典内容は全パッケージ共通で、プロフィールバッジのみ異なります。",
+    "packagesSamePerks": "プログラム特典をすべて含む",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "動画クリエイター・チャンネル運営者向けの YouTuber バッジ付きフルパッケージ。"
+      },
+      "streamer": {
+        "title": "配信者",
+        "platform": "Twitch / Kick",
+        "desc": "Twitch・Kick でライブ配信を行う方向けの配信者バッジ付きフルパッケージ。"
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "TikTok・ショート動画クリエイター向けの TikToker バッジ付きフルパッケージ。"
+      }
+    },
+    "perksTitle": "パッケージ内容",
+    "perksSub": "プログラム参加後にアカウントへ付与されるすべての特典：",
+    "perks": {
+      "premiumTitle": "無期限 Mágoa Premium L4",
+      "premiumDesc": "最上位の Premium L4 が期限なしで有効になり、すべての個人・サーバー特典を利用できます。",
+      "premiumLink": "Premium L4 の機能を見る",
+      "seatsTitle": "プレミアムサーバー枠 3 つ",
+      "seatsDesc": "お好きな Discord サーバー最大 3 つで同時に Premium L4 を有効化できます。",
+      "customBotTitle": "専用ボット利用権",
+      "customBotDesc": "自分の名前・アバター・ステータスで動く専用 Mágoa ボットを運用できます。",
+      "customBotLink": "専用ボットを見る",
+      "discordRoleTitle": "サポート Discord のクリエイターロール",
+      "discordRoleDesc": "Mágoa サポートサーバーで専用ロールとチームへの直接連絡窓口を利用できます。",
+      "badgeTitle": "プロフィールバッジ",
+      "badgeDesc": "Mágoa プロフィールに YouTuber・配信者・TikToker のバッジが表示されます。"
+    },
+    "requirementsTitle": "参加条件",
+    "requirementsSub": "プログラムを継続的に運営するためのシンプルな 2 条件です：",
+    "reqFollowersTitle": "フォロワーまたは登録者 {{minFollowers}} 人以上",
+    "reqFollowersDesc": "YouTube・Twitch・Kick・TikTok のチャンネルに {{minFollowers}} 人以上のアクティブなフォロワーまたは登録者が必要です。",
+    "reqPromoTitle": "Mágoa の紹介",
+    "reqPromoDesc": "チャンネル概要欄に Mágoa へのリンクを掲載するか、配信・動画内で定期的に Mágoa を紹介してください。",
+    "reqReviewNote": "パッケージはチームが手動で付与します。条件を満たさなくなった場合は取り消されることがあります。",
+    "howTitle": "参加方法",
+    "howSub": "応募フォームも料金もありません。サポート Discord でチームへ直接ご連絡ください。",
+    "howStep1Title": "サポート Discord に参加",
+    "howStep1Desc": "Mágoa サポートサーバーに入り、チームへ声をかけてください。",
+    "howStep2Title": "チャンネルを共有",
+    "howStep2Desc": "チャンネルのリンクと希望パッケージ（YouTuber・配信者・TikToker）を伝えます。",
+    "howStep3Title": "手動で付与",
+    "howStep3Desc": "確認完了後、チームが Premium L4・3 サーバー枠・専用ボット・Discord ロール・プロフィールバッジを有効化します。",
+    "howCta": "サポート Discord へ",
+    "faqTitle": "よくある質問",
+    "faq": {
+      "q1": "本当に無期限ですか？",
+      "a1": "はい。プログラムに参加し条件を満たし続ける限り、Premium L4・3 サーバー枠・専用ボットは期限なしで利用できます。",
+      "q2": "後から取り消されることはありますか？",
+      "a2": "はい。パッケージはチームが手動で付与・確認しています。リンク削除や紹介の中断など条件を満たさなくなった場合、取り消されることがあります。",
+      "q3": "すでに Premium を持っている場合はどうなりますか？",
+      "a3": "チームが直接調整します。クリエイターパッケージは既存の Premium に上乗せされるため無駄になりません。",
+      "q4": "申請フォームや費用は必要ですか？",
+      "a4": "いいえ。完全無料でフォームもありません。サポート Discord からチームへご連絡いただくだけです。"
+    }
   }
 }

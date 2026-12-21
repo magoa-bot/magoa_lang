@@ -442,5 +442,82 @@
   },
   "bots": {
     "customTitle": "Xüsusi botlarım"
+  },
+  "creators": {
+    "metaTitle": "Yayımçı Proqramı: YouTuber, Yayımçı və TikToker Paketləri | Mágoa",
+    "metaDescription": "Mágoa Yayımçı Proqramı ilə müddətsiz Premium L4, 3 server haqqı, xüsusi bot girişi, dəstək serverində Yayımçı rolu və profil nişanı qazan.",
+    "eyebrow": "Yayımçı Proqramı",
+    "title": "Məzmun yaradıcıları üçün ödənişsiz Mágoa paketləri",
+    "subtitle": "YouTube, Twitch, Kick və ya TikTok-da məzmun hazırlayırsansa, icmanı Mágoa-nın ən yüksək imkanları ilə pulsuz böyüt.",
+    "ctaSupport": "Dəstək serverinə qoşul",
+    "ctaPremium": "Premium L4 nəyi əhatə edir?",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "Yayımçı",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "Üç paket, eyni üstünlüklər",
+    "packagesSub": "Hansı platformada fəaliyyət göstərirsənsə, ona uyğun nişanı alırsan. Bütün paketlər eyni imkanları verir; yalnız profil nişanın fərqlənir.",
+    "packagesSamePerks": "Bütün proqram üstünlükləri daxildir",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "Video yaradıcıları və kanal sahibləri üçün YouTuber nişanı ilə tam paket."
+      },
+      "streamer": {
+        "title": "Yayımçı",
+        "platform": "Twitch / Kick",
+        "desc": "Twitch və Kick canlı yayımçıları üçün Yayımçı nişanı ilə tam paket."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "TikTok və qısa video yaradıcıları üçün TikToker nişanı ilə tam paket."
+      }
+    },
+    "perksTitle": "Paketə nələr daxildir?",
+    "perksSub": "Proqrama qəbul edildikdə hesabına açılan bütün üstünlüklər:",
+    "perks": {
+      "premiumTitle": "Müddətsiz Mágoa Premium L4",
+      "premiumDesc": "Ən yüksək Premium səviyyəsi olan L4 bütün şəxsi və server imkanları ilə vaxt limiti olmadan açıq qalır.",
+      "premiumLink": "L4 xüsusiyyətlərinə bax",
+      "seatsTitle": "3 premium server haqqı",
+      "seatsDesc": "L4 imkanlarını seçdiyin 3 fərqli Discord serverində eyni anda istifadə edə bilərsən.",
+      "customBotTitle": "Xüsusi bot girişi",
+      "customBotDesc": "Öz adın, avatarın və statusunla işləyən xüsusi Mágoa botunu qurub idarə et.",
+      "customBotLink": "Xüsusi bota bax",
+      "discordRoleTitle": "Dəstək serverində Yayımçı rolu",
+      "discordRoleDesc": "Mágoa dəstək Discord serverində xüsusi Yayımçı rolu və komanda ilə birbaşa əlaqə.",
+      "badgeTitle": "Profil nişanı",
+      "badgeDesc": "Mágoa profilində seçdiyin paketə uyğun YouTuber, Yayımçı və ya TikToker nişanı görünür."
+    },
+    "requirementsTitle": "Qoşulma şərtləri",
+    "requirementsSub": "Proqramı davamlı saxlamaq üçün axtardığımız əsas şərtlər:",
+    "reqFollowersTitle": "Ən azı {{minFollowers}} izləyici və ya abunəçi",
+    "reqFollowersDesc": "YouTube, Twitch, Kick və ya TikTok kanalının ən azı {{minFollowers}} aktiv izləyicisi və ya abunəçisi olmalıdır.",
+    "reqPromoTitle": "Mágoa tanıdımı",
+    "reqPromoDesc": "Kanal təsvirində Mágoa keçidi yerləşdirmək və ya yayım və videolarda Mágoa-dan müntəzəm bəhs etmək tələb olunur.",
+    "reqReviewNote": "Paketlər komanda tərəfindən əl ilə verilir. Şərtlər artıq yerinə yetirilmədikdə komanda paketi geri ala bilər.",
+    "howTitle": "Necə qoşulum?",
+    "howSub": "Müraciət forması və ödəniş yoxdur. Hər şeyi dəstək Discord serverimizdə birbaşa komanda ilə həll edirik.",
+    "howStep1Title": "Dəstək serverinə gəl",
+    "howStep1Desc": "Mágoa dəstək Discord serverinə qoşul və komandaya yaz.",
+    "howStep2Title": "Kanalını paylaş",
+    "howStep2Desc": "Kanal keçidini və sənə uyğun paketi (YouTuber, Yayımçı, TikToker) bildir.",
+    "howStep3Title": "Paketin aktiv edilsin",
+    "howStep3Desc": "Yoxlama tamamlandıqdan sonra komanda Premium L4, 3 server haqqı, xüsusi bot, Discord rolu və profil nişanını əl ilə açır.",
+    "howCta": "Dəstək Discord-a keç",
+    "faqTitle": "Tez-tez verilən suallar",
+    "faq": {
+      "q1": "Paket həqiqətən müddətsizdirmi?",
+      "a1": "Bəli. Proqramda qaldığın və şərtləri yerinə yetirdiyin müddətcə Premium L4, 3 server haqqı və xüsusi bot girişi vaxt limiti olmadan açıq qalır.",
+      "q2": "Paket sonradan ləğv oluna bilərmi?",
+      "a2": "Bəli. Paketlər komanda tərəfindən əl ilə verilir və yoxlanılır. Keçid silinərsə, tanıdım dayandırılarsa və ya şərtlər pozularsa komanda paketi ləğv edə bilər.",
+      "q3": "Mövcud Premium abunəliyim varsa nə olacaq?",
+      "a3": "Narahat olma, komanda bunu birbaşa tənzimləyir. Yayımçı paketi mövcud Premium-unun üzərinə əlavə olunur və haqların itmir.",
+      "q4": "Müraciət forması və ya ödəniş varmı?",
+      "a4": "Xeyr, proqram tamamilə pulsuzdur və ayrıca forma yoxdur. Dəstək Discord serverimizdə komandaya yazmağın kifayətdir."
+    }
   }
 }

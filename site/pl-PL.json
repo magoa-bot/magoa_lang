@@ -4177,5 +4177,82 @@
     "finalSub": "Stwórz bota w kilka minut i zabierz wszystkie systemy Mágoa.",
     "ownedCta": "Skonfiguruj bota",
     "unavailable": "Własny bot nie jest teraz w sprzedaży."
+  },
+  "creators": {
+    "metaTitle": "Program Twórców: pakiety YouTuber, Streamer i TikToker | Mágoa",
+    "metaDescription": "Dołącz do Programu Twórców Mágoa i odbierz bezterminowe Premium L4 na 3 serwery, dostęp do własnego bota, rolę Twórcy na Discordzie wsparcia oraz odznakę profilu.",
+    "eyebrow": "Program Twórców",
+    "title": "Darmowe pakiety Mágoa dla twórców",
+    "subtitle": "Tworzysz na YouTube, Twitchu, Kicku lub TikToku? Rozwijaj swoją społeczność z najwyższym pakietem Mágoa za darmo.",
+    "ctaSupport": "Dołącz do Discorda wsparcia",
+    "ctaPremium": "Zobacz, co daje Premium L4",
+    "badges": {
+      "youtuber": "YouTuber",
+      "streamer": "Streamer",
+      "tiktoker": "TikToker"
+    },
+    "packagesTitle": "Trzy pakiety, te same korzyści",
+    "packagesSub": "Otrzymujesz odznakę dopasowaną do swojej platformy. Wszystkie pakiety zawierają dokładnie te same funkcje — różni się wyłącznie odznaka na profilu.",
+    "packagesSamePerks": "Wszystkie korzyści programu w pakiecie",
+    "packages": {
+      "youtuber": {
+        "title": "YouTuber",
+        "platform": "YouTube",
+        "desc": "Pełny pakiet z odznaką YouTuber dla twórców wideo i właścicieli kanałów."
+      },
+      "streamer": {
+        "title": "Streamer",
+        "platform": "Twitch / Kick",
+        "desc": "Pełny pakiet z odznaką Streamer dla osób prowadzących transmisje na Twitchu i Kicku."
+      },
+      "tiktoker": {
+        "title": "TikToker",
+        "platform": "TikTok",
+        "desc": "Pełny pakiet z odznaką TikToker dla twórców krótkich filmów na TikToku."
+      }
+    },
+    "perksTitle": "Co zawiera pakiet",
+    "perksSub": "Wszystko, co odblokujemy na Twoim koncie po dołączeniu do programu:",
+    "perks": {
+      "premiumTitle": "Bezterminowe Mágoa Premium L4",
+      "premiumDesc": "Najwyższy poziom Premium pozostaje aktywny bez limitu czasu, ze wszystkimi funkcjami osobistymi i serwerowymi.",
+      "premiumLink": "Sprawdź funkcje Premium L4",
+      "seatsTitle": "3 sloty serwerowe Premium",
+      "seatsDesc": "Uruchom Premium L4 jednocześnie na maksymalnie 3 wybranych serwerach Discord.",
+      "customBotTitle": "Dostęp do własnego bota",
+      "customBotDesc": "Uruchom Mágoa pod własną nazwą, awatarem i statusem dla swojej społeczności.",
+      "customBotLink": "Zobacz własnego bota",
+      "discordRoleTitle": "Rola Twórcy na Discordzie wsparcia",
+      "discordRoleDesc": "Otrzymaj dedykowaną rolę na serwerze wsparcia Mágoa i bezpośredni kontakt z zespołem.",
+      "badgeTitle": "Odznaka na profilu",
+      "badgeDesc": "Twoja odznaka YouTuber, Streamer lub TikToker pojawi się bezpośrednio na profilu Mágoa."
+    },
+    "requirementsTitle": "Wymagania",
+    "requirementsSub": "Dwa proste warunki, dzięki którym program działa stabilnie:",
+    "reqFollowersTitle": "Co najmniej {{minFollowers}} obserwujących lub subskrybentów",
+    "reqFollowersDesc": "Twój kanał na YouTube, Twitchu, Kicku lub TikToku musi mieć co najmniej {{minFollowers}} aktywnych obserwujących lub subskrybentów.",
+    "reqPromoTitle": "Promocja Mágoa",
+    "reqPromoDesc": "Dodaj link do Mágoa w opisie kanału lub regularnie wspominaj o Mágoa podczas streamów albo w filmach.",
+    "reqReviewNote": "Pakiety są przyznawane ręcznie przez zespół i mogą zostać cofnięte, jeśli warunki przestaną być spełniane.",
+    "howTitle": "Jak dołączyć",
+    "howSub": "Bez formularza i bez opłat. Wszystko załatwisz bezpośrednio z zespołem na naszym Discordzie wsparcia.",
+    "howStep1Title": "Wejdź na Discord wsparcia",
+    "howStep1Desc": "Dołącz do serwera wsparcia Mágoa i odezwij się do zespołu.",
+    "howStep2Title": "Podaj link do kanału",
+    "howStep2Desc": "Wyślij link do kanału i napisz, który pakiet do Ciebie pasuje (YouTuber, Streamer lub TikToker).",
+    "howStep3Title": "Ręczna aktywacja",
+    "howStep3Desc": "Po weryfikacji zespół aktywuje Premium L4, 3 sloty serwerowe, własnego bota, rolę na Discordzie i odznakę profilu.",
+    "howCta": "Przejdź na Discord wsparcia",
+    "faqTitle": "Często zadawane pytania",
+    "faq": {
+      "q1": "Czy pakiet naprawdę jest bezterminowy?",
+      "a1": "Tak. Dopóki jesteś w programie i spełniasz wymagania, Premium L4, 3 sloty serwerowe i własny bot pozostają aktywne bez limitu czasu.",
+      "q2": "Czy pakiet może zostać cofnięty?",
+      "a2": "Tak. Zespół przyznaje i weryfikuje pakiety ręcznie. Jeśli link lub wzmianki znikną albo wymagania przestaną być spełniane, zespół może cofnąć pakiet.",
+      "q3": "Co stanie się z moim obecnym Premium?",
+      "a3": "Zespół zajmie się tym bezpośrednio. Pakiet twórcy nakłada się na obecne Premium, więc nic nie tracisz.",
+      "q4": "Czy jest jakiś formularz lub opłata?",
+      "a4": "Nie. Program jest w pełni darmowy i bez formularza — wystarczy napisać do zespołu na Discordzie wsparcia."
+    }
   }
 }
