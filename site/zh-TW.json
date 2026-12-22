@@ -3,6 +3,9 @@
     "missing": "[缺少翻譯：{{str}}]"
   },
   "nav": {
+    "myPanel": "我的面板",
+    "balance": "餘額",
+    "topUpMag": "儲值 MAG",
     "levels": "等級",
     "economy": "經濟",
     "hangout": "聚會工具",
@@ -102,6 +105,11 @@
     "closeMenu": "關閉選單",
     "themeLight": "淺色模式",
     "themeDark": "深色模式"
+  },
+  "magNote": {
+    "payWithMag": "使用 MAG 付款。1 MAG ≈ {{rate}} TRY",
+    "balance": "你的餘額：{{mag}} MAG",
+    "salesClosed": "MAG 目前暫停販售，餘額中的 MAG 仍可使用。"
   },
   "footer": {
     "tagline": "在面板中管理你的 Discord 伺服器：前綴、日誌、自動回覆、自動身分組等。",
@@ -306,7 +314,6 @@
     "inc2": "Mágoa 全部系統和面板",
     "inc3": "無 Premium 限制，所有功能皆為最高等級",
     "inc4": "最多在 15 個伺服器使用",
-    "pricingNote": "使用 MAG 餘額付款。",
     "pricingCta": "立即購買",
     "faqTitle": "常見問題",
     "q1": "會失去 Mágoa 的功能嗎？",

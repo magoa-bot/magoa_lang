@@ -3,6 +3,9 @@
     "missing": "[अनुपलब्ध: {{str}}]"
   },
   "nav": {
+    "myPanel": "मेरा पैनल",
+    "balance": "बैलेंस",
+    "topUpMag": "MAG खरीदें",
     "levels": "लेवल",
     "economy": "अर्थव्यवस्था",
     "hangout": "मिलन टूल",
@@ -102,6 +105,11 @@
     "closeMenu": "मेन्यू बंद करें",
     "themeLight": "लाइट मोड",
     "themeDark": "डार्क मोड"
+  },
+  "magNote": {
+    "payWithMag": "भुगतान MAG से होता है। 1 MAG ≈ {{rate}} TRY",
+    "balance": "आपका बैलेंस: {{mag}} MAG",
+    "salesClosed": "MAG की बिक्री अभी बंद है। आप अपने बैलेंस का MAG इस्तेमाल कर सकते हैं।"
   },
   "login": {
     "title": "पैनल लॉग इन",
@@ -3263,7 +3271,6 @@
     "customHint": "कम से कम {{n}} MAG · 1 MAG = {{rate}} TRY",
     "customMin": "कम से कम {{n}} MAG",
     "promoSection": "प्रोमो कोड",
-    "promoCode": "कोड",
     "promoPlaceholder": "EXAMPLE10",
     "promoApply": "लगाएँ",
     "promoClear": "हटाएँ",
@@ -3293,14 +3300,10 @@
     "error": "कुछ गड़बड़ हो गई।",
     "needMag": "MAG कम है — Market पर टॉप-अप करें।",
     "notConfigured": "भुगतान अभी सेट नहीं हैं।",
-    "paymentOk": "भुगतान सफल — MAG जमा हो गया।",
-    "paymentFail": "भुगतान विफल या रद्द हुआ।",
-    "shopOk": "ख़रीद पूरी हुई।",
     "balance": "बैलेंस",
     "period": "अवधि",
     "shopQtyHint": "{{n}} × अवधि — अवधि और कुल MAG गुणा हो जाते हैं",
     "blocked": "यह आइटम अभी ख़रीदा नहीं जा सकता।",
-    "adsTitle": "वॉइस विज्ञापन",
     "adsSlot": "वॉइस छोड़ने पर विज्ञापन",
     "adsSlotCommand": "कमांड से पहले विज्ञापन",
     "adsImpressions": "इंप्रेशन",
@@ -3308,7 +3311,6 @@
     "adsText": "विज्ञापन टेक्स्ट",
     "adsImage": "विज्ञापन इमेज",
     "adsDays": "अभियान ≈ {{days}} दिन",
-    "adsOk": "ऑर्डर मिल गया — समीक्षा के लिए कतार में है।",
     "backAds": "विज्ञापन"
   },
   "customBot": {
@@ -3931,7 +3933,6 @@
     "inc2": "सारे Mágoa सिस्टम और पैनल",
     "inc3": "कोई Premium सीमा नहीं, हर फ़ीचर सबसे ऊँचे स्तर पर",
     "inc4": "15 सर्वर तक इस्तेमाल",
-    "pricingNote": "भुगतान आपके MAG बैलेंस से होता है।",
     "pricingCta": "अभी खरीदें",
     "faqTitle": "आम सवाल",
     "q1": "क्या Mágoa की कोई सुविधा छूटती है?",

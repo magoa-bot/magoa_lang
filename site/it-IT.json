@@ -3,6 +3,9 @@
     "missing": "[mancante: {{str}}]"
   },
   "nav": {
+    "myPanel": "Il mio pannello",
+    "balance": "Saldo",
+    "topUpMag": "Acquista MAG",
     "levels": "Livelli",
     "economy": "Economia",
     "hangout": "Strumenti per il gruppo",
@@ -102,6 +105,11 @@
     "closeMenu": "Chiudi menu",
     "themeLight": "Tema chiaro",
     "themeDark": "Tema scuro"
+  },
+  "magNote": {
+    "payWithMag": "Si paga con MAG. 1 MAG ≈ {{rate}} TRY",
+    "balance": "Il tuo saldo: {{mag}} MAG",
+    "salesClosed": "La vendita di MAG è chiusa al momento. Puoi ancora usare i MAG del tuo saldo."
   },
   "footer": {
     "tagline": "Gestisci il tuo server Discord dal pannello: prefisso, log, risposte automatiche, ruolo automatico e altro.",
@@ -306,7 +314,6 @@
     "inc2": "Tutti i sistemi e i pannelli Mágoa",
     "inc3": "Nessun limite Premium, ogni funzione al massimo",
     "inc4": "Uso fino a 15 server",
-    "pricingNote": "Si paga con il saldo MAG.",
     "pricingCta": "Acquista",
     "faqTitle": "Domande frequenti",
     "q1": "Perdo qualche funzione di Mágoa?",

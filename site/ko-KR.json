@@ -3,6 +3,9 @@
     "missing": "[번역 없음: {{str}}]"
   },
   "nav": {
+    "myPanel": "내 패널",
+    "balance": "잔액",
+    "topUpMag": "MAG 충전",
     "levels": "레벨",
     "economy": "경제",
     "hangout": "모임 도구",
@@ -102,6 +105,11 @@
     "closeMenu": "메뉴 닫기",
     "themeLight": "라이트 모드",
     "themeDark": "다크 모드"
+  },
+  "magNote": {
+    "payWithMag": "결제는 MAG로 이루어집니다. 1 MAG ≈ {{rate}} TRY",
+    "balance": "내 잔액: {{mag}} MAG",
+    "salesClosed": "지금은 MAG 판매가 중단되었습니다. 잔액에 있는 MAG는 계속 사용할 수 있습니다."
   },
   "footer": {
     "tagline": "패널에서 Discord 서버를 관리하세요: 접두사, 로그, 자동 응답, 자동 역할 등.",
@@ -306,7 +314,6 @@
     "inc2": "Mágoa의 모든 시스템과 패널",
     "inc3": "Premium 한도 없음, 모든 기능 최고 레벨",
     "inc4": "최대 15개 서버에서 사용",
-    "pricingNote": "MAG 잔액으로 결제됩니다.",
     "pricingCta": "지금 구매",
     "faqTitle": "자주 묻는 질문",
     "q1": "Mágoa 기능이 줄어드나요?",

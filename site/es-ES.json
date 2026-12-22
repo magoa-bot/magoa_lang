@@ -3,6 +3,9 @@
     "missing": "[falta: {{str}}]"
   },
   "nav": {
+    "myPanel": "Mi panel",
+    "balance": "Saldo",
+    "topUpMag": "Comprar MAG",
     "levels": "Niveles",
     "economy": "Economía",
     "hangout": "Herramientas de quedada",
@@ -102,6 +105,11 @@
     "closeMenu": "Cerrar menú",
     "themeLight": "Modo claro",
     "themeDark": "Modo oscuro"
+  },
+  "magNote": {
+    "payWithMag": "Se paga con MAG. 1 MAG ≈ {{rate}} TRY",
+    "balance": "Tu saldo: {{mag}} MAG",
+    "salesClosed": "La venta de MAG está cerrada ahora. Puedes seguir usando el MAG de tu saldo."
   },
   "login": {
     "title": "Acceso al panel",
@@ -3263,7 +3271,6 @@
     "customHint": "Mínimo {{n}} MAG · 1 MAG = {{rate}} TRY",
     "customMin": "Mínimo {{n}} MAG",
     "promoSection": "Código promocional",
-    "promoCode": "Código",
     "promoPlaceholder": "EXAMPLE10",
     "promoApply": "Aplicar",
     "promoClear": "Quitar",
@@ -3293,14 +3300,10 @@
     "error": "Algo salió mal.",
     "needMag": "No tienes suficiente MAG; recarga en el Mercado.",
     "notConfigured": "Los pagos aún no están configurados.",
-    "paymentOk": "Pago correcto: MAG abonado.",
-    "paymentFail": "El pago falló o se canceló.",
-    "shopOk": "Compra completada.",
     "balance": "Saldo",
     "period": "Periodo",
     "shopQtyHint": "{{n}} × periodo: la duración y el total de MAG se multiplican",
     "blocked": "Este artículo no se puede comprar ahora mismo.",
-    "adsTitle": "Anuncio de voz",
     "adsSlot": "Anuncio al salir de voz",
     "adsSlotCommand": "Anuncio antes del comando",
     "adsImpressions": "impresiones",
@@ -3308,7 +3311,6 @@
     "adsText": "Texto del anuncio",
     "adsImage": "Imagen del anuncio",
     "adsDays": "Campaña ≈ {{days}} días",
-    "adsOk": "Pedido recibido; en cola para revisión.",
     "backAds": "Anuncios"
   },
   "customBot": {
@@ -3931,7 +3933,6 @@
     "inc2": "Todos los sistemas y paneles de Mágoa",
     "inc3": "Sin límite Premium, todas las funciones al máximo",
     "inc4": "Uso en hasta 15 servidores",
-    "pricingNote": "Se paga con tu saldo de MAG.",
     "pricingCta": "Comprar",
     "faqTitle": "Preguntas frecuentes",
     "q1": "¿Pierdo alguna función de Mágoa?",

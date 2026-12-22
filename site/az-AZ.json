@@ -3,6 +3,9 @@
     "missing": "[yoxdur: {{str}}]"
   },
   "nav": {
+    "myPanel": "Panelim",
+    "balance": "Balans",
+    "topUpMag": "MAG yüklə",
     "levels": "Səviyyələr",
     "economy": "İqtisadiyyat",
     "hangout": "Tədbir alətləri",
@@ -102,6 +105,11 @@
     "closeMenu": "Menyunu bağla",
     "themeLight": "Gündüz rejimi",
     "themeDark": "Gecə rejimi"
+  },
+  "magNote": {
+    "payWithMag": "Ödəniş MAG ilə edilir. 1 MAG ≈ {{rate}} TRY",
+    "balance": "Balansın: {{mag}} MAG",
+    "salesClosed": "MAG satışı hazırda bağlıdır. Balansındakı MAG-dan istifadə edə bilərsən."
   },
   "footer": {
     "tagline": "Discord serverini paneldən idarə et: prefiks, loglar, avto cavab, avtorol və daha çoxu.",
@@ -291,7 +299,6 @@
     "inc2": "Bütün Mágoa sistemləri və panelləri",
     "inc3": "Premium limiti yoxdur, hər funksiya ən yüksək səviyyədə",
     "inc4": "15 serverə qədər istifadə",
-    "pricingNote": "Ödəniş MAG balansından edilir.",
     "pricingCta": "Satın al",
     "faqTitle": "Tez-tez soruşulanlar",
     "q1": "Mágoa-nın funksiyalarından nəyisə itirirəm?",

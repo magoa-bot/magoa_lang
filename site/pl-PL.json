@@ -3,6 +3,9 @@
     "missing": "[brak: {{str}}]"
   },
   "nav": {
+    "myPanel": "Mój panel",
+    "balance": "Saldo",
+    "topUpMag": "Kup MAG",
     "levels": "Poziomy",
     "economy": "Ekonomia",
     "hangout": "Narzędzia spotkań",
@@ -102,6 +105,11 @@
     "closeMenu": "Zamknij menu",
     "themeLight": "Tryb jasny",
     "themeDark": "Tryb ciemny"
+  },
+  "magNote": {
+    "payWithMag": "Płatność odbywa się w MAG. 1 MAG ≈ {{rate}} TRY",
+    "balance": "Twoje saldo: {{mag}} MAG",
+    "salesClosed": "Sprzedaż MAG jest teraz zamknięta. Nadal możesz używać MAG ze swojego salda."
   },
   "moderation": {
     "title": "Moderacja",
@@ -3231,7 +3239,6 @@
     "customHint": "Minimum {{n}} MAG · 1 MAG = {{rate}} TRY",
     "customMin": "Minimum {{n}} MAG",
     "promoSection": "Kod promocyjny",
-    "promoCode": "Kod",
     "promoPlaceholder": "PRZYKLAD10",
     "promoApply": "Zastosuj",
     "promoClear": "Usuń",
@@ -3261,14 +3268,10 @@
     "error": "Coś poszło nie tak.",
     "needMag": "Za mało MAG — doładuj w Markecie.",
     "notConfigured": "Płatności nie są jeszcze skonfigurowane.",
-    "paymentOk": "Płatność udana — MAG dodane.",
-    "paymentFail": "Płatność nie powiodła się lub została anulowana.",
-    "shopOk": "Zakup zakończony.",
     "balance": "Saldo",
     "period": "Okres",
     "shopQtyHint": "{{n}} × okres — czas trwania i suma MAG są mnożone",
     "blocked": "Tego produktu nie można teraz kupić.",
-    "adsTitle": "Reklama głosowa",
     "adsSlot": "Reklama przy wyjściu z kanału głosowego",
     "adsSlotCommand": "Reklama przed komendą",
     "adsImpressions": "wyświetleń",
@@ -3276,7 +3279,6 @@
     "adsText": "Treść reklamy",
     "adsImage": "Obraz reklamy",
     "adsDays": "Kampania ≈ {{days}} dni",
-    "adsOk": "Zamówienie przyjęte — czeka na weryfikację.",
     "backAds": "Reklamy"
   },
   "customBot": {
@@ -3931,7 +3933,6 @@
     "inc2": "Wszystkie systemy i panele Mágoa",
     "inc3": "Bez limitu Premium, każda funkcja na najwyższym poziomie",
     "inc4": "Do 15 serwerów",
-    "pricingNote": "Płacisz z salda MAG.",
     "pricingCta": "Kup teraz",
     "faqTitle": "Częste pytania",
     "q1": "Czy tracę jakieś funkcje Mágoa?",

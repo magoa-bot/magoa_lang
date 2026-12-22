@@ -3,6 +3,9 @@
     "missing": "[未翻訳: {{str}}]"
   },
   "nav": {
+    "myPanel": "マイパネル",
+    "balance": "残高",
+    "topUpMag": "MAG を購入",
     "levels": "レベル",
     "economy": "経済",
     "hangout": "交流ツール",
@@ -102,6 +105,11 @@
     "closeMenu": "メニューを閉じる",
     "themeLight": "ライトモード",
     "themeDark": "ダークモード"
+  },
+  "magNote": {
+    "payWithMag": "お支払いは MAG で行います。1 MAG ≈ {{rate}} TRY",
+    "balance": "残高: {{mag}} MAG",
+    "salesClosed": "現在 MAG の販売は停止中です。残高の MAG は引き続き使えます。"
   },
   "footer": {
     "tagline": "Discord サーバーをパネルで管理：プレフィックス、ログ、自動返信、自動ロールなど。",
@@ -306,7 +314,6 @@
     "inc2": "Mágoa の全機能とパネル",
     "inc3": "Premium の上限なし、全機能が最上位",
     "inc4": "最大 15 サーバーで利用",
-    "pricingNote": "お支払いは MAG 残高から行われます。",
     "pricingCta": "今すぐ購入",
     "faqTitle": "よくある質問",
     "q1": "Mágoa の機能が減りますか？",

@@ -3,6 +3,9 @@
     "missing": "[缺失：{{str}}]"
   },
   "nav": {
+    "myPanel": "我的面板",
+    "balance": "余额",
+    "topUpMag": "充值 MAG",
     "levels": "等级",
     "economy": "经济",
     "hangout": "聚会工具",
@@ -102,6 +105,11 @@
     "closeMenu": "关闭菜单",
     "themeLight": "浅色模式",
     "themeDark": "深色模式"
+  },
+  "magNote": {
+    "payWithMag": "使用 MAG 付款。1 MAG ≈ {{rate}} TRY",
+    "balance": "你的余额：{{mag}} MAG",
+    "salesClosed": "MAG 目前暂停销售，余额中的 MAG 仍可使用。"
   },
   "login": {
     "title": "面板登录",
@@ -3263,7 +3271,6 @@
     "customHint": "最少 {{n}} MAG · 1 MAG = {{rate}} TRY",
     "customMin": "最少 {{n}} MAG",
     "promoSection": "优惠码",
-    "promoCode": "代码",
     "promoPlaceholder": "EXAMPLE10",
     "promoApply": "使用",
     "promoClear": "移除",
@@ -3293,14 +3300,10 @@
     "error": "出了点问题。",
     "needMag": "MAG 不足，请在商店充值。",
     "notConfigured": "付款功能尚未配置。",
-    "paymentOk": "付款成功，MAG 已到账。",
-    "paymentFail": "付款失败或已取消。",
-    "shopOk": "购买完成。",
     "balance": "余额",
     "period": "周期",
     "shopQtyHint": "{{n}} × 周期，时长和 MAG 总额会相乘",
     "blocked": "这个商品目前无法购买。",
-    "adsTitle": "语音广告",
     "adsSlot": "离开语音广告",
     "adsSlotCommand": "命令前广告",
     "adsImpressions": "次展示",
@@ -3308,7 +3311,6 @@
     "adsText": "广告文案",
     "adsImage": "广告图片",
     "adsDays": "投放约 {{days}} 天",
-    "adsOk": "订单已收到，正在排队审核。",
     "backAds": "广告"
   },
   "customBot": {
@@ -3931,7 +3933,6 @@
     "inc2": "Mágoa 全部系统和面板",
     "inc3": "无 Premium 限制，所有功能均为最高等级",
     "inc4": "最多在 15 个服务器使用",
-    "pricingNote": "使用 MAG 余额支付。",
     "pricingCta": "立即购买",
     "faqTitle": "常见问题",
     "q1": "会失去 Mágoa 的功能吗？",

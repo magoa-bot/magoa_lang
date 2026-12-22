@@ -3,6 +3,9 @@
     "missing": "[manquant : {{str}}]"
   },
   "nav": {
+    "myPanel": "Mon panneau",
+    "balance": "Solde",
+    "topUpMag": "Acheter des MAG",
     "levels": "Niveaux",
     "economy": "Économie",
     "hangout": "Outils de rencontre",
@@ -102,6 +105,11 @@
     "closeMenu": "Fermer le menu",
     "themeLight": "Mode clair",
     "themeDark": "Mode sombre"
+  },
+  "magNote": {
+    "payWithMag": "Le paiement se fait en MAG. 1 MAG ≈ {{rate}} TRY",
+    "balance": "Ton solde : {{mag}} MAG",
+    "salesClosed": "La vente de MAG est fermée pour le moment. Tu peux toujours utiliser les MAG de ton solde."
   },
   "login": {
     "title": "Connexion au panneau",
@@ -3263,7 +3271,6 @@
     "customHint": "Minimum {{n}} MAG · 1 MAG = {{rate}} TRY",
     "customMin": "Minimum {{n}} MAG",
     "promoSection": "Code promo",
-    "promoCode": "Code",
     "promoPlaceholder": "EXAMPLE10",
     "promoApply": "Appliquer",
     "promoClear": "Retirer",
@@ -3293,14 +3300,10 @@
     "error": "Une erreur s’est produite.",
     "needMag": "Pas assez de MAG — recharge sur le Market.",
     "notConfigured": "Les paiements ne sont pas encore configurés.",
-    "paymentOk": "Paiement réussi — MAG crédités.",
-    "paymentFail": "Paiement échoué ou annulé.",
-    "shopOk": "Achat terminé.",
     "balance": "Solde",
     "period": "Période",
     "shopQtyHint": "{{n}} × période — la durée et le total en MAG sont multipliés",
     "blocked": "Cet article ne peut pas être acheté pour le moment.",
-    "adsTitle": "Pub vocale",
     "adsSlot": "Pub à la sortie du vocal",
     "adsSlotCommand": "Pub avant commande",
     "adsImpressions": "impressions",
@@ -3308,7 +3311,6 @@
     "adsText": "Texte de la pub",
     "adsImage": "Image de la pub",
     "adsDays": "Campagne ≈ {{days}} jours",
-    "adsOk": "Commande reçue — en attente de validation.",
     "backAds": "Pubs"
   },
   "customBot": {
@@ -3950,7 +3952,6 @@
     "inc2": "Tous les systèmes et panels Mágoa",
     "inc3": "Aucune limite Premium, chaque fonction au niveau maximal",
     "inc4": "Utilisation sur 15 serveurs maximum",
-    "pricingNote": "Payé avec ton solde MAG.",
     "pricingCta": "Acheter",
     "faqTitle": "Questions fréquentes",
     "q1": "Est-ce que je perds des fonctions Mágoa ?",
