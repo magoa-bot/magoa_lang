@@ -2159,7 +2159,23 @@
       "badName": "Nazwa może mieć tylko litery, cyfry, - i _.",
       "reserved": "{{name}} to komenda bota, wybierz inną nazwę.",
       "duplicate": "Komenda {{name}} już istnieje.",
-      "added": "Dodano komendę {{name}}."
+      "added": "Dodano komendę {{name}}.",
+      "mode": "Sposób użycia",
+      "modeHint": "Komenda / jest widoczna tylko na tym serwerze. Pojawi się w kilka sekund.",
+      "mode_prefix": "Z prefiksem",
+      "mode_slash": "Z /",
+      "mode_both": "Oba",
+      "slashGone": "Ta komenda jest wyłączona. Wkrótce zniknie z listy.",
+      "slashUser": "Członek",
+      "slashDesc": {
+        "text": "Własna komenda tego serwera",
+        "ping": "Pokazuje opóźnienie bota",
+        "help": "Otwiera menu pomocy",
+        "userinfo": "Pokazuje informacje o członku",
+        "avatar": "Pokazuje awatar członka",
+        "dueltop": "Pokazuje ranking pojedynków",
+        "vote": "Pokazuje link do głosowania"
+      }
     },
     "ticket": {
       "title": "System ticketów",

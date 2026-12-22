@@ -1245,7 +1245,7 @@
     "languageSuccess": "Language updated.",
     "autoreply": "Auto reply",
     "autoreplyHelp": "Up to 5 replies per trigger. The bot sends them 2 seconds apart.",
-    "customCmdHelp": "Usage: {{prefix}}name in Discord. Sends a fixed message or runs a linked command (help, ping, avatar…).",
+    "customCmdHelp": "Usage: {{prefix}}name or /name in Discord. Sends a fixed message or runs a linked command (help, ping, avatar…).",
     "customCmdTabList": "Commands",
     "customCmdTabListSub": "Custom commands on this server",
     "customCmdTabNew": "New",
@@ -1715,7 +1715,13 @@
     "daysShortList": "Sun,Mon,Tue,Wed,Thu,Fri,Sat",
     "summaryWeekly": "Every {{day}} at {{h}}:{{m}} (Istanbul)",
     "summaryInterval": "Every {{n}} minutes",
-    "summaryOnce": "{{at}}"
+    "summaryOnce": "{{at}}",
+    "customCmdMode": "How it is used",
+    "customCmdModePrefix": "Prefix",
+    "customCmdModeSlash": "Slash (/)",
+    "customCmdModeBoth": "Both",
+    "customCmdSlashHint": "The / command shows only in this server and appears within a few seconds.",
+    "customCmdSlashError": "Discord refused to register the / commands. Invite the bot again; your settings stay."
   },
   "prefix": {
     "title": "Prefix",
@@ -3020,7 +3026,10 @@
       "boostText": "{mention} boosted the server, thank you!",
       "reactionRole": "Reaction role",
       "voiceRole": "Role while in voice"
-    }
+    },
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "messageText": "Message"
   },
   "ticketsExtra": {
     "tabSettings": "Settings",

@@ -2159,7 +2159,23 @@
       "badName": "Command names may only use letters, numbers, - and _.",
       "reserved": "{{name}} is one of the bot's own commands, pick another name.",
       "duplicate": "A command named {{name}} already exists.",
-      "added": "Command {{name}} added."
+      "added": "Command {{name}} added.",
+      "mode": "How it is used",
+      "modeHint": "The / command shows only in this server. It appears within a few seconds.",
+      "mode_prefix": "With the prefix",
+      "mode_slash": "With /",
+      "mode_both": "Both",
+      "slashGone": "This command is turned off. It will leave the list shortly.",
+      "slashUser": "Member",
+      "slashDesc": {
+        "text": "Custom command of this server",
+        "ping": "Shows the bot's latency",
+        "help": "Opens the help menu",
+        "userinfo": "Shows a member's info",
+        "avatar": "Shows a member's avatar",
+        "dueltop": "Shows the duel leaderboard",
+        "vote": "Shows the vote link"
+      }
     },
     "ticket": {
       "title": "Ticket system",

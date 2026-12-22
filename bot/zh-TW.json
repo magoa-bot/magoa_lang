@@ -2159,7 +2159,23 @@
       "badName": "指令名稱只能包含字母、數字、- 和 _。",
       "reserved": "{{name}} 是機器人內建指令，請換個名稱。",
       "duplicate": "已有名為 {{name}} 的指令。",
-      "added": "已新增指令 {{name}}。"
+      "added": "已新增指令 {{name}}。",
+      "mode": "使用方式",
+      "modeHint": "/ 指令只在此伺服器顯示，幾秒內生效。",
+      "mode_prefix": "使用前綴",
+      "mode_slash": "使用 /",
+      "mode_both": "兩者皆可",
+      "slashGone": "此指令已關閉，稍後會從清單中消失。",
+      "slashUser": "成員",
+      "slashDesc": {
+        "text": "此伺服器的自訂指令",
+        "ping": "顯示機器人的延遲",
+        "help": "開啟說明選單",
+        "userinfo": "顯示成員資訊",
+        "avatar": "顯示成員頭像",
+        "dueltop": "顯示決鬥排行榜",
+        "vote": "顯示投票連結"
+      }
     },
     "ticket": {
       "title": "客服單系統",

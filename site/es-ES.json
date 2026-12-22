@@ -1214,7 +1214,13 @@
     "daysShortList": "Dom,Lun,Mar,Mié,Jue,Vie,Sáb",
     "summaryWeekly": "Cada {{day}} a las {{h}}:{{m}} (Estambul)",
     "summaryInterval": "Cada {{n}} minutos",
-    "summaryOnce": "{{at}}"
+    "summaryOnce": "{{at}}",
+    "customCmdMode": "Forma de uso",
+    "customCmdModePrefix": "Prefijo",
+    "customCmdModeSlash": "Slash (/)",
+    "customCmdModeBoth": "Ambos",
+    "customCmdSlashHint": "El comando / solo aparece en este servidor, en unos segundos.",
+    "customCmdSlashError": "Discord no permitió registrar los comandos /. Vuelve a invitar al bot; tus ajustes se conservan."
   },
   "prefix": {
     "title": "Prefijo",
@@ -2443,7 +2449,10 @@
       "boostText": "¡{mention} ha mejorado el servidor, gracias!",
       "reactionRole": "Rol por reacción",
       "voiceRole": "Rol mientras está en voz"
-    }
+    },
+    "moveUp": "Subir",
+    "moveDown": "Bajar",
+    "messageText": "Mensaje"
   },
   "ticketsExtra": {
     "tabSettings": "Ajustes",

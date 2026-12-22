@@ -2159,7 +2159,23 @@
       "badName": "Komut adı yalnız harf, rakam, - ve _ içerebilir.",
       "reserved": "{{name}} botun kendi komutu, başka bir ad seç.",
       "duplicate": "{{name}} adında bir komut zaten var.",
-      "added": "{{name}} komutu eklendi."
+      "added": "{{name}} komutu eklendi.",
+      "mode": "Kullanım şekli",
+      "modeHint": "/ komutu yalnız bu sunucuda görünür. Birkaç saniye içinde eklenir.",
+      "mode_prefix": "Önek ile",
+      "mode_slash": "/ ile",
+      "mode_both": "İkisi de",
+      "slashGone": "Bu komut kapatılmış. Birazdan listeden kalkar.",
+      "slashUser": "Üye",
+      "slashDesc": {
+        "text": "Bu sunucunun özel komutu",
+        "ping": "Botun gecikmesini gösterir",
+        "help": "Yardım menüsünü açar",
+        "userinfo": "Üyenin bilgilerini gösterir",
+        "avatar": "Üyenin avatarını gösterir",
+        "dueltop": "Düello sıralamasını gösterir",
+        "vote": "Oy verme bağlantısını gösterir"
+      }
     },
     "ticket": {
       "title": "Ticket sistemi",

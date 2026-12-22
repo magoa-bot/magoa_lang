@@ -2159,7 +2159,23 @@
       "badName": "Əmr adı yalnız hərf, rəqəm, - və _ ola bilər.",
       "reserved": "{{name}} botun öz əmridir, başqa ad seç.",
       "duplicate": "{{name}} adlı əmr artıq var.",
-      "added": "{{name}} əmri əlavə edildi."
+      "added": "{{name}} əmri əlavə edildi.",
+      "mode": "İstifadə forması",
+      "modeHint": "/ əmri yalnız bu serverdə görünür. Bir neçə saniyəyə əlavə olunur.",
+      "mode_prefix": "Prefiks ilə",
+      "mode_slash": "/ ilə",
+      "mode_both": "Hər ikisi",
+      "slashGone": "Bu əmr söndürülüb. Tezliklə siyahıdan çıxacaq.",
+      "slashUser": "Üzv",
+      "slashDesc": {
+        "text": "Bu serverin xüsusi əmri",
+        "ping": "Botun gecikməsini göstərir",
+        "help": "Kömək menyusunu açır",
+        "userinfo": "Üzvün məlumatını göstərir",
+        "avatar": "Üzvün avatarını göstərir",
+        "dueltop": "Duel sıralamasını göstərir",
+        "vote": "Səs vermə linkini göstərir"
+      }
     },
     "ticket": {
       "title": "Ticket sistemi",

@@ -2159,7 +2159,23 @@
       "badName": "Le nom ne peut contenir que lettres, chiffres, - et _.",
       "reserved": "{{name}} est une commande du bot, choisis un autre nom.",
       "duplicate": "Une commande nommée {{name}} existe déjà.",
-      "added": "Commande {{name}} ajoutée."
+      "added": "Commande {{name}} ajoutée.",
+      "mode": "Utilisation",
+      "modeHint": "La commande / n'apparaît que sur ce serveur, en quelques secondes.",
+      "mode_prefix": "Avec le préfixe",
+      "mode_slash": "Avec /",
+      "mode_both": "Les deux",
+      "slashGone": "Cette commande est désactivée. Elle disparaîtra bientôt de la liste.",
+      "slashUser": "Membre",
+      "slashDesc": {
+        "text": "Commande personnalisée de ce serveur",
+        "ping": "Affiche la latence du bot",
+        "help": "Ouvre le menu d'aide",
+        "userinfo": "Affiche les infos d'un membre",
+        "avatar": "Affiche l'avatar d'un membre",
+        "dueltop": "Affiche le classement des duels",
+        "vote": "Affiche le lien de vote"
+      }
     },
     "ticket": {
       "title": "Système de tickets",

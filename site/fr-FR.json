@@ -1214,7 +1214,13 @@
     "daysShortList": "Dim,Lun,Mar,Mer,Jeu,Ven,Sam",
     "summaryWeekly": "Chaque {{day}} à {{h}}:{{m}} (Istanbul)",
     "summaryInterval": "Toutes les {{n}} minutes",
-    "summaryOnce": "{{at}}"
+    "summaryOnce": "{{at}}",
+    "customCmdMode": "Utilisation",
+    "customCmdModePrefix": "Préfixe",
+    "customCmdModeSlash": "Slash (/)",
+    "customCmdModeBoth": "Les deux",
+    "customCmdSlashHint": "La commande / n'apparaît que sur ce serveur, en quelques secondes.",
+    "customCmdSlashError": "Discord a refusé d'enregistrer les commandes /. Réinvitez le bot, vos réglages restent."
   },
   "prefix": {
     "title": "Préfixe",
@@ -2443,7 +2449,10 @@
       "boostText": "{mention} a boosté le serveur, merci !",
       "reactionRole": "Rôle par réaction",
       "voiceRole": "Rôle pendant le vocal"
-    }
+    },
+    "moveUp": "Monter",
+    "moveDown": "Descendre",
+    "messageText": "Message"
   },
   "ticketsExtra": {
     "tabSettings": "Réglages",

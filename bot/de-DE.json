@@ -2159,7 +2159,23 @@
       "badName": "Befehlsnamen dürfen nur Buchstaben, Zahlen, - und _ enthalten.",
       "reserved": "{{name}} ist ein eigener Befehl des Bots, wähle einen anderen Namen.",
       "duplicate": "Ein Befehl namens {{name}} existiert schon.",
-      "added": "Befehl {{name}} hinzugefügt."
+      "added": "Befehl {{name}} hinzugefügt.",
+      "mode": "Aufruf",
+      "modeHint": "Der /-Befehl erscheint nur auf diesem Server. Er ist in wenigen Sekunden da.",
+      "mode_prefix": "Mit Präfix",
+      "mode_slash": "Mit /",
+      "mode_both": "Beides",
+      "slashGone": "Dieser Befehl ist ausgeschaltet. Er verschwindet gleich aus der Liste.",
+      "slashUser": "Mitglied",
+      "slashDesc": {
+        "text": "Eigener Befehl dieses Servers",
+        "ping": "Zeigt die Latenz des Bots",
+        "help": "Öffnet das Hilfemenü",
+        "userinfo": "Zeigt Infos zu einem Mitglied",
+        "avatar": "Zeigt den Avatar eines Mitglieds",
+        "dueltop": "Zeigt die Duell-Rangliste",
+        "vote": "Zeigt den Link zum Abstimmen"
+      }
     },
     "ticket": {
       "title": "Ticket-System",

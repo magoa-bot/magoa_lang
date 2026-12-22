@@ -1245,7 +1245,7 @@
     "languageSuccess": "Dil güncellendi.",
     "autoreply": "Oto cevap",
     "autoreplyHelp": "Aynı tetikleyiciye en fazla 5 cevap ekleyebilirsin. Bot bunları 2 sn aralıkla sırayla gönderir.",
-    "customCmdHelp": "Kullanım: Discord'da {{prefix}}isim. Sabit bir mesaj gönderir veya bağlı bir komutu çalıştırır (yardım, ping, avatar…).",
+    "customCmdHelp": "Kullanım: Discord'da {{prefix}}isim ya da /isim. Sabit bir mesaj gönderir veya bağlı bir komutu çalıştırır (yardım, ping, avatar…).",
     "customCmdTabList": "Komutlar",
     "customCmdTabListSub": "Tanımlı özel komutlar",
     "customCmdTabNew": "Yeni",
@@ -1715,7 +1715,13 @@
     "daysShortList": "Paz,Pzt,Sal,Çar,Per,Cum,Cmt",
     "summaryWeekly": "Her {{day}} {{h}}:{{m}} (İstanbul)",
     "summaryInterval": "Her {{n}} dakikada",
-    "summaryOnce": "{{at}}"
+    "summaryOnce": "{{at}}",
+    "customCmdMode": "Kullanım şekli",
+    "customCmdModePrefix": "Önek",
+    "customCmdModeSlash": "Slash (/)",
+    "customCmdModeBoth": "İkisi de",
+    "customCmdSlashHint": "/ komutu yalnız bu sunucuda görünür, birkaç saniye içinde eklenir.",
+    "customCmdSlashError": "Discord / komutlarını kaydetmeye izin vermedi. Botu sunucuya yeniden davet et; ayarların silinmez."
   },
   "prefix": {
     "title": "Prefix",
@@ -3020,7 +3026,10 @@
       "boostText": "{mention} sunucuya boost bastı, teşekkürler!",
       "reactionRole": "Tepkiyle rol",
       "voiceRole": "Seste rol"
-    }
+    },
+    "moveUp": "Yukarı taşı",
+    "moveDown": "Aşağı taşı",
+    "messageText": "Mesaj"
   },
   "ticketsExtra": {
     "tabSettings": "Ayarlar",

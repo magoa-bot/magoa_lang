@@ -2159,7 +2159,23 @@
       "badName": "命令名只能包含字母、数字、- 和 _。",
       "reserved": "{{name}} 是机器人自带的命令，请换个名字。",
       "duplicate": "已存在名为 {{name}} 的命令。",
-      "added": "已添加命令 {{name}}。"
+      "added": "已添加命令 {{name}}。",
+      "mode": "使用方式",
+      "modeHint": "/ 命令只在本服务器显示，几秒内生效。",
+      "mode_prefix": "使用前缀",
+      "mode_slash": "使用 /",
+      "mode_both": "两者皆可",
+      "slashGone": "该命令已关闭，稍后会从列表中消失。",
+      "slashUser": "成员",
+      "slashDesc": {
+        "text": "本服务器的自定义命令",
+        "ping": "显示机器人的延迟",
+        "help": "打开帮助菜单",
+        "userinfo": "显示成员信息",
+        "avatar": "显示成员头像",
+        "dueltop": "显示决斗排行榜",
+        "vote": "显示投票链接"
+      }
     },
     "ticket": {
       "title": "工单系统",
