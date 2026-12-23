@@ -987,7 +987,13 @@
     "unitPresence": "çevrimiçi",
     "unitVoice": "seste",
     "unitBoosts": "boost",
-    "duelTopsCta": "Eğlence (PvP) sıralaması"
+    "duelTopsCta": "Eğlence (PvP) sıralaması",
+    "navServers": "Sunucular",
+    "navGames": "Oyunlar",
+    "navVoice": "Ses istatistikleri",
+    "leadBy": "İkincinin {{value}} önünde",
+    "empty": "Bu listede henüz sunucu yok",
+    "voiceEmpty": "Şu an seste kimse yok"
   },
   "freeGamesPage": {
     "eyebrow": "Bedava oyun takibi",
@@ -1052,7 +1058,12 @@
     "gameRps": "Taş Kağıt Makas",
     "gameWordRace": "Hızlı Kelime",
     "gameWordChain": "Kelime zinciri",
-    "gameConnect4": "Dört Bağla"
+    "gameConnect4": "Dört Bağla",
+    "rewardTitle": "Her oyunda ay sonu ödülü",
+    "daysLeft": "Ayın bitmesine {{count}} gün var",
+    "waitingTitle": "Bu ay henüz galibi olmayan oyunlar",
+    "waitingHint": "İlk kazanan listenin başına geçer. Komutu Discord'da yaz, rakibini etiketle.",
+    "opponent": "@rakip"
   },
   "dashboard": {
     "title": "Panel",
@@ -1225,7 +1236,10 @@
     "startingTitle": "Bot başlatılıyor",
     "retryChecking": "{{seconds}} sn içinde tekrar kontrol edilecek…",
     "retryNow": "Şimdi kontrol et",
-    "backOverview": "← Genel bakış"
+    "backOverview": "← Genel bakış",
+    "botSettingsProfile": "Botun bu sunucudaki profili",
+    "botSettingsCommands": "Komutlar ve dil",
+    "botSettingsPrivacy": "Gizlilik ve bildirim"
   },
   "settings": {
     "maCard": "Çizili kart",
@@ -1624,6 +1638,8 @@
     "botDisplayBio": "Açıklama",
     "botDisplayBioHint": "Bot profilinde görünür. Boş bırakırsan botun kendi açıklaması kalır.",
     "botDisplayBioPlaceholder": "Bu sunucuda bot ne işe yarıyor?",
+    "botDisplayBioFooterHint": "Bu satır ücretsiz sunucularda açıklamanın sonuna eklenir.",
+    "botDisplayBioFooterLink": "Premium'da kaldırabilirsin",
     "botDisplayCooldown": "Profil değişikliği 3 saatte bir yapılabilir. {{time}} sonra tekrar deneyebilirsin.",
     "botDisplayCooldownAlert": "Bot sunucu profili (ad, avatar, kapak) 3 saatte bir güncellenebilir. Yeniden düzenlemek için kalan süre: {{time}}.",
     "botDisplayAvatarType": "Sadece PNG, JPEG veya WebP yükle.",
@@ -2879,6 +2895,9 @@
     "mcNote": "Kullanılabilir: {online} {max} {version} {host} {ms}. Discord ses kanalı adını 10 dakikada en çok 2 kez değiştirmeye izin verir."
   },
   "automation": {
+    "moveUp": "Yukarı taşı",
+    "moveDown": "Aşağı taşı",
+    "messageText": "Mesaj",
     "on": "Açık",
     "remove": "Kaldır",
     "channelPick": "Kanal seç…",
@@ -2987,10 +3006,7 @@
       "boostText": "{mention} sunucuya boost bastı, teşekkürler!",
       "reactionRole": "Tepkiyle rol",
       "voiceRole": "Seste rol"
-    },
-    "moveUp": "Yukarı taşı",
-    "moveDown": "Aşağı taşı",
-    "messageText": "Mesaj"
+    }
   },
   "ticketsExtra": {
     "tabSettings": "Ayarlar",
@@ -3143,7 +3159,11 @@
     "showcaseNoneUnlocked": "Henüz kazandığın bir başarım yok. Mágoa'yı kullandıkça burada açılır.",
     "showcaseEmpty": "Gösterilecek başarım bulunamadı.",
     "showcaseErrorLocked": "Yalnızca kilidini açtığın başarımları seçebilirsin.",
-    "showcaseErrorTooMany": "En fazla {{max}} başarım seçebilirsin."
+    "showcaseErrorTooMany": "En fazla {{max}} başarım seçebilirsin.",
+    "linksAddFirst": "Profilinde göstermek istediğin hesabı seç. Çoğunda kullanıcı adını yazman yeterli.",
+    "linksAddMore": "Başka hesap ekle",
+    "linkRemove": "Kaldır",
+    "showcaseLocked": "Henüz kazanmadıkların ({{count}})"
   },
   "publicTop": {
     "title": "Sıralama",
@@ -3604,7 +3624,7 @@
     "needChannel": "Her satırda bir kanal seç.",
     "needText": "Açık satırın mesajı boş kalamaz.",
     "duplicate": "Aynı kanal iki kez eklenemez.",
-    "limitReached": "En fazla 8 kanal.",
+    "limitReached": "En fazla {{limit}} kanal.",
     "saved": "Kaydedildi.",
     "failed": "Kaydedilemedi.",
     "mediaHint": "Aynı kanalda medya yapışkanı açıksa bu yazı orada durmaz."
@@ -4416,6 +4436,7 @@
     "notConfigured": "Ödeme altyapısı henüz hazır değil.",
     "balance": "Bakiye",
     "period": "Dönem",
+    "customExtendNote": "Yeni süre kalan günlerin üstüne eklenir.",
     "shopQtyHint": "{{n}} × dönem — süre ve MAG tutarı çarpılır",
     "blocked": "Bu ürün şu an alınamaz.",
     "adsSlot": "Ses çıkışı reklamı",
@@ -4645,6 +4666,8 @@
     "pickGuildNeeded": "Premium için bir sunucu seç.",
     "pickGuildPlaceholder": "Sunucu seç",
     "periodMonthly": "Aylık",
+    "periodQuarterly": "3 aylık",
+    "periodSemiannual": "6 aylık",
     "periodYearly": "Yıllık",
     "periodLifetime": "Sınırsız",
     "periodLabel": "Faturalama dönemi",
@@ -4749,7 +4772,10 @@
     "invalidUrl": "Adres http veya https olmalı.",
     "badSlug": "Kod 3-64 karakter, sadece harf, rakam, - ve _.",
     "slugTaken": "Bu kod dolu.",
-    "limit": "En fazla 40 kısa link açabilirsin.",
+    "limit": "En fazla {{limit}} kısa link açabilirsin.",
+    "usage": "{{used}} / {{limit}} link kullanıldı",
+    "usageMore": "Premium ile {{max}} linke kadar",
+    "usageUnlimited": "{{used}} link · sınırsız",
     "loop": "mgoa.tr adresine yönlendiremezsin.",
     "notFound": "Link bulunamadı.",
     "uniques": "Farklı kişi",
@@ -5460,6 +5486,18 @@
     "shortLinksDevice": "Cihaz",
     "shortLinksVisitor": "Ziyaretçi",
     "shortLinksDirect": "Doğrudan",
+    "shortLinksVoteTitle": "Kişiye özel oy linkleri",
+    "shortLinksVoteHint": "Bot bir üyeye oy linki verdiğinde burada görünür. Oy, linke tıkladıktan sonraki 12 saat içinde top.gg onaylarsa sayılır. 180 gün link almayan kayıt silinir.",
+    "shortLinksVoteTotal": "{users} kişi · {created} kez link alındı · {clicks} tıklama · {votes} doğrulanmış oy",
+    "shortLinksVoteUser": "Kullanıcı",
+    "shortLinksVoteGuild": "Sunucu",
+    "shortLinksVotePlace": "Nereden",
+    "shortLinksVoteCreated": "Link aldı",
+    "shortLinksVoteClicks": "Tıklama",
+    "shortLinksVoteLastClick": "Son tıklama",
+    "shortLinksVoteVoted": "Oy verdi",
+    "shortLinksVoteDm": "DM",
+    "shortLinksVoteEmpty": "Henüz kişiye özel link yok.",
     "shortLinksShareBuilder": "Dinamik UTM'li paylaşım linki üret",
     "shortLinksShareBuilderHint": "Aynı kısa linki farklı forum/kanallarda ayrı ayrı takip etmek için sonuna ?utm_… ekler.",
     "shortLinksCopyUtm": "UTM'li linki kopyala",
@@ -5673,10 +5711,9 @@
     "marketPriceAutoHint": "Otomatik: Yıl = Ay × {{y}}, Kalıcı = Ay × {{l}}. Elle yazarsan oto durur.",
     "marketPremiumTitle": "Premium",
     "marketPremiumHint": "/premium sayfasındaki Premium sütunu",
-    "marketProTitle": "PRO",
-    "marketProHint": "/premium sayfasındaki PRO sütunu — oyda 2x MAG",
     "marketCustomTitle": "Özel bot",
-    "marketCustomHint": "/premium sayfasındaki Özel bot sütunu",
+    "marketCustomPeriodsHint": "/custom-bot sayfasındaki süreler. Süresiz satılmaz.",
+    "marketPriceMonths": "{n} ay (MAG)",
     "marketPrivateRoomTitle": "Özel oda",
     "marketPrivateRoomHint": "Premium’dan ayrı satılır — panel Özel oda sekmesi",
     "marketMissingProduct": "Ürün kaydı yok — önce seed/migration çalışmış olmalı.",
@@ -6185,6 +6222,7 @@
     "lookupBotsTitle": "Botlar",
     "lookupUnlockedBots": "Açılan botlar",
     "lookupCustomBot": "Özel bot",
+    "lookupCustomBotUntil": "Özel bot bitişi",
     "lookupCustomBotDetails": "Özel bot sunucuları",
     "lookupGuildCount": "{{count}} sunucu",
     "lookupGuildCountUnknown": "Bot kapalı, sunucu sayısı yok",
@@ -6958,7 +6996,8 @@
       "kickAccounts": "Kick hesabı",
       "tiktokAccounts": "TikTok hesabı",
       "socialAccounts": "YouTube ve diğer sosyal kaynak",
-      "standbyBots": "Paravan bot"
+      "standbyBots": "Paravan bot",
+      "shortLinks": "Kısa link (kişi başına)"
     },
     "customText": "Kendi adın ve avatarınla Mágoa, en üst sınırlarla.",
     "customLink": "Özel botu incele"
@@ -7009,6 +7048,17 @@
     "inc2": "Tüm Mágoa sistemleri ve panelleri",
     "inc3": "Premium sınırı yok, her özellik en üst seviyede",
     "inc4": "15 sunucuya kadar kullanım",
+    "periodTitle": "Ne kadar süreyle?",
+    "period_monthly": "1 ay",
+    "period_quarterly": "3 ay",
+    "period_semiannual": "6 ay",
+    "period_yearly": "12 ay",
+    "perMonthEach": "ayda {{n}} MAG",
+    "extendCta": "Süreyi uzat",
+    "activeUntil": "Özel botun {{date}} tarihine kadar açık. Yeni süre bunun üstüne eklenir.",
+    "expiredOn": "Özel botunun süresi {{date}} tarihinde doldu. Yeniden süre alınca aynı ayarlarla çalışır.",
+    "q5": "Süre bitince ne olur?",
+    "a5": "Botun durur, ayarları silinmez. Yeniden süre aldığında kaldığı yerden çalışır. Bitmeden alırsan yeni süre kalan günlerin üstüne eklenir.",
     "pricingCta": "Satın al",
     "faqTitle": "Sık sorulanlar",
     "q1": "Mágoa'nın özelliklerinden bir şey kaybeder miyim?",
@@ -7022,7 +7072,13 @@
     "finalTitle": "{name} sunucuna katılmaya hazır",
     "finalSub": "Mágoa'daki ayarların olduğu gibi gelir, baştan kurman gerekmez.",
     "ownedCta": "Botunu kur",
-    "unavailable": "Özel bot şu an satışta değil."
+    "unavailable": "Özel bot şu an satışta değil.",
+    "ctaSteps": "Kurulumu gör",
+    "tryName": "Botuna bir ad yaz",
+    "tryFace": "Avatarını seç",
+    "previewChannel": "genel",
+    "previewJoined": "sunucuya katıldı",
+    "previewOnline": "Çevrimiçi"
   },
   "creators": {
     "metaTitle": "Yayıncı Programı: YouTuber, Yayıncı ve TikToker Paketleri | Mágoa",

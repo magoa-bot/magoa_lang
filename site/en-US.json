@@ -987,7 +987,13 @@
     "unitPresence": "online",
     "unitVoice": "in voice",
     "unitBoosts": "boosts",
-    "duelTopsCta": "Fun (PvP) rankings"
+    "duelTopsCta": "Fun (PvP) rankings",
+    "navServers": "Servers",
+    "navGames": "Games",
+    "navVoice": "Voice stats",
+    "leadBy": "{{value}} ahead of second place",
+    "empty": "No servers in this list yet",
+    "voiceEmpty": "Nobody is in voice right now"
   },
   "freeGamesPage": {
     "eyebrow": "Free game tracker",
@@ -1052,7 +1058,12 @@
     "gameRps": "Rock Paper Scissors",
     "gameWordRace": "Word Race",
     "gameWordChain": "Word chain",
-    "gameConnect4": "Connect Four"
+    "gameConnect4": "Connect Four",
+    "rewardTitle": "Month-end reward in every game",
+    "daysLeft": "{{count}} days left this month",
+    "waitingTitle": "Games with no winner yet this month",
+    "waitingHint": "The first winner goes straight to the top. Type the command in Discord and mention your opponent.",
+    "opponent": "@opponent"
   },
   "dashboard": {
     "title": "Dashboard",
@@ -1225,7 +1236,10 @@
     "startingTitle": "Bot is starting",
     "retryChecking": "Checking again in {{seconds}}s…",
     "retryNow": "Check now",
-    "backOverview": "← Overview"
+    "backOverview": "← Overview",
+    "botSettingsProfile": "The bot's profile in this server",
+    "botSettingsCommands": "Commands and language",
+    "botSettingsPrivacy": "Privacy and notifications"
   },
   "settings": {
     "maCard": "Drawn card",
@@ -1624,6 +1638,8 @@
     "botDisplayBio": "About",
     "botDisplayBioHint": "Shown on the bot's profile. Leave it empty to keep the bot's own text.",
     "botDisplayBioPlaceholder": "What does the bot do in this server?",
+    "botDisplayBioFooterHint": "On free servers this line closes the description.",
+    "botDisplayBioFooterLink": "Premium can remove it",
     "botDisplayCooldown": "Profile can only be updated once every 3 hours. Try again in {{time}}.",
     "botDisplayCooldownAlert": "Bot server profile (name, avatar, cover) can only be updated once every 3 hours. Time remaining: {{time}}.",
     "botDisplayAvatarType": "Upload PNG, JPEG, or WebP only.",
@@ -1921,6 +1937,9 @@
     "empty": "The list is empty. Paste a YouTube link above.",
     "badChannel": "Couldn't find a YouTube channel from this link: {{input}}",
     "limit": "Up to {{limit}} links.",
+    "usage": "{{used}} / {{limit}} links used",
+    "usageMore": "Up to {{max}} with Premium",
+    "usageUnlimited": "{{used}} links · no limit",
     "needChannel": "Pick a video channel or a livestream channel while this is on.",
     "needYt": "Add at least one YouTube link while this is on.",
     "saved": "Saved.",
@@ -2879,6 +2898,9 @@
     "mcNote": "Available: {online} {max} {version} {host} {ms}. Discord allows at most 2 voice channel renames every 10 minutes."
   },
   "automation": {
+    "moveUp": "Move up",
+    "moveDown": "Move down",
+    "messageText": "Message",
     "on": "On",
     "remove": "Remove",
     "channelPick": "Pick a channel…",
@@ -2987,10 +3009,7 @@
       "boostText": "{mention} boosted the server, thank you!",
       "reactionRole": "Reaction role",
       "voiceRole": "Role while in voice"
-    },
-    "moveUp": "Move up",
-    "moveDown": "Move down",
-    "messageText": "Message"
+    }
   },
   "ticketsExtra": {
     "tabSettings": "Settings",
@@ -3143,7 +3162,11 @@
     "showcaseNoneUnlocked": "You have not earned an achievement yet. They unlock here as you use Mágoa.",
     "showcaseEmpty": "No achievements available.",
     "showcaseErrorLocked": "You can only showcase achievements you have unlocked.",
-    "showcaseErrorTooMany": "You can select at most {{max}} achievements."
+    "showcaseErrorTooMany": "You can select at most {{max}} achievements.",
+    "linksAddFirst": "Choose an account to show on your profile. For most of them your username is enough.",
+    "linksAddMore": "Add another account",
+    "linkRemove": "Remove",
+    "showcaseLocked": "Not earned yet ({{count}})"
   },
   "publicTop": {
     "title": "Leaderboard",
@@ -3604,7 +3627,7 @@
     "needChannel": "Pick a channel on every row.",
     "needText": "An open row needs a message.",
     "duplicate": "That channel is already on the list.",
-    "limitReached": "Eight channels at most.",
+    "limitReached": "{{limit}} channels at most.",
     "saved": "Saved.",
     "failed": "Could not save.",
     "mediaHint": "If that channel already has a media sticky, this one stays out of the way."
@@ -4416,6 +4439,7 @@
     "notConfigured": "Payments aren’t set up yet.",
     "balance": "Balance",
     "period": "Period",
+    "customExtendNote": "New time is added to the days you have left.",
     "shopQtyHint": "{{n}} × period — duration and MAG total are multiplied",
     "blocked": "This item can’t be bought right now.",
     "adsSlot": "Voice leave ad",
@@ -4645,6 +4669,8 @@
     "pickGuildNeeded": "Pick a server for Premium.",
     "pickGuildPlaceholder": "Choose a server",
     "periodMonthly": "Monthly",
+    "periodQuarterly": "3 months",
+    "periodSemiannual": "6 months",
     "periodYearly": "Yearly",
     "periodLifetime": "Lifetime",
     "periodLabel": "Billing period",
@@ -4749,7 +4775,7 @@
     "invalidUrl": "The URL must be http or https.",
     "badSlug": "Use 3-64 characters: letters, numbers, - and _.",
     "slugTaken": "That code is taken.",
-    "limit": "You can keep up to 40 short links.",
+    "limit": "You can keep up to {{limit}} short links.",
     "loop": "You can't point a short link at mgoa.tr.",
     "notFound": "Link not found.",
     "uniques": "Unique visitors",
@@ -5460,6 +5486,18 @@
     "shortLinksDevice": "Device",
     "shortLinksVisitor": "Visitor",
     "shortLinksDirect": "Direct",
+    "shortLinksVoteTitle": "Personal vote links",
+    "shortLinksVoteHint": "Shown when the bot gives a member a vote link. A vote counts when top.gg confirms it within 12 hours of a click. Deleted 180 days after the last link.",
+    "shortLinksVoteTotal": "{users} people · {created} links given · {clicks} clicks · {votes} confirmed votes",
+    "shortLinksVoteUser": "User",
+    "shortLinksVoteGuild": "Server",
+    "shortLinksVotePlace": "Place",
+    "shortLinksVoteCreated": "Links given",
+    "shortLinksVoteClicks": "Clicks",
+    "shortLinksVoteLastClick": "Last click",
+    "shortLinksVoteVoted": "Voted",
+    "shortLinksVoteDm": "DM",
+    "shortLinksVoteEmpty": "No personal links yet.",
     "shortLinksShareBuilder": "Build dynamic UTM share URL",
     "shortLinksShareBuilderHint": "Appends ?utm_… to reuse one short link across multiple forums/channels while tracking each separately.",
     "shortLinksCopyUtm": "Copy UTM URL",
@@ -5673,10 +5711,9 @@
     "marketPriceAutoHint": "Auto: Year = Month × {{y}}, Lifetime = Month × {{l}}. Manual edits stop auto for that field.",
     "marketPremiumTitle": "Premium",
     "marketPremiumHint": "Premium column on /premium",
-    "marketProTitle": "PRO",
-    "marketProHint": "PRO column on /premium — 2x MAG on vote",
     "marketCustomTitle": "Custom bot",
-    "marketCustomHint": "Custom bot column on /premium",
+    "marketCustomPeriodsHint": "Lengths on the /custom-bot page. Not sold without an end date.",
+    "marketPriceMonths": "{n} mo (MAG)",
     "marketPrivateRoomTitle": "Private room",
     "marketPrivateRoomHint": "Sold separately from Premium — panel Private room tab",
     "marketMissingProduct": "Product missing — seed/migration may not have run.",
@@ -6185,6 +6222,7 @@
     "lookupBotsTitle": "Bots",
     "lookupUnlockedBots": "Unlocked bots",
     "lookupCustomBot": "Custom bot",
+    "lookupCustomBotUntil": "Custom bot ends",
     "lookupCustomBotDetails": "Custom bot servers",
     "lookupGuildCount": "{{count}} servers",
     "lookupGuildCountUnknown": "Bot offline, no server count",
@@ -6958,7 +6996,8 @@
       "kickAccounts": "Kick accounts",
       "tiktokAccounts": "TikTok accounts",
       "socialAccounts": "YouTube and other social sources",
-      "standbyBots": "Standby bots"
+      "standbyBots": "Standby bots",
+      "shortLinks": "Short links (per person)"
     },
     "customText": "Mágoa with your own name and avatar, at the top limits.",
     "customLink": "See the custom bot"
@@ -7009,6 +7048,17 @@
     "inc2": "Every Mágoa system and panel",
     "inc3": "No Premium limit, every feature at the top level",
     "inc4": "Use in up to 15 servers",
+    "periodTitle": "For how long?",
+    "period_monthly": "1 month",
+    "period_quarterly": "3 months",
+    "period_semiannual": "6 months",
+    "period_yearly": "12 months",
+    "perMonthEach": "{{n}} MAG a month",
+    "extendCta": "Add time",
+    "activeUntil": "Your custom bot runs until {{date}}. New time is added on top.",
+    "expiredOn": "Your custom bot's time ended on {{date}}. It runs again with the same settings once you add time.",
+    "q5": "What happens when the time is up?",
+    "a5": "Your bot stops, but its settings stay. It picks up where it left off when you add time. If you renew early, the new time is added to the days you have left.",
     "pricingCta": "Buy now",
     "faqTitle": "Questions",
     "q1": "Do I lose any Mágoa features?",
@@ -7022,7 +7072,13 @@
     "finalTitle": "{name} is ready to join your server",
     "finalSub": "Your Mágoa settings carry over, so you don't start from scratch.",
     "ownedCta": "Set up your bot",
-    "unavailable": "The custom bot isn't on sale right now."
+    "unavailable": "The custom bot isn't on sale right now.",
+    "ctaSteps": "See the setup",
+    "tryName": "Name your bot",
+    "tryFace": "Pick an avatar",
+    "previewChannel": "general",
+    "previewJoined": "joined the server",
+    "previewOnline": "Online"
   },
   "creators": {
     "metaTitle": "Creator Program: YouTuber, Streamer & TikToker Packages | Mágoa",
