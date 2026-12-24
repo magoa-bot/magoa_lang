@@ -29,6 +29,21 @@
   "voteRequired": {
     "message": "Bu əmrdən istifadə etmək üçün səs verməlisən.\nSəs vermək üçün [buraya]({{voteUrl}}) kliklə."
   },
+  "aiChat": {
+    "footer": "Yapay zekâ cevabı, yanlış olabilir.",
+    "slowDown": "Biraz yavaş, önceki mesajını yeni aldım.",
+    "busy": "Yapay zekâ şu an yoğun, biraz sonra tekrar dene.",
+    "failed": "Buna cevap alamadım, başka türlü sormayı dene.",
+    "guildLimit": "Sunucunun bugünkü yapay zekâ mesajı hakkı doldu.",
+    "userLimit": "Bugünkü yapay zekâ mesajı hakkın doldu.",
+    "keyMissing": "Yapay zekâ sohbeti için henüz API key girilmemiş. Sunucu sahibi web panelden ekleyebilir.",
+    "keyInvalid": "Kayıtlı API key artık çalışmıyor. Sunucu sahibi web panelden yenileyebilir.",
+    "abuseWarn": "Botun token, şifre ya da dosya gibi gizli bilgilerini isteme. Uyarı {{count}}/{{max}}; uyarıların bittikten sonra yine istersen {{hours}} saat kara listeye alınırsın.",
+    "abuse": "Uyarılara rağmen botun gizli bilgilerini istediğin için {{hours}} saat kara listeye alındın. Botu hiçbir sunucuda kullanamazsın.\nBitiş: {{until}}\nYanlışlık olduğunu düşünüyorsan destek sunucusuna yaz: {{support}}",
+    "abuseReason": "Yapay zekâ sohbetinde botun gizli bilgilerini istemek",
+    "abuseBy": "Otomatik koruma",
+    "abuseStaff": "Uyarıların bitti. Başka bir üye şimdi 1 saat kara listeye alınırdı; geliştirici olduğun için alınmadın."
+  },
   "botMentioned": {
     "card": {
       "title": "Salam, mən {{bot}}",
@@ -2412,6 +2427,29 @@
       "waitEntries": "{{count}} nəfər qoşulanda başlayacaq",
       "waitMembers": "Server {{count}} üzvə çatanda başlayacaq",
       "waitLength": "müddət: {{length}}"
+    },
+    "aiChat": {
+      "title": "Yapay zekâ sohbeti",
+      "intro": "Seçtiğin kanallarda botu etiketleyen ya da botun mesajını yanıtlayan üyeyle sohbet eder. Sunucunun kendi freeai.com API key'iyle çalışır.",
+      "premium": "Premium ile açılır",
+      "premiumHint": "Premium 1 ile günde {{limit}} mesaj.",
+      "premiumBtn": "Premium'a bak",
+      "unavailable": "Yapay zekâ sohbeti şu an kullanılamıyor.",
+      "hint": "Bugün {{used}}/{{limit}} mesaj kullanıldı.",
+      "key": "API key",
+      "keyOk": "Kayıtlı, sonu {{last4}}. Şifreli saklanır ve bir daha gösterilmez.",
+      "keyBad": "Sonu {{last4}} olan key artık çalışmıyor. Web panelden yenisini gir.",
+      "keyNone": "Henüz eklenmedi. Sunucu sahibi web panelden ekler, sohbete asla yazma.",
+      "keyAdd": "Web panelde ekle",
+      "removeAsk": "Şifreli key kalıcı olarak silinecek ve sohbet duracak.",
+      "removed": "API key silindi. freeai.com hesabından da iptal etmeyi unutma.",
+      "ownerOnly": "API key'i yalnız sunucu sahibi yönetebilir.",
+      "channels": "Sohbet kanalları",
+      "channelsHint": "En çok {{max}} kanal. Bu kanallarda komutlar önekle çalışır, etiket sohbet açar.",
+      "channelsSaved": "Kanallar kaydedildi.",
+      "turnedOn": "Yapay zekâ sohbeti açıldı.",
+      "turnedOff": "Yapay zekâ sohbeti kapatıldı.",
+      "footer": "Yalnız Yönetici · key'i yalnız sunucu sahibi yönetir · mesajlar freeai.com'a gider"
     },
     "selam": {
       "title": "Salam qarşılama",

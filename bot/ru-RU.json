@@ -29,6 +29,21 @@
   "voteRequired": {
     "message": "Чтобы использовать эту команду, нужно проголосовать.\nГолосуй [здесь]({{voteUrl}})."
   },
+  "aiChat": {
+    "footer": "AI reply, it can be wrong.",
+    "slowDown": "A bit slower please, I just got your last message.",
+    "busy": "The AI is busy right now, try again in a moment.",
+    "failed": "I couldn't get an answer to that, try asking it another way.",
+    "guildLimit": "This server has used all of its AI messages for today.",
+    "userLimit": "You have used all of your AI messages for today.",
+    "keyMissing": "No API key has been added for AI chat yet. The server owner can add one on the web panel.",
+    "keyInvalid": "The saved API key no longer works. The server owner can replace it on the web panel.",
+    "abuseWarn": "Don't ask for the bot's private data, such as its token, passwords or files. Warning {{count}}/{{max}}; if you ask again after your last warning, you will be blacklisted for {{hours}} hour.",
+    "abuse": "You kept asking for the bot's private data after the warnings, so you are blacklisted for {{hours}} hour. You can't use the bot in any server.\nEnds: {{until}}\nIf you think this is a mistake, write to the support server: {{support}}",
+    "abuseReason": "Asking for the bot's private data in the AI chat",
+    "abuseBy": "Automatic protection",
+    "abuseStaff": "Your warnings are used up. Any other member would now be blacklisted for 1 hour; you are not, because you are a developer."
+  },
   "botMentioned": {
     "card": {
       "title": "Привет, я {{bot}}",
@@ -2412,6 +2427,29 @@
       "waitEntries": "начнётся, когда участников будет {{count}}",
       "waitMembers": "начнётся, когда людей на сервере будет {{count}}",
       "waitLength": "длительность: {{length}}"
+    },
+    "aiChat": {
+      "title": "AI chat",
+      "intro": "Chats with members who mention the bot or reply to it in the channels you pick. Runs on the server's own freeai.com API key.",
+      "premium": "Needs Premium",
+      "premiumHint": "{{limit}} messages a day with Premium 1.",
+      "premiumBtn": "See Premium",
+      "unavailable": "AI chat isn't available right now.",
+      "hint": "{{used}}/{{limit}} messages used today.",
+      "key": "API key",
+      "keyOk": "Saved, ends in {{last4}}. It is stored encrypted and never shown again.",
+      "keyBad": "The key ending in {{last4}} no longer works. Enter a new one on the web panel.",
+      "keyNone": "Not added yet. The server owner adds it on the web panel; never post it in chat.",
+      "keyAdd": "Add on web panel",
+      "removeAsk": "The encrypted key will be deleted for good and the chat will stop.",
+      "removed": "API key deleted. Remember to revoke it in your freeai.com account too.",
+      "ownerOnly": "Only the server owner can manage the API key.",
+      "channels": "Chat channels",
+      "channelsHint": "Up to {{max}} channels. There, commands need the prefix and a mention starts a chat.",
+      "channelsSaved": "Channels saved.",
+      "turnedOn": "AI chat turned on.",
+      "turnedOff": "AI chat turned off.",
+      "footer": "Administrators only · only the server owner manages the key · messages go to freeai.com"
     },
     "selam": {
       "title": "Ответы на приветствия",
