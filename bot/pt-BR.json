@@ -2148,6 +2148,8 @@
       "addHint": "{{count}}/{{limit}} comandos",
       "addBtn": "Adicionar",
       "pick": "Escolha um comando para editar",
+      "steps": "{{count}} etapas",
+      "stepsHint": "Opções e etapas são editadas no painel web.",
       "status": "Status",
       "edit": "Editar resposta",
       "removeHint": "O comando é excluído de vez.",
@@ -2164,8 +2166,6 @@
       "mode_slash": "Com /",
       "mode_both": "Ambos",
       "slashGone": "Este comando está desligado. Ele sairá da lista em breve.",
-      "steps": "{{count}} etapas",
-      "stepsHint": "Opções e etapas são editadas no painel web.",
       "slashText": "Comando personalizado deste servidor",
       "run": {
         "wrongChannel": "Este comando só funciona em: {{channels}}",
@@ -3018,5 +3018,28 @@
     "notFound": "User not found.",
     "isBot": "Bots don't have Mágoa profiles.",
     "failed": "Couldn't load the profile right now, try again in a moment."
+  },
+  "emojiList": {
+    "noPermission": "You need **Manage Expressions** or **Create Expressions** to add emojis.",
+    "botNoPermission": "Give me **Manage Expressions** so I can add emojis.",
+    "usageTitle": "Add emoji",
+    "usage": "Adds an emoji from another server, or one from the emoji list by its code, to this server.\n\n`{{prefix}}addemoji <emoji>` adds the custom emojis in your message (you can send several).\n`{{prefix}}addemoji <code>` adds an emoji from the list by its code, e.g. `{{prefix}}addemoji 7K2F9Q`.\n`{{prefix}}addemoji <emoji/code> <new name>` renames it when you add a single emoji.\n\nBrowse and search codes on the site: {{url}}",
+    "working": "Adding {{count}} emojis, this can take a moment…",
+    "resultTitle": "Add emoji",
+    "added": "Added {{count}} emoji(s):",
+    "notAdded": "Couldn't add {{count}} emoji(s):",
+    "reasons": {
+      "notFound": "Not in the list or can no longer be downloaded",
+      "alreadyHere": "Already on this server",
+      "noSlot": "No emoji slots left",
+      "overBatch": "Over the per-use limit",
+      "tooBig": "File is larger than 256 KB",
+      "botPerm": "The bot is missing permissions",
+      "rateLimited": "Discord paused adding for now, try again later",
+      "failed": "Couldn't add"
+    },
+    "overBatchHint": "This server can add up to **{{limit}}** emojis at once. A premium level raises this limit: {{url}}",
+    "slots": "Emoji slots: Static {{staticUsed}}/{{staticMax}} · Animated {{animatedUsed}}/{{animatedMax}}",
+    "footer": "All emojis and their codes: {{url}}"
   }
 }

@@ -392,6 +392,7 @@
     "typeBug": "Error",
     "typeOther": "Otro",
     "messageLabel": "Tu mensaje",
+    "messagePlaceholder": "Escribe tu sugerencia, problema o error.",
     "disclaimer": "Solo los admins de Magoa ven lo que envías. Trolear o publicar algo inapropiado puede conllevar sanciones.",
     "send": "Enviar",
     "sending": "Enviando…",

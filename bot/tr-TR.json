@@ -2148,6 +2148,8 @@
       "addHint": "{{count}}/{{limit}} komut",
       "addBtn": "Ekle",
       "pick": "Düzenlemek için bir komut seç",
+      "steps": "{{count}} adım",
+      "stepsHint": "Seçenekler ve adımlar web panelde düzenlenir.",
       "status": "Durum",
       "edit": "Cevabı düzenle",
       "removeHint": "Komut kalıcı olarak silinir.",
@@ -2164,8 +2166,6 @@
       "mode_slash": "/ ile",
       "mode_both": "İkisi de",
       "slashGone": "Bu komut kapatılmış. Birazdan listeden kalkar.",
-      "steps": "{{count}} adım",
-      "stepsHint": "Seçenekler ve adımlar web panelde düzenlenir.",
       "slashText": "Bu sunucunun özel komutu",
       "run": {
         "wrongChannel": "Bu komut yalnız şu kanallarda çalışır: {{channels}}",
@@ -3018,5 +3018,28 @@
     "notFound": "Kullanıcı bulunamadı.",
     "isBot": "Botların Mágoa profili olmaz.",
     "failed": "Profil şu an yüklenemedi, biraz sonra tekrar dene."
+  },
+  "emojiList": {
+    "noPermission": "Emoji eklemek için **İfadeleri Yönet** ya da **İfade Oluştur** yetkin olmalı.",
+    "botNoPermission": "Emoji ekleyebilmem için bana **İfadeleri Yönet** yetkisi ver.",
+    "usageTitle": "Emoji ekle",
+    "usage": "Başka sunucudaki bir emojiyi ya da emoji listesindeki kodu bu sunucuya ekler.\n\n`{{prefix}}emojiekle <emoji>` mesajdaki özel emojileri ekler (birden fazla yazabilirsin).\n`{{prefix}}emojiekle <kod>` listedeki emojiyi koduyla ekler, örnek: `{{prefix}}emojiekle 7K2F9Q`.\n`{{prefix}}emojiekle <emoji/kod> <yeni ad>` tek emoji eklerken adını değiştirir.\n\nKodları ve aramayı sitede bulursun: {{url}}",
+    "working": "{{count}} emoji ekleniyor, biraz sürebilir…",
+    "resultTitle": "Emoji ekleme",
+    "added": "{{count}} emoji eklendi:",
+    "notAdded": "{{count}} emoji eklenemedi:",
+    "reasons": {
+      "notFound": "Listede yok ya da artık indirilemiyor",
+      "alreadyHere": "Zaten bu sunucuda",
+      "noSlot": "Emoji yeri dolu",
+      "overBatch": "Tek seferlik sınır aşıldı",
+      "tooBig": "Dosya 256 KB'tan büyük",
+      "botPerm": "Botun yetkisi yok",
+      "rateLimited": "Discord şimdilik eklemeyi durdurdu, biraz sonra tekrar dene",
+      "failed": "Eklenemedi"
+    },
+    "overBatchHint": "Bu sunucu tek seferde en fazla **{{limit}}** emoji ekleyebilir. Premium seviyesi bu sınırı artırır: {{url}}",
+    "slots": "Emoji yeri: Normal {{staticUsed}}/{{staticMax}} · Hareketli {{animatedUsed}}/{{animatedMax}}",
+    "footer": "Tüm emojiler ve kodları: {{url}}"
   }
 }
