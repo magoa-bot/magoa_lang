@@ -392,7 +392,6 @@
     "typeBug": "错误",
     "typeOther": "其他",
     "messageLabel": "你的消息",
-    "messagePlaceholder": "写下你的建议、问题或错误。",
     "disclaimer": "只有 Magoa 管理员能看到你发送的内容。恶意刷屏或不当内容可能会受到处罚。",
     "send": "发送",
     "sending": "发送中…",
