@@ -477,6 +477,7 @@
     "trustHidden": "छिपा सर्वर",
     "trustMembers": "सदस्य",
     "trustTotal": "कुल {{count}} सर्वर",
+    "moduleTotal": "कुल {{count}} मॉड्यूल",
     "usageBadge": "आँकड़े",
     "usageTitle": "सबसे ज़्यादा इस्तेमाल",
     "usageSubtitle": "कमांड, सर्वर और उपयोगकर्ताओं के लाइव लीडरबोर्ड।",

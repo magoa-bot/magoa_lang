@@ -194,6 +194,7 @@
     "trustHidden": "Versteckter Server",
     "trustMembers": "Mitglieder",
     "trustTotal": "Insgesamt {{count}} Server",
+    "moduleTotal": "Insgesamt {{count}} Module",
     "usageBadge": "Statistik",
     "usageTitle": "Am meisten genutzt",
     "usageSubtitle": "Live-Ranglisten für Befehle, Server und Nutzer.",

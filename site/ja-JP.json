@@ -194,6 +194,7 @@
     "trustHidden": "非公開サーバー",
     "trustMembers": "メンバー",
     "trustTotal": "合計 {{count}} サーバー",
+    "moduleTotal": "合計 {{count}} モジュール",
     "usageBadge": "統計",
     "usageTitle": "よく使われているもの",
     "usageSubtitle": "コマンド、サーバー、ユーザーのライブランキング。",

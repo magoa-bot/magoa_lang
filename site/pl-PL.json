@@ -445,6 +445,7 @@
     "trustHidden": "Ukryty serwer",
     "trustMembers": "członków",
     "trustTotal": "Łącznie {{count}} serwerów",
+    "moduleTotal": "Liczba modułów: {{count}}",
     "usageBadge": "Statystyki",
     "usageTitle": "Najczęściej używane",
     "usageSubtitle": "Rankingi na żywo komend, serwerów i użytkowników.",

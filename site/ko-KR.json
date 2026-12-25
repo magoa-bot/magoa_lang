@@ -194,6 +194,7 @@
     "trustHidden": "숨겨진 서버",
     "trustMembers": "멤버",
     "trustTotal": "총 {{count}}개 서버",
+    "moduleTotal": "총 {{count}}개 모듈",
     "usageBadge": "통계",
     "usageTitle": "가장 많이 사용",
     "usageSubtitle": "명령어, 서버, 사용자의 실시간 순위.",

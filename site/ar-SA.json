@@ -194,6 +194,7 @@
     "trustHidden": "خادم مخفي",
     "trustMembers": "عضو",
     "trustTotal": "{{count}} خادم إجمالًا",
+    "moduleTotal": "إجمالي الوحدات: {{count}}",
     "usageBadge": "إحصاءات",
     "usageTitle": "الأكثر استخدامًا",
     "usageSubtitle": "تصنيفات مباشرة للأوامر والخوادم والمستخدمين.",

@@ -477,6 +477,7 @@
     "trustHidden": "Serveur masqué",
     "trustMembers": "membres",
     "trustTotal": "{{count}} serveurs au total",
+    "moduleTotal": "{{count}} modules au total",
     "usageBadge": "Stats",
     "usageTitle": "Les plus utilisés",
     "usageSubtitle": "Classements en direct des commandes, serveurs et utilisateurs.",

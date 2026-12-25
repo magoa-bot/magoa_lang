@@ -194,6 +194,7 @@
     "trustHidden": "隱藏的伺服器",
     "trustMembers": "位成員",
     "trustTotal": "共 {{count}} 個伺服器",
+    "moduleTotal": "共 {{count}} 個模組",
     "usageBadge": "統計",
     "usageTitle": "最常使用",
     "usageSubtitle": "指令、伺服器和使用者的即時排行。",

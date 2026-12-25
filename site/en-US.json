@@ -933,6 +933,7 @@
     "trustHidden": "Hidden server",
     "trustMembers": "members",
     "trustTotal": "{{count}} servers in total",
+    "moduleTotal": "{{count}} modules in total",
     "premiumBlockTitle": "Want more headroom?",
     "premiumBlockSub": "Core features stay free. Pick a higher-limit plan or run Mágoa under your own bot.",
     "premiumOptTitle": "Premium",

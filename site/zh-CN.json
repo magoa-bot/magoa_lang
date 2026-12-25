@@ -477,6 +477,7 @@
     "trustHidden": "隐藏的服务器",
     "trustMembers": "名成员",
     "trustTotal": "共 {{count}} 个服务器",
+    "moduleTotal": "共 {{count}} 个模块",
     "usageBadge": "统计",
     "usageTitle": "最常用",
     "usageSubtitle": "命令、服务器和用户的实时排行榜。",

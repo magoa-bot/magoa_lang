@@ -194,6 +194,7 @@
     "trustHidden": "Server nascosto",
     "trustMembers": "membri",
     "trustTotal": "{{count}} server in totale",
+    "moduleTotal": "{{count}} moduli in totale",
     "usageBadge": "Statistiche",
     "usageTitle": "I più usati",
     "usageSubtitle": "Classifiche live di comandi, server e utenti.",

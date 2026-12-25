@@ -933,6 +933,7 @@
     "trustHidden": "Gizli sunucu",
     "trustMembers": "üye",
     "trustTotal": "Toplam {{count}} sunucu",
+    "moduleTotal": "Toplam {{count}} modül",
     "premiumBlockTitle": "Daha fazlasını istersen",
     "premiumBlockSub": "Temel özellikler ücretsiz. Daha yüksek sınırlar ya da kendi adınla bir bot için iki seçenek var.",
     "premiumOptTitle": "Premium",

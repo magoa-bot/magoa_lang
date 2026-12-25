@@ -194,6 +194,7 @@
     "trustHidden": "Servidor oculto",
     "trustMembers": "membros",
     "trustTotal": "{{count}} servidores no total",
+    "moduleTotal": "{{count}} módulos no total",
     "usageBadge": "Estatísticas",
     "usageTitle": "Mais usados",
     "usageSubtitle": "Rankings ao vivo de comandos, servidores e usuários.",

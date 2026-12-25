@@ -194,6 +194,7 @@
     "trustHidden": "Скрытый сервер",
     "trustMembers": "участников",
     "trustTotal": "Всего {{count}} серверов",
+    "moduleTotal": "Всего модулей: {{count}}",
     "usageBadge": "Статистика",
     "usageTitle": "Самое популярное",
     "usageSubtitle": "Живые рейтинги команд, серверов и пользователей.",

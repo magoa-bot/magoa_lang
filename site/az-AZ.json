@@ -179,6 +179,7 @@
     "trustHidden": "Gizli server",
     "trustMembers": "üzv",
     "trustTotal": "Cəmi {{count}} server",
+    "moduleTotal": "Cəmi {{count}} modul",
     "usageBadge": "Statistika",
     "usageTitle": "Ən çox istifadə olunanlar",
     "usageSubtitle": "Əmr, server və istifadəçi üzrə canlı sıralama.",
