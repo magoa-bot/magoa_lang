@@ -98,7 +98,7 @@
     "developer": "开发者",
     "root": "Root",
     "staff": "团队",
-    "pro": "PRO",
+    "pro": "Premium",
     "member": "成员",
     "language": "语言",
     "menu": "菜单",
@@ -3481,7 +3481,7 @@
     "videoTitle": "如何投票"
   },
   "premium": {
-    "planPro": "PRO",
+    "planPro": "Premium",
     "pickGuild": "用于 Premium 的服务器",
     "pickGuildNeeded": "请为 Premium 选择一个服务器。",
     "pickGuildPlaceholder": "选择服务器",

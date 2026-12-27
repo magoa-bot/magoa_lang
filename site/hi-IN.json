@@ -98,7 +98,7 @@
     "developer": "डेवलपर",
     "root": "Root",
     "staff": "टीम",
-    "pro": "PRO",
+    "pro": "Premium",
     "member": "सदस्य",
     "language": "भाषा",
     "menu": "मेन्यू",
@@ -3481,7 +3481,7 @@
     "videoTitle": "वोट कैसे करें"
   },
   "premium": {
-    "planPro": "PRO",
+    "planPro": "Premium",
     "pickGuild": "Premium के लिए सर्वर",
     "pickGuildNeeded": "Premium के लिए एक सर्वर चुनें।",
     "pickGuildPlaceholder": "सर्वर चुनें",

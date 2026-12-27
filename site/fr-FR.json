@@ -98,7 +98,7 @@
     "developer": "Développeur",
     "root": "Root",
     "staff": "Équipe",
-    "pro": "PRO",
+    "pro": "Premium",
     "member": "Membre",
     "language": "Langue",
     "menu": "Menu",
@@ -3484,7 +3484,7 @@
     "videoTitle": "Comment voter"
   },
   "premium": {
-    "planPro": "PRO",
+    "planPro": "Premium",
     "pickGuild": "Serveur pour Premium",
     "pickGuildNeeded": "Choisis un serveur pour Premium.",
     "pickGuildPlaceholder": "Choisir un serveur",
