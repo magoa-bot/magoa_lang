@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Tu as besoin de la permission `{{userPerm}}` pour utiliser cette commande.",
     "botPerms": "J’ai besoin de la permission `{{botPerm}}` pour exécuter cette commande.",
-    "missingSend": {
-      "channel": "Je ne peux pas envoyer de messages dans {{channel}}.\nAccorde-moi **Envoyer des messages**.\nDéclenché par : {{user}}",
-      "dmUser": "Je n’ai pas pu répondre dans {{channel}} sur **{{guild}}** (permissions manquantes).\nDemande à un admin de m’accorder **Envoyer des messages** là-bas.",
-      "dmAdmin": "Je ne peux pas envoyer de messages sur **{{guild}}**.\nSalon : {{channel}}\nUtilisateur : {{user}}\nAccorde au bot **Envoyer des messages** (et **Voir le salon** si besoin) dans ce salon."
+    "missingPerms": {
+      "channel": "Je ne peux pas répondre dans {{channel}}.\nAccorde-moi cette permission là-bas : {{perms}}\nDéclenché par : {{user}}",
+      "dmUser": "Je n’ai pas pu répondre dans {{channel}} sur **{{guild}}**.\nPermission manquante : {{perms}}\nDemande à un admin de me l’accorder dans ce salon.",
+      "dmAdmin": "Je ne peux pas répondre sur **{{guild}}**.\nSalon : {{channel}}\nUtilisateur : {{user}}\nAccorde au bot cette permission dans ce salon : {{perms}}",
+      "names": {
+        "ViewChannel": "Voir le salon",
+        "SendMessages": "Envoyer des messages",
+        "SendMessagesInThreads": "Envoyer des messages dans les fils",
+        "EmbedLinks": "Intégrer des liens",
+        "AttachFiles": "Joindre des fichiers"
+      }
     }
   },
   "voteRequired": {

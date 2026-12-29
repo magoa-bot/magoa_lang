@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "你需要 `{{userPerm}}` 权限才能使用此命令。",
     "botPerms": "我需要 `{{botPerm}}` 权限才能执行此命令。",
-    "missingSend": {
-      "channel": "我无法在 {{channel}} 发送消息。\n请授予我 **发送消息** 权限。\n触发者：{{user}}",
-      "dmUser": "我无法在 **{{guild}}** 的 {{channel}} 回复（缺少权限）。\n请让管理员在该频道授予我 **发送消息** 权限。",
-      "dmAdmin": "我无法在 **{{guild}}** 发送消息。\n频道：{{channel}}\n用户：{{user}}\n请在该频道为机器人授予 **发送消息**（如有需要还有 **查看频道**）权限。"
+    "missingPerms": {
+      "channel": "我无法在 {{channel}} 回复。\n请在该频道授予我此权限：{{perms}}\n触发者：{{user}}",
+      "dmUser": "我无法在 **{{guild}}** 的 {{channel}} 回复。\n缺少的权限：{{perms}}\n请让管理员在该频道授予我此权限。",
+      "dmAdmin": "我无法在 **{{guild}}** 回复。\n频道：{{channel}}\n用户：{{user}}\n请在该频道为机器人授予此权限：{{perms}}",
+      "names": {
+        "ViewChannel": "查看频道",
+        "SendMessages": "发送消息",
+        "SendMessagesInThreads": "在子区内发送消息",
+        "EmbedLinks": "嵌入链接",
+        "AttachFiles": "附加文件"
+      }
     }
   },
   "voteRequired": {

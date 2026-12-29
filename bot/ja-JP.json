@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "このコマンドを使うには `{{userPerm}}` 権限が必要です。",
     "botPerms": "このコマンドを実行するには `{{botPerm}}` 権限が必要です。",
-    "missingSend": {
-      "channel": "{{channel}} にメッセージを送信できません。\n**メッセージを送信** 権限をください。\n実行者: {{user}}",
-      "dmUser": "**{{guild}}** の {{channel}} で返信できませんでした（権限不足）。\n管理者にそこで **メッセージを送信** 権限を付与してもらってね。",
-      "dmAdmin": "**{{guild}}** でメッセージを送信できません。\nチャンネル: {{channel}}\nユーザー: {{user}}\nそのチャンネルで Bot に **メッセージを送信**（必要なら **チャンネルを見る**）を付与してください。"
+    "missingPerms": {
+      "channel": "{{channel}} で返信できません。\nそこで次の権限をください: {{perms}}\n実行者: {{user}}",
+      "dmUser": "**{{guild}}** の {{channel}} で返信できませんでした。\n不足している権限: {{perms}}\n管理者にそのチャンネルで付与してもらってね。",
+      "dmAdmin": "**{{guild}}** で返信できません。\nチャンネル: {{channel}}\nユーザー: {{user}}\nそのチャンネルで Bot に次の権限を付与してください: {{perms}}",
+      "names": {
+        "ViewChannel": "チャンネルを見る",
+        "SendMessages": "メッセージを送信",
+        "SendMessagesInThreads": "スレッドでメッセージを送信",
+        "EmbedLinks": "埋め込みリンク",
+        "AttachFiles": "ファイルを添付"
+      }
     }
   },
   "voteRequired": {

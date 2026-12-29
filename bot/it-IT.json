@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Ti serve il permesso `{{userPerm}}` per usare questo comando.",
     "botPerms": "Mi serve il permesso `{{botPerm}}` per eseguire questo comando.",
-    "missingSend": {
-      "channel": "Non posso inviare messaggi in {{channel}}.\nDammi **Invia messaggi**.\nAttivato da: {{user}}",
-      "dmUser": "Non ho potuto rispondere in {{channel}} su **{{guild}}** (permessi mancanti).\nChiedi a un admin di darmi **Invia messaggi** lì.",
-      "dmAdmin": "Non posso inviare messaggi su **{{guild}}**.\nCanale: {{channel}}\nUtente: {{user}}\nDai al bot **Invia messaggi** (e **Visualizza canale** se serve) in quel canale."
+    "missingPerms": {
+      "channel": "Non posso rispondere in {{channel}}.\nDammi lì questo permesso: {{perms}}\nAttivato da: {{user}}",
+      "dmUser": "Non ho potuto rispondere in {{channel}} su **{{guild}}**.\nPermesso mancante: {{perms}}\nChiedi a un admin di darmelo in quel canale.",
+      "dmAdmin": "Non posso rispondere su **{{guild}}**.\nCanale: {{channel}}\nUtente: {{user}}\nDai al bot questo permesso in quel canale: {{perms}}",
+      "names": {
+        "ViewChannel": "Visualizza canale",
+        "SendMessages": "Invia messaggi",
+        "SendMessagesInThreads": "Invia messaggi nei thread",
+        "EmbedLinks": "Incorpora link",
+        "AttachFiles": "Allega file"
+      }
     }
   },
   "voteRequired": {

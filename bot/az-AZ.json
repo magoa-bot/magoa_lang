@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Əmrdən istifadə etmək üçün `{{userPerm}}` icazəsinə sahib olmalısan.",
     "botPerms": "Əmri işə salmaq üçün `{{botPerm}}` icazəsinə sahib olmalıyam.",
-    "missingSend": {
-      "channel": "Bu kanalda mesaj göndərə bilmirəm: {{channel}}.\nZəhmət olmasa bota **Mesaj Göndər** icazəsi verin.\nTetikləyən: {{user}}",
-      "dmUser": "**{{guild}}** serverində {{channel}} kanalına cavab verə bilmədim (icazəm yoxdur).\nAdministratorlardan bota o kanalda **Mesaj Göndər** icazəsi vermələrini istə.",
-      "dmAdmin": "**{{guild}}** serverində mesaj göndərə bilmirəm.\nKanal: {{channel}}\nİstifadəçi: {{user}}\nZəhmət olmasa müvafiq kanalda bota **Mesaj Göndər** (və lazımdırsa **Kanallara Bax**) icazəsi verin."
+    "missingPerms": {
+      "channel": "{{channel}} kanalında cavab verə bilmirəm.\nZəhmət olmasa bota o kanalda bu icazəni verin: {{perms}}\nTetikləyən: {{user}}",
+      "dmUser": "**{{guild}}** serverində {{channel}} kanalına cavab verə bilmədim.\nÇatışmayan icazə: {{perms}}\nAdministratorlardan bu icazəni o kanalda bota vermələrini istə.",
+      "dmAdmin": "**{{guild}}** serverində cavab verə bilmirəm.\nKanal: {{channel}}\nİstifadəçi: {{user}}\nZəhmət olmasa o kanalda bota bu icazəni verin: {{perms}}",
+      "names": {
+        "ViewChannel": "Kanallara Bax",
+        "SendMessages": "Mesaj Göndər",
+        "SendMessagesInThreads": "Mövzularda Mesaj Göndər",
+        "EmbedLinks": "Keçid Yerləşdir",
+        "AttachFiles": "Fayl Əlavə Et"
+      }
     }
   },
   "voteRequired": {

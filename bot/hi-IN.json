@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "इस कमांड के लिए आपको `{{userPerm}}` अनुमति चाहिए।",
     "botPerms": "इस कमांड को चलाने के लिए मुझे `{{botPerm}}` अनुमति चाहिए।",
-    "missingSend": {
-      "channel": "मैं {{channel}} में संदेश नहीं भेज सकता।\nकृपया मुझे **Send Messages** अनुमति दें।\nट्रिगर किया: {{user}}",
-      "dmUser": "मैं **{{guild}}** के {{channel}} में जवाब नहीं दे सका (अनुमति नहीं है)।\nकिसी एडमिन से वहाँ मुझे **Send Messages** देने को कहें।",
-      "dmAdmin": "मैं **{{guild}}** पर संदेश नहीं भेज सकता।\nचैनल: {{channel}}\nयूज़र: {{user}}\nकृपया उस चैनल में बॉट को **Send Messages** (और ज़रूरत हो तो **View Channel**) दें।"
+    "missingPerms": {
+      "channel": "मैं {{channel}} में जवाब नहीं दे सकता।\nकृपया मुझे वहाँ यह अनुमति दें: {{perms}}\nट्रिगर किया: {{user}}",
+      "dmUser": "मैं **{{guild}}** के {{channel}} में जवाब नहीं दे सका।\nयह अनुमति नहीं है: {{perms}}\nकिसी एडमिन से उस चैनल में मुझे यह अनुमति देने को कहें।",
+      "dmAdmin": "मैं **{{guild}}** पर जवाब नहीं दे सकता।\nचैनल: {{channel}}\nयूज़र: {{user}}\nकृपया उस चैनल में बॉट को यह अनुमति दें: {{perms}}",
+      "names": {
+        "ViewChannel": "View Channel",
+        "SendMessages": "Send Messages",
+        "SendMessagesInThreads": "Send Messages in Threads",
+        "EmbedLinks": "Embed Links",
+        "AttachFiles": "Attach Files"
+      }
     }
   },
   "voteRequired": {

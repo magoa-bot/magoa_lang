@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Du brauchst die Berechtigung `{{userPerm}}`, um diesen Befehl zu nutzen.",
     "botPerms": "Ich brauche die Berechtigung `{{botPerm}}`, um diesen Befehl auszuführen.",
-    "missingSend": {
-      "channel": "Ich kann in {{channel}} keine Nachrichten senden.\nGib mir **Nachrichten senden**.\nAusgelöst von: {{user}}",
-      "dmUser": "Ich konnte in {{channel}} auf **{{guild}}** nicht antworten (fehlende Berechtigungen).\nBitte einen Admin, mir dort **Nachrichten senden** zu geben.",
-      "dmAdmin": "Ich kann auf **{{guild}}** keine Nachrichten senden.\nKanal: {{channel}}\nNutzer: {{user}}\nGib dem Bot in diesem Kanal **Nachrichten senden** (und bei Bedarf **Kanal ansehen**)."
+    "missingPerms": {
+      "channel": "Ich kann in {{channel}} nicht antworten.\nGib mir dort bitte diese Berechtigung: {{perms}}\nAusgelöst von: {{user}}",
+      "dmUser": "Ich konnte in {{channel}} auf **{{guild}}** nicht antworten.\nFehlende Berechtigung: {{perms}}\nBitte einen Admin, sie mir in diesem Kanal zu geben.",
+      "dmAdmin": "Ich kann auf **{{guild}}** nicht antworten.\nKanal: {{channel}}\nNutzer: {{user}}\nGib dem Bot in diesem Kanal bitte diese Berechtigung: {{perms}}",
+      "names": {
+        "ViewChannel": "Kanal ansehen",
+        "SendMessages": "Nachrichten senden",
+        "SendMessagesInThreads": "Nachrichten in Threads senden",
+        "EmbedLinks": "Links einbetten",
+        "AttachFiles": "Dateien anhängen"
+      }
     }
   },
   "voteRequired": {

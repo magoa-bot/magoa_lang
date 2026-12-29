@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Bu komut için `{{userPerm}}` yetkisine ihtiyacın var.",
     "botPerms": "Bu komutu çalıştırmam için `{{botPerm}}` yetkisine ihtiyacım var.",
-    "missingSend": {
-      "channel": "Bu kanalda mesaj gönderemiyorum: {{channel}}.\nLütfen bota **Mesaj Gönder** yetkisi ver.\nTetikleyen: {{user}}",
-      "dmUser": "**{{guild}}** sunucusunda {{channel}} kanalına yanıt veremedim (yetkim yok).\nYöneticilerden o kanalda bota **Mesaj Gönder** vermelerini iste.",
-      "dmAdmin": "**{{guild}}** sunucusunda mesaj gönderemiyorum.\nKanal: {{channel}}\nKullanıcı: {{user}}\nLütfen o kanalda bota **Mesaj Gönder** (gerekirse **Kanalları Görüntüle**) verin."
+    "missingPerms": {
+      "channel": "{{channel}} kanalında yanıt veremiyorum.\nLütfen bota o kanalda şu yetkiyi ver: {{perms}}\nTetikleyen: {{user}}",
+      "dmUser": "**{{guild}}** sunucusunda {{channel}} kanalına yanıt veremedim.\nEksik yetki: {{perms}}\nYöneticilerden bu yetkiyi o kanalda bota vermelerini iste.",
+      "dmAdmin": "**{{guild}}** sunucusunda yanıt veremiyorum.\nKanal: {{channel}}\nKullanıcı: {{user}}\nLütfen o kanalda bota şu yetkiyi ver: {{perms}}",
+      "names": {
+        "ViewChannel": "Kanalları Görüntüle",
+        "SendMessages": "Mesaj Gönder",
+        "SendMessagesInThreads": "Alt Başlıklarda Mesaj Gönder",
+        "EmbedLinks": "Bağlantı Yerleştir",
+        "AttachFiles": "Dosya Ekle"
+      }
     }
   },
   "voteRequired": {

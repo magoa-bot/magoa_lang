@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "Potrzebujesz uprawnienia `{{userPerm}}`, aby użyć tej komendy.",
     "botPerms": "Potrzebuję uprawnienia `{{botPerm}}`, aby wykonać tę komendę.",
-    "missingSend": {
-      "channel": "Nie mogę wysyłać wiadomości na {{channel}}.\nDaj mi **Wysyłanie wiadomości**.\nWywołane przez: {{user}}",
-      "dmUser": "Nie mogłem odpowiedzieć na {{channel}} na **{{guild}}** (brak uprawnień).\nPoproś admina o nadanie mi tam **Wysyłania wiadomości**.",
-      "dmAdmin": "Nie mogę wysyłać wiadomości na **{{guild}}**.\nKanał: {{channel}}\nUżytkownik: {{user}}\nNadaj botowi **Wysyłanie wiadomości** (i w razie potrzeby **Wyświetlanie kanału**) na tym kanale."
+    "missingPerms": {
+      "channel": "Nie mogę odpowiedzieć na {{channel}}.\nNadaj mi tam to uprawnienie: {{perms}}\nWywołane przez: {{user}}",
+      "dmUser": "Nie mogłem odpowiedzieć na {{channel}} na **{{guild}}**.\nBrakujące uprawnienie: {{perms}}\nPoproś admina o nadanie mi go na tym kanale.",
+      "dmAdmin": "Nie mogę odpowiadać na **{{guild}}**.\nKanał: {{channel}}\nUżytkownik: {{user}}\nNadaj botowi na tym kanale to uprawnienie: {{perms}}",
+      "names": {
+        "ViewChannel": "Wyświetlanie kanału",
+        "SendMessages": "Wysyłanie wiadomości",
+        "SendMessagesInThreads": "Wysyłanie wiadomości w wątkach",
+        "EmbedLinks": "Osadzanie linków",
+        "AttachFiles": "Załączanie plików"
+      }
     }
   },
   "voteRequired": {

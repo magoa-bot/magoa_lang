@@ -20,10 +20,17 @@
   "perms": {
     "userPerms": "你需要 `{{userPerm}}` 權限才能使用此指令。",
     "botPerms": "我需要 `{{botPerm}}` 權限才能執行此指令。",
-    "missingSend": {
-      "channel": "我無法在 {{channel}} 傳送訊息。\n請給我 **傳送訊息** 權限。\n觸發者：{{user}}",
-      "dmUser": "我無法在 **{{guild}}** 的 {{channel}} 回覆（缺少權限）。\n請管理員在那裡給我 **傳送訊息** 權限。",
-      "dmAdmin": "我無法在 **{{guild}}** 傳送訊息。\n頻道：{{channel}}\n使用者：{{user}}\n請在該頻道給機器人 **傳送訊息**（必要時加上 **檢視頻道**）權限。"
+    "missingPerms": {
+      "channel": "我無法在 {{channel}} 回覆。\n請在該頻道給我這個權限：{{perms}}\n觸發者：{{user}}",
+      "dmUser": "我無法在 **{{guild}}** 的 {{channel}} 回覆。\n缺少的權限：{{perms}}\n請管理員在該頻道給我這個權限。",
+      "dmAdmin": "我無法在 **{{guild}}** 回覆。\n頻道：{{channel}}\n使用者：{{user}}\n請在該頻道給機器人這個權限：{{perms}}",
+      "names": {
+        "ViewChannel": "檢視頻道",
+        "SendMessages": "傳送訊息",
+        "SendMessagesInThreads": "在討論串中傳送訊息",
+        "EmbedLinks": "嵌入連結",
+        "AttachFiles": "附加檔案"
+      }
     }
   },
   "voteRequired": {
