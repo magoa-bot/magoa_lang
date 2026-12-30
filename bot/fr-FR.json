@@ -3011,6 +3011,7 @@
       "s5Label": "Questions fréquentes",
       "s5Desc": "Le premier endroit où regarder en cas de souci",
       "s5Body": "**Le bot ne répond pas ?**\nVérifie que j'ai les permissions Voir les salons et Envoyer des messages dans le salon.\n**Je n'arrive pas à donner un rôle ?**\nPlace le rôle du bot au-dessus du rôle à donner (étape 1).\n**Toujours bloqué ?**\nÉcris-nous sur le serveur d'assistance, on t'aidera.",
+      "scamOn": "**La protection anti-arnaque est déjà activée.** Les messages de comptes piratés avec des images MrBeast ou de casino sont supprimés et le compte est exclu 1 heure. Réglages et salon de logs : Security Shield.",
       "webPanel": "Panneau web",
       "support": "Serveur d'assistance",
       "linksGroup": "Liens",

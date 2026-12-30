@@ -3011,6 +3011,7 @@
       "s5Label": "Częste pytania",
       "s5Desc": "Tu zajrzyj najpierw, gdy coś nie działa",
       "s5Body": "**Bot nie odpowiada?**\nSprawdź, czy mam na kanale uprawnienia Wyświetlanie kanałów i Wysyłanie wiadomości.\n**Nie mogę nadać roli?**\nPrzesuń rolę bota nad rolę, którą mam nadać (krok 1).\n**Nadal nie działa?**\nNapisz na serwerze wsparcia, pomożemy.",
+      "scamOn": "**Ochrona przed oszustwami jest już włączona.** Wiadomości z przejętych kont z obrazkami MrBeast lub kasyn są usuwane, a konto dostaje przerwę na 1 godzinę. Ustawienia i kanał logów: Security Shield.",
       "webPanel": "Panel WWW",
       "support": "Serwer wsparcia",
       "linksGroup": "Linki",

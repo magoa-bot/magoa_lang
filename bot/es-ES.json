@@ -3011,6 +3011,7 @@
       "s5Label": "Preguntas frecuentes",
       "s5Desc": "Lo primero que mirar si algo falla",
       "s5Body": "**¿El bot no responde?**\nComprueba que tengo los permisos Ver canales y Enviar mensajes en el canal.\n**¿No puedo dar un rol?**\nSube el rol del bot por encima del rol que deba dar (paso 1).\n**¿Sigue sin funcionar?**\nEscríbenos en el servidor de soporte y te ayudamos.",
+      "scamOn": "**La protección contra estafas ya está activada.** Se borran los mensajes de cuentas robadas con imágenes de MrBeast o casinos y la cuenta queda aislada 1 hora. Ajustes y canal de registro: Security Shield.",
       "webPanel": "Panel web",
       "support": "Servidor de soporte",
       "linksGroup": "Enlaces",

@@ -3011,6 +3011,7 @@
       "s5Label": "Common questions",
       "s5Desc": "The first place to look when stuck",
       "s5Body": "**The bot doesn't answer?**\nMake sure I have the View Channels and Send Messages permissions in the channel.\n**I can't give a role?**\nMove the bot role above the role I should give (step 1).\n**Still stuck?**\nWrite to us in the support server and we'll help.",
+      "scamOn": "**Scam protection is already on.** Messages from hacked accounts posting MrBeast / casino images are deleted and the account is timed out for 1 hour. Settings and log channel: Security Shield.",
       "webPanel": "Web panel",
       "support": "Support server",
       "linksGroup": "Links",

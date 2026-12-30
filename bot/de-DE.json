@@ -3011,6 +3011,7 @@
       "s5Label": "Häufige Fragen",
       "s5Desc": "Hier zuerst nachsehen, wenn etwas hakt",
       "s5Body": "**Der Bot antwortet nicht?**\nPrüfe, ob ich im Kanal die Rechte Kanäle ansehen und Nachrichten senden habe.\n**Ich kann eine Rolle nicht vergeben?**\nZiehe die Bot-Rolle über die gewünschte Rolle (Schritt 1).\n**Klappt es immer noch nicht?**\nSchreib uns auf dem Support-Server, wir helfen dir.",
+      "scamOn": "**Der Betrugsschutz ist bereits aktiv.** Nachrichten gehackter Konten mit MrBeast-/Casino-Bildern werden gelöscht, das Konto erhält 1 Stunde Timeout. Einstellungen und Log-Kanal: Security Shield.",
       "webPanel": "Web-Panel",
       "support": "Support-Server",
       "linksGroup": "Links",

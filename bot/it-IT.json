@@ -3011,6 +3011,7 @@
       "s5Label": "Domande frequenti",
       "s5Desc": "Il primo posto dove guardare se qualcosa non va",
       "s5Body": "**Il bot non risponde?**\nControlla che io abbia i permessi Visualizza canali e Invia messaggi nel canale.\n**Non riesco a dare un ruolo?**\nSposta il ruolo del bot sopra il ruolo da dare (passaggio 1).\n**Ancora problemi?**\nScrivici nel server di supporto e ti aiuteremo.",
+      "scamOn": "**La protezione dalle truffe è già attiva.** I messaggi degli account rubati con immagini di MrBeast o casinò vengono eliminati e l'account va in timeout per 1 ora. Impostazioni e canale log: Security Shield.",
       "webPanel": "Pannello web",
       "support": "Server di supporto",
       "linksGroup": "Link",

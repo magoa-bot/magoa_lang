@@ -3011,6 +3011,7 @@
       "s5Label": "Perguntas frequentes",
       "s5Desc": "O primeiro lugar para olhar se travar",
       "s5Body": "**O bot não responde?**\nVeja se tenho as permissões Ver canais e Enviar mensagens no canal.\n**Não consigo dar um cargo?**\nSuba o cargo do bot acima do cargo que devo dar (passo 1).\n**Ainda com problemas?**\nEscreva no servidor de suporte e nós ajudamos.",
+      "scamOn": "**A proteção contra golpes já está ativada.** Mensagens de contas invadidas com imagens de MrBeast ou cassino são apagadas e a conta fica de castigo por 1 hora. Configurações e canal de logs: Security Shield.",
       "webPanel": "Painel web",
       "support": "Servidor de suporte",
       "linksGroup": "Links",

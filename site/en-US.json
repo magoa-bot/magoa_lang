@@ -6076,6 +6076,7 @@
     "voteGateVideo": "How-to-vote video",
     "voteGateVideoHint": "A YouTube link or a direct video file link. Save it and the video shows in the vote popup; leave it empty to hide it.",
     "voteGatePremiumBypass": "Premium servers skip",
+    "voteGateGiftNote": "The special-day gift does not count as Premium here: votes are still asked on those days.",
     "panelNavPremiumOn": "Premium (star)",
     "panelNavPremiumOff": "Normal",
     "panelNavSaved": "Saved.",

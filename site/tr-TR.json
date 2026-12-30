@@ -6076,6 +6076,7 @@
     "voteGateVideo": "Nasıl oy verilir videosu",
     "voteGateVideoHint": "YouTube linki veya doğrudan video dosyası linki. Doldurup kaydedersen oy penceresinde video görünür, boş bırakırsan görünmez.",
     "voteGatePremiumBypass": "Premium sunucular muaf",
+    "voteGateGiftNote": "Özel gün hediyesi bu muafiyete girmez: o günlerde de oy istenir.",
     "panelNavPremiumOn": "Premium (yıldız)",
     "panelNavPremiumOff": "Normal",
     "panelNavSaved": "Kaydedildi.",

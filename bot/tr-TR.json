@@ -3011,6 +3011,7 @@
       "s5Label": "Sık sorulanlar",
       "s5Desc": "Takıldığında ilk bakılacak yer",
       "s5Body": "**Bot cevap vermiyor mu?**\nKanalı görme ve mesaj gönderme iznim olduğundan emin ol.\n**Bot rol veremiyor mu?**\nBot rolünü, vereceğim rolün üstüne taşı (1. adım).\n**Sorun sürüyor mu?**\nDestek sunucumuza yaz, yardımcı olalım.",
+      "scamOn": "**Dolandırıcılık koruması açık geldi.** MrBeast / casino resimlerini atan ele geçirilmiş hesapların mesajları silinir, hesap 1 saat susturulur. Ayarı ve log kanalı: Güvenlik Kalkanı.",
       "webPanel": "Web panel",
       "support": "Destek sunucusu",
       "linksGroup": "Bağlantılar",
