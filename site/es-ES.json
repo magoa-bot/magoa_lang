@@ -4313,5 +4313,42 @@
         "reply": "Tu reporte se ha enviado al equipo."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "Pruébalo gratis {{days}} días",
+    "cardBody": "Usa los límites de Premium L{{level}} en uno de tus servidores durante {{days}} días. Sin tarjeta, termina solo.",
+    "offerBody": "Usa los límites de Premium L{{level}} en este servidor durante {{days}} días. Sin tarjeta, termina solo.",
+    "pickServer": "Elige un servidor",
+    "start": "Empezar la prueba",
+    "starting": "Empezando…",
+    "signIn": "Inicia sesión y prueba",
+    "once": "Cada servidor y cada persona puede probarlo una vez.",
+    "openPanel": "Ir al panel del servidor",
+    "started": "La prueba ha empezado. Termina el {{date}}",
+    "modalCta": "Probar gratis {{days}} días",
+    "activeTitle": "La prueba de Premium está activa",
+    "activeBody": "Los límites L{{level}} están abiertos. Días restantes: {{count}}, termina el {{date}}.",
+    "soonTitle": "Tu prueba de Premium está terminando",
+    "endedTitle": "Tu prueba de Premium ha terminado",
+    "endedBody": "Lo que supera el límite gratuito queda en pausa, no se borra nada. Continúa cuando tengas Premium.",
+    "seePlans": "Ver los planes",
+    "invitePremiumBot": "Añadir el bot Premium",
+    "inviteHint": "Algunas funciones, como el rol de estado, necesitan el bot Premium.",
+    "noneTitle": "Ninguno de tus servidores puede empezar una prueba",
+    "dismiss": "Ocultar por hoy",
+    "reasons": {
+      "TRIAL_DISABLED": "La prueba gratuita está cerrada ahora mismo.",
+      "UNSUPPORTED": "La prueba es solo para servidores de Discord.",
+      "GUILD_FORBIDDEN": "No administras este servidor.",
+      "ALREADY_PREMIUM": "Este servidor ya tiene Premium.",
+      "GUILD_USED": "Este servidor ya ha usado su prueba.",
+      "USER_USED": "Ya has usado tu prueba.",
+      "GIFT_OPEN": "El regalo de celebración está activo y los límites Premium están abiertos para todos. Podrás empezar la prueba cuando termine.",
+      "BOT_MISSING": "Primero añade Mágoa a este servidor.",
+      "ACCOUNT_TOO_NEW": "Tu cuenta de Discord es demasiado nueva para la prueba.",
+      "GUILD_TOO_NEW": "Este servidor es demasiado nuevo para la prueba.",
+      "LOGIN_REQUIRED": "Tu sesión se ha cerrado. Inicia sesión e inténtalo de nuevo.",
+      "FAILED": "No se pudo empezar la prueba. Inténtalo de nuevo en un momento."
+    }
   }
 }

@@ -4310,5 +4310,42 @@
         "reply": "你的举报已发给管理员。"
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "免费试用 {{days}} 天",
+    "cardBody": "在你的一个服务器上使用 Premium L{{level}} 的上限 {{days}} 天。无需银行卡，到期自动结束。",
+    "offerBody": "在这个服务器上使用 Premium L{{level}} 的上限 {{days}} 天。无需银行卡，到期自动结束。",
+    "pickServer": "选择服务器",
+    "start": "开始试用",
+    "starting": "正在开始…",
+    "signIn": "登录并试用",
+    "once": "每个服务器和每个人都只能试用一次。",
+    "openPanel": "打开服务器面板",
+    "started": "试用已开始，到期日：{{date}}",
+    "modalCta": "免费试用 {{days}} 天",
+    "activeTitle": "Premium 试用进行中",
+    "activeBody": "L{{level}} 的上限已开放。还剩 {{count}} 天，到期日：{{date}}。",
+    "soonTitle": "你的 Premium 试用即将结束",
+    "endedTitle": "你的 Premium 试用已结束",
+    "endedBody": "超出免费上限的项目会暂停，不会删除任何内容。购买 Premium 后继续运行。",
+    "seePlans": "查看方案",
+    "invitePremiumBot": "添加 Premium 机器人",
+    "inviteHint": "状态身份组等部分功能需要 Premium 机器人。",
+    "noneTitle": "你没有可以开始试用的服务器",
+    "dismiss": "今天不再显示",
+    "reasons": {
+      "TRIAL_DISABLED": "免费试用目前未开放。",
+      "UNSUPPORTED": "试用仅适用于 Discord 服务器。",
+      "GUILD_FORBIDDEN": "你没有管理这个服务器。",
+      "ALREADY_PREMIUM": "这个服务器已经有 Premium。",
+      "GUILD_USED": "这个服务器已经用过试用。",
+      "USER_USED": "你已经用过试用。",
+      "GIFT_OPEN": "节日礼物进行中，Premium 上限目前对所有人开放。礼物结束后即可开始试用。",
+      "BOT_MISSING": "请先把 Mágoa 添加到这个服务器。",
+      "ACCOUNT_TOO_NEW": "你的 Discord 账号太新，暂时不能试用。",
+      "GUILD_TOO_NEW": "这个服务器太新，暂时不能试用。",
+      "LOGIN_REQUIRED": "你已退出登录。请重新登录后再试。",
+      "FAILED": "无法开始试用，请稍后再试。"
+    }
   }
 }

@@ -320,7 +320,21 @@
     "ownerYou": "你的席位",
     "ownerUser": "席位：{{user}}",
     "ownerAssigned": "已分配席位",
-    "giftOn": "贈送期進行中"
+    "giftOn": "贈送期進行中",
+    "trialOn": "免費試用",
+    "trialOffer": "本伺服器可以免費試用 Premium L{{level}} {{days}} 天。",
+    "trialStart": "免費試用",
+    "trial": {
+      "startTitle": "你的 Premium 試用已開始",
+      "startBody": "**{{server}}** 已開放 Premium L{{level}} 的上限。\n到期：{{date}}\n到期後自動結束，不收取任何費用。",
+      "needBot": "狀態身分組等部分功能需要 Premium 機器人。你可以在網頁面板中新增。",
+      "soonTitle": "你的 Premium 試用即將結束",
+      "soonBody": "**{{server}}** 的試用將於 {{date}} 結束。\n超出免費上限的項目會暫停，不會刪除任何內容。",
+      "endTitle": "你的 Premium 試用已結束",
+      "endBody": "**{{server}}** 已恢復為免費方案。超出上限的項目已暫停，沒有刪除任何內容。\n購買 Premium 並分配給本伺服器後，會從原處繼續。",
+      "openPanel": "伺服器面板",
+      "seePlans": "查看方案"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "更高上限和自訂機器人",
       "s4Body": "Premium 等級會提高模組上限。使用自訂機器人，可以換成你自己的名稱和頭像。",
+      "s4Trial": "想先試試？本伺服器可免費使用 Premium L{{level}} {{days}} 天。",
       "s4Button": "查看 Premium",
       "s5Label": "常見問題",
       "s5Desc": "遇到問題先看這裡",

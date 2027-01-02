@@ -4332,5 +4332,42 @@
         "reply": "Ton signalement a été transmis à l'équipe."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "Essaie gratuitement pendant {{days}} jours",
+    "cardBody": "Utilise les limites de Premium L{{level}} sur l’un de tes serveurs pendant {{days}} jours. Sans carte, ça s’arrête tout seul.",
+    "offerBody": "Utilise les limites de Premium L{{level}} sur ce serveur pendant {{days}} jours. Sans carte, ça s’arrête tout seul.",
+    "pickServer": "Choisis un serveur",
+    "start": "Démarrer l’essai",
+    "starting": "Démarrage…",
+    "signIn": "Se connecter et essayer",
+    "once": "Chaque serveur et chaque personne peut essayer une fois.",
+    "openPanel": "Ouvrir le panneau du serveur",
+    "started": "L’essai a commencé. Il se termine le {{date}}",
+    "modalCta": "Essayer gratuitement {{days}} jours",
+    "activeTitle": "L’essai Premium est actif",
+    "activeBody": "Les limites L{{level}} sont ouvertes. Jours restants : {{count}}, fin le {{date}}.",
+    "soonTitle": "Ton essai Premium se termine bientôt",
+    "endedTitle": "Ton essai Premium est terminé",
+    "endedBody": "Ce qui dépasse la limite gratuite est en pause, rien n’est supprimé. Tout reprend quand tu prends Premium.",
+    "seePlans": "Voir les offres",
+    "invitePremiumBot": "Ajouter le bot Premium",
+    "inviteHint": "Certaines fonctions, comme le rôle de statut, ont besoin du bot Premium.",
+    "noneTitle": "Aucun de tes serveurs ne peut démarrer un essai",
+    "dismiss": "Masquer pour aujourd’hui",
+    "reasons": {
+      "TRIAL_DISABLED": "L’essai gratuit est fermé pour le moment.",
+      "UNSUPPORTED": "L’essai est réservé aux serveurs Discord.",
+      "GUILD_FORBIDDEN": "Tu ne gères pas ce serveur.",
+      "ALREADY_PREMIUM": "Ce serveur a déjà Premium.",
+      "GUILD_USED": "Ce serveur a déjà utilisé son essai.",
+      "USER_USED": "Tu as déjà utilisé ton essai.",
+      "GIFT_OPEN": "Le cadeau de fête est en cours et les limites Premium sont ouvertes à tous. Tu pourras démarrer l’essai quand il sera terminé.",
+      "BOT_MISSING": "Ajoute d’abord Mágoa à ce serveur.",
+      "ACCOUNT_TOO_NEW": "Ton compte Discord est encore trop récent pour un essai.",
+      "GUILD_TOO_NEW": "Ce serveur est encore trop récent pour un essai.",
+      "LOGIN_REQUIRED": "Tu es déconnecté. Reconnecte-toi et réessaie.",
+      "FAILED": "L’essai n’a pas pu démarrer. Réessaie dans un instant."
+    }
   }
 }

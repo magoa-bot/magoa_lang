@@ -320,7 +320,21 @@
     "ownerYou": "你的席位",
     "ownerUser": "席位：{{user}}",
     "ownerAssigned": "已分配席位",
-    "giftOn": "赠送期进行中"
+    "giftOn": "赠送期进行中",
+    "trialOn": "免费试用",
+    "trialOffer": "本服务器可以免费试用 Premium L{{level}} {{days}} 天。",
+    "trialStart": "免费试用",
+    "trial": {
+      "startTitle": "你的 Premium 试用已开始",
+      "startBody": "**{{server}}** 已开放 Premium L{{level}} 的上限。\n到期：{{date}}\n到期后自动结束，不收取任何费用。",
+      "needBot": "状态身份组等部分功能需要 Premium 机器人。你可以在网页面板中添加。",
+      "soonTitle": "你的 Premium 试用即将结束",
+      "soonBody": "**{{server}}** 的试用将于 {{date}} 结束。\n超出免费上限的项目会暂停，不会删除任何内容。",
+      "endTitle": "你的 Premium 试用已结束",
+      "endBody": "**{{server}}** 已恢复为免费方案。超出上限的项目已暂停，没有删除任何内容。\n购买 Premium 并分配给本服务器后，会从原处继续。",
+      "openPanel": "服务器面板",
+      "seePlans": "查看方案"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "更高上限和自定义机器人",
       "s4Body": "Premium 等级会提高模块上限。使用自定义机器人，可以换成你自己的名称和头像。",
+      "s4Trial": "想先试试？本服务器可免费使用 Premium L{{level}} {{days}} 天。",
       "s4Button": "查看 Premium",
       "s5Label": "常见问题",
       "s5Desc": "遇到问题先看这里",

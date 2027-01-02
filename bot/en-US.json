@@ -320,7 +320,21 @@
     "ownerYou": "Your seat",
     "ownerUser": "Seat: {{user}}",
     "ownerAssigned": "Assigned seat",
-    "giftOn": "Gift period is on"
+    "giftOn": "Gift period is on",
+    "trialOn": "Free trial",
+    "trialOffer": "This server can try Premium L{{level}} free for {{days}} days.",
+    "trialStart": "Try it free",
+    "trial": {
+      "startTitle": "Your Premium trial has started",
+      "startBody": "The Premium L{{level}} limits are now open in **{{server}}**.\nEnds: {{date}}\nIt closes by itself and nothing is charged.",
+      "needBot": "Some features, such as the status role, need the Premium bot. You can add it from the web panel.",
+      "soonTitle": "Your Premium trial is ending",
+      "soonBody": "The trial in **{{server}}** ends {{date}}.\nItems above the free limit will be paused; nothing is deleted.",
+      "endTitle": "Your Premium trial has ended",
+      "endBody": "**{{server}}** is back on the free plan. Items above the limit are paused; nothing was deleted.\nThey continue when you get Premium and assign it to this server.",
+      "openPanel": "Server panel",
+      "seePlans": "See the plans"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Higher limits and a custom bot",
       "s4Body": "Premium levels raise the module limits. With the custom bot option you can run the bot under your own name and avatar.",
+      "s4Trial": "Want to try first? Premium L{{level}} is free in this server for {{days}} days.",
       "s4Button": "See Premium",
       "s5Label": "Common questions",
       "s5Desc": "The first place to look when stuck",

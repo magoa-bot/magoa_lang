@@ -754,5 +754,42 @@
         "reply": "Sua denúncia foi enviada à equipe."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "Teste grátis por {{days}} dias",
+    "cardBody": "Use os limites do Premium L{{level}} em um dos seus servidores por {{days}} dias. Sem cartão, termina sozinho.",
+    "offerBody": "Use os limites do Premium L{{level}} neste servidor por {{days}} dias. Sem cartão, termina sozinho.",
+    "pickServer": "Escolha um servidor",
+    "start": "Começar o teste",
+    "starting": "Começando…",
+    "signIn": "Entrar e testar",
+    "once": "Cada servidor e cada pessoa pode testar uma vez.",
+    "openPanel": "Ir para o painel do servidor",
+    "started": "O teste começou. Termina em {{date}}",
+    "modalCta": "Testar grátis por {{days}} dias",
+    "activeTitle": "O teste do Premium está ativo",
+    "activeBody": "Os limites L{{level}} estão abertos. Dias restantes: {{count}}, termina em {{date}}.",
+    "soonTitle": "Seu teste do Premium está acabando",
+    "endedTitle": "Seu teste do Premium acabou",
+    "endedBody": "O que passa do limite grátis fica pausado, nada é apagado. Continua quando você tiver o Premium.",
+    "seePlans": "Ver os planos",
+    "invitePremiumBot": "Adicionar o bot Premium",
+    "inviteHint": "Alguns recursos, como o cargo de status, precisam do bot Premium.",
+    "noneTitle": "Nenhum dos seus servidores pode começar um teste",
+    "dismiss": "Ocultar por hoje",
+    "reasons": {
+      "TRIAL_DISABLED": "O teste grátis está fechado no momento.",
+      "UNSUPPORTED": "O teste é só para servidores do Discord.",
+      "GUILD_FORBIDDEN": "Você não gerencia este servidor.",
+      "ALREADY_PREMIUM": "Este servidor já tem Premium.",
+      "GUILD_USED": "Este servidor já usou o teste dele.",
+      "USER_USED": "Você já usou o seu teste.",
+      "GIFT_OPEN": "O presente de comemoração está ativo e os limites do Premium estão abertos para todos. Você pode começar o teste quando ele acabar.",
+      "BOT_MISSING": "Primeiro adicione o Mágoa a este servidor.",
+      "ACCOUNT_TOO_NEW": "Sua conta do Discord ainda é nova demais para o teste.",
+      "GUILD_TOO_NEW": "Este servidor ainda é novo demais para o teste.",
+      "LOGIN_REQUIRED": "Sua sessão foi encerrada. Entre de novo e tente outra vez.",
+      "FAILED": "Não foi possível começar o teste. Tente de novo daqui a pouco."
+    }
   }
 }

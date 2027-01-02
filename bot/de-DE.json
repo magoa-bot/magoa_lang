@@ -320,7 +320,21 @@
     "ownerYou": "Dein Platz",
     "ownerUser": "Platz: {{user}}",
     "ownerAssigned": "Zugewiesener Platz",
-    "giftOn": "Geschenkzeitraum läuft"
+    "giftOn": "Geschenkzeitraum läuft",
+    "trialOn": "Kostenlose Testphase",
+    "trialOffer": "Dieser Server kann Premium L{{level}} {{days}} Tage kostenlos testen.",
+    "trialStart": "Kostenlos testen",
+    "trial": {
+      "startTitle": "Deine Premium-Testphase hat begonnen",
+      "startBody": "Die Limits von Premium L{{level}} sind jetzt auf **{{server}}** freigeschaltet.\nEndet: {{date}}\nSie endet von selbst, es wird nichts berechnet.",
+      "needBot": "Einige Funktionen wie die Statusrolle brauchen den Premium-Bot. Du kannst ihn im Webpanel hinzufügen.",
+      "soonTitle": "Deine Premium-Testphase endet bald",
+      "soonBody": "Die Testphase auf **{{server}}** endet am {{date}}.\nWas über dem kostenlosen Limit liegt, wird pausiert. Gelöscht wird nichts.",
+      "endTitle": "Deine Premium-Testphase ist vorbei",
+      "endBody": "**{{server}}** nutzt wieder den kostenlosen Plan. Was über dem Limit liegt, ist pausiert, gelöscht wurde nichts.\nWenn du Premium holst und diesem Server zuweist, geht es dort weiter.",
+      "openPanel": "Serverpanel",
+      "seePlans": "Pläne ansehen"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Höhere Limits und ein eigener Bot",
       "s4Body": "Premium-Stufen erhöhen die Limits der Module. Mit der Option für einen eigenen Bot läuft er unter deinem Namen und Avatar.",
+      "s4Trial": "Erst mal testen? Premium L{{level}} ist auf diesem Server {{days}} Tage kostenlos.",
       "s4Button": "Premium ansehen",
       "s5Label": "Häufige Fragen",
       "s5Desc": "Hier zuerst nachsehen, wenn etwas hakt",

@@ -320,7 +320,21 @@
     "ownerYou": "Sua vaga",
     "ownerUser": "Vaga: {{user}}",
     "ownerAssigned": "Vaga atribuída",
-    "giftOn": "Período de presente ativo"
+    "giftOn": "Período de presente ativo",
+    "trialOn": "Teste grátis",
+    "trialOffer": "Este servidor pode testar o Premium L{{level}} grátis por {{days}} dias.",
+    "trialStart": "Testar grátis",
+    "trial": {
+      "startTitle": "Seu teste do Premium começou",
+      "startBody": "Os limites do Premium L{{level}} já estão abertos em **{{server}}**.\nTermina: {{date}}\nEle termina sozinho e nada é cobrado.",
+      "needBot": "Alguns recursos, como o cargo de status, precisam do bot Premium. Você pode adicioná-lo pelo painel web.",
+      "soonTitle": "Seu teste do Premium está acabando",
+      "soonBody": "O teste em **{{server}}** termina em {{date}}.\nO que passar do limite grátis será pausado; nada é apagado.",
+      "endTitle": "Seu teste do Premium acabou",
+      "endBody": "**{{server}}** voltou ao plano grátis. O que passa do limite está pausado; nada foi apagado.\nSe você pegar o Premium e atribuir a este servidor, tudo continua de onde parou.",
+      "openPanel": "Painel do servidor",
+      "seePlans": "Ver os planos"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Limites maiores e bot personalizado",
       "s4Body": "Os níveis Premium aumentam os limites dos módulos. Com o bot personalizado, você o usa com seu próprio nome e avatar.",
+      "s4Trial": "Quer testar antes? O Premium L{{level}} é grátis neste servidor por {{days}} dias.",
       "s4Button": "Ver Premium",
       "s5Label": "Perguntas frequentes",
       "s5Desc": "O primeiro lugar para olhar se travar",

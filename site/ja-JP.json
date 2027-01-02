@@ -754,5 +754,42 @@
         "reply": "通報をスタッフに送りました。"
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "{{days}} 日間無料で試す",
+    "cardBody": "あなたのサーバーのうち 1 つで、Premium L{{level}} の上限を {{days}} 日間使えます。カードは不要で、自動で終了します。",
+    "offerBody": "このサーバーで Premium L{{level}} の上限を {{days}} 日間使えます。カードは不要で、自動で終了します。",
+    "pickServer": "サーバーを選ぶ",
+    "start": "トライアルを始める",
+    "starting": "開始しています…",
+    "signIn": "ログインして試す",
+    "once": "サーバーごと、1 人ごとに 1 回だけ試せます。",
+    "openPanel": "サーバーパネルを開く",
+    "started": "トライアルが始まりました。終了日：{{date}}",
+    "modalCta": "{{days}} 日間無料で試す",
+    "activeTitle": "Premium のトライアル中です",
+    "activeBody": "L{{level}} の上限が使えます。残り {{count}} 日、終了日：{{date}}。",
+    "soonTitle": "Premium のトライアルがまもなく終わります",
+    "endedTitle": "Premium のトライアルが終わりました",
+    "endedBody": "無料の上限を超えた項目は一時停止します。削除はされません。Premium を購入すると再開します。",
+    "seePlans": "プランを見る",
+    "invitePremiumBot": "Premium ボットを追加",
+    "inviteHint": "ステータスロールなど一部の機能には Premium ボットが必要です。",
+    "noneTitle": "トライアルを始められるサーバーがありません",
+    "dismiss": "今日は表示しない",
+    "reasons": {
+      "TRIAL_DISABLED": "無料トライアルは現在受け付けていません。",
+      "UNSUPPORTED": "トライアルは Discord サーバー専用です。",
+      "GUILD_FORBIDDEN": "このサーバーの管理権限がありません。",
+      "ALREADY_PREMIUM": "このサーバーにはすでに Premium があります。",
+      "GUILD_USED": "このサーバーはトライアルを使用済みです。",
+      "USER_USED": "あなたはトライアルを使用済みです。",
+      "GIFT_OPEN": "お祝いギフトの期間中で、Premium の上限は全員に開放されています。終了後にトライアルを始められます。",
+      "BOT_MISSING": "先に Mágoa をこのサーバーに追加してください。",
+      "ACCOUNT_TOO_NEW": "Discord アカウントが新しすぎるため、まだトライアルを始められません。",
+      "GUILD_TOO_NEW": "サーバーが新しすぎるため、まだトライアルを始められません。",
+      "LOGIN_REQUIRED": "ログアウトしています。もう一度ログインしてお試しください。",
+      "FAILED": "トライアルを開始できませんでした。少し待ってからもう一度お試しください。"
+    }
   }
 }

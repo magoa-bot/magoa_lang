@@ -754,5 +754,42 @@
         "reply": "La tua segnalazione è stata inviata allo staff."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "Provalo gratis per {{days}} giorni",
+    "cardBody": "Usa i limiti di Premium L{{level}} in uno dei tuoi server per {{days}} giorni. Senza carta, finisce da solo.",
+    "offerBody": "Usa i limiti di Premium L{{level}} in questo server per {{days}} giorni. Senza carta, finisce da solo.",
+    "pickServer": "Scegli un server",
+    "start": "Inizia la prova",
+    "starting": "Avvio…",
+    "signIn": "Accedi e prova",
+    "once": "Ogni server e ogni persona può provare una volta.",
+    "openPanel": "Vai al pannello del server",
+    "started": "La prova è iniziata. Finisce il {{date}}",
+    "modalCta": "Prova gratis per {{days}} giorni",
+    "activeTitle": "La prova Premium è attiva",
+    "activeBody": "I limiti L{{level}} sono aperti. Giorni rimasti: {{count}}, fine il {{date}}.",
+    "soonTitle": "La tua prova Premium sta per finire",
+    "endedTitle": "La tua prova Premium è finita",
+    "endedBody": "Ciò che supera il limite gratuito è in pausa, non viene eliminato nulla. Riprende quando prendi Premium.",
+    "seePlans": "Vedi i piani",
+    "invitePremiumBot": "Aggiungi il bot Premium",
+    "inviteHint": "Alcune funzioni, come il ruolo di stato, richiedono il bot Premium.",
+    "noneTitle": "Nessuno dei tuoi server può iniziare una prova",
+    "dismiss": "Nascondi per oggi",
+    "reasons": {
+      "TRIAL_DISABLED": "La prova gratuita al momento è chiusa.",
+      "UNSUPPORTED": "La prova è solo per i server Discord.",
+      "GUILD_FORBIDDEN": "Non gestisci questo server.",
+      "ALREADY_PREMIUM": "Questo server ha già Premium.",
+      "GUILD_USED": "Questo server ha già usato la sua prova.",
+      "USER_USED": "Hai già usato la tua prova.",
+      "GIFT_OPEN": "Il regalo di festa è attivo e i limiti Premium sono aperti a tutti. Potrai iniziare la prova quando finisce.",
+      "BOT_MISSING": "Prima aggiungi Mágoa a questo server.",
+      "ACCOUNT_TOO_NEW": "Il tuo account Discord è ancora troppo nuovo per una prova.",
+      "GUILD_TOO_NEW": "Questo server è ancora troppo nuovo per una prova.",
+      "LOGIN_REQUIRED": "La sessione è scaduta. Accedi di nuovo e riprova.",
+      "FAILED": "Impossibile avviare la prova. Riprova tra poco."
+    }
   }
 }

@@ -320,7 +320,21 @@
     "ownerYou": "あなたの枠",
     "ownerUser": "枠: {{user}}",
     "ownerAssigned": "割り当て済みの枠",
-    "giftOn": "ギフト期間中"
+    "giftOn": "ギフト期間中",
+    "trialOn": "無料トライアル",
+    "trialOffer": "このサーバーでは Premium L{{level}} を {{days}} 日間無料で試せます。",
+    "trialStart": "無料で試す",
+    "trial": {
+      "startTitle": "Premium のトライアルが始まりました",
+      "startBody": "**{{server}}** で Premium L{{level}} の上限が使えるようになりました。\n終了：{{date}}\n自動で終了し、料金はかかりません。",
+      "needBot": "ステータスロールなど一部の機能には Premium ボットが必要です。ウェブパネルから追加できます。",
+      "soonTitle": "Premium のトライアルがまもなく終わります",
+      "soonBody": "**{{server}}** のトライアルは {{date}} に終了します。\n無料の上限を超えた項目は一時停止します。削除はされません。",
+      "endTitle": "Premium のトライアルが終わりました",
+      "endBody": "**{{server}}** は無料プランに戻りました。上限を超えた項目は一時停止中で、削除はされていません。\nPremium を購入してこのサーバーに割り当てると、続きから再開します。",
+      "openPanel": "サーバーパネル",
+      "seePlans": "プランを見る"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "上限の引き上げとカスタムボット",
       "s4Body": "Premium レベルではモジュールの上限が上がります。カスタムボットなら、自分の名前とアバターで動かせます。",
+      "s4Trial": "まずは試してみませんか？このサーバーでは Premium L{{level}} を {{days}} 日間無料で使えます。",
       "s4Button": "Premium を見る",
       "s5Label": "よくある質問",
       "s5Desc": "困ったときはまずここを確認",

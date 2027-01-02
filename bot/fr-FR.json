@@ -320,7 +320,21 @@
     "ownerYou": "Ta place",
     "ownerUser": "Place : {{user}}",
     "ownerAssigned": "Place attribuée",
-    "giftOn": "Période cadeau en cours"
+    "giftOn": "Période cadeau en cours",
+    "trialOn": "Essai gratuit",
+    "trialOffer": "Ce serveur peut essayer Premium L{{level}} gratuitement pendant {{days}} jours.",
+    "trialStart": "Essayer gratuitement",
+    "trial": {
+      "startTitle": "Ton essai Premium a commencé",
+      "startBody": "Les limites de Premium L{{level}} sont ouvertes sur **{{server}}**.\nFin : {{date}}\nIl s’arrête tout seul et rien n’est facturé.",
+      "needBot": "Certaines fonctions, comme le rôle de statut, ont besoin du bot Premium. Tu peux l’ajouter depuis le panneau web.",
+      "soonTitle": "Ton essai Premium se termine bientôt",
+      "soonBody": "L’essai sur **{{server}}** se termine le {{date}}.\nCe qui dépasse la limite gratuite sera mis en pause ; rien n’est supprimé.",
+      "endTitle": "Ton essai Premium est terminé",
+      "endBody": "**{{server}}** est revenu à l’offre gratuite. Ce qui dépasse la limite est en pause ; rien n’a été supprimé.\nSi tu prends Premium et l’attribues à ce serveur, tout reprend où c’était.",
+      "openPanel": "Panneau du serveur",
+      "seePlans": "Voir les offres"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Limites plus élevées et bot personnalisé",
       "s4Body": "Les niveaux Premium augmentent les limites des modules. Avec le bot personnalisé, il tourne sous ton propre nom et avatar.",
+      "s4Trial": "Envie d’essayer d’abord ? Premium L{{level}} est gratuit sur ce serveur pendant {{days}} jours.",
       "s4Button": "Voir Premium",
       "s5Label": "Questions fréquentes",
       "s5Desc": "Le premier endroit où regarder en cas de souci",

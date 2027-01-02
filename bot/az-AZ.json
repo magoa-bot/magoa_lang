@@ -320,7 +320,21 @@
     "ownerYou": "Yer sənindir",
     "ownerUser": "Yer: {{user}}",
     "ownerAssigned": "Təyin olunmuş yer",
-    "giftOn": "Hədiyyə müddəti açıqdır"
+    "giftOn": "Hədiyyə müddəti açıqdır",
+    "trialOn": "Pulsuz sınaq",
+    "trialOffer": "Bu serverdə Premium L{{level}} {{days}} gün pulsuz sınana bilər.",
+    "trialStart": "Pulsuz sına",
+    "trial": {
+      "startTitle": "Premium sınağın başladı",
+      "startBody": "**{{server}}** serverində Premium L{{level}} limitləri açıldı.\nBitmə: {{date}}\nMüddət bitəndə özü bağlanır, heç bir ödəniş alınmır.",
+      "needBot": "Status rolu kimi bəzi funksiyalar Premium botu tələb edir. Onu veb paneldən əlavə edə bilərsən.",
+      "soonTitle": "Premium sınağın bitir",
+      "soonBody": "**{{server}}** serverindəki sınaq {{date}} bitir.\nPulsuz limitdən artıq olan elementlər dayanacaq, heç nə silinmir.",
+      "endTitle": "Premium sınağın bitdi",
+      "endBody": "**{{server}}** serveri pulsuz plana qayıtdı. Limitdən artıq elementlər dayandı, heç nə silinmədi.\nPremium alıb bu serverə təyin etsən, qaldığı yerdən davam edər.",
+      "openPanel": "Server paneli",
+      "seePlans": "Planlara bax"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Daha yüksək limitlər və xüsusi bot",
       "s4Body": "Premium səviyyələri modul limitlərini artırır. Xüsusi bot seçimi ilə botu öz adın və avatarınla işlədə bilərsən.",
+      "s4Trial": "Əvvəlcə sınamaq istəsən, bu serverdə Premium L{{level}} {{days}} gün pulsuzdur.",
       "s4Button": "Premium-a bax",
       "s5Label": "Tez-tez verilən suallar",
       "s5Desc": "Çətinlik olanda ilk baxılacaq yer",

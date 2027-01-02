@@ -320,7 +320,21 @@
     "ownerYou": "Koltuk senin",
     "ownerUser": "Koltuk: {{user}}",
     "ownerAssigned": "Atanmış koltuk",
-    "giftOn": "Hediye süresi açık"
+    "giftOn": "Hediye süresi açık",
+    "trialOn": "Ücretsiz deneme",
+    "trialOffer": "Bu sunucuda Premium L{{level}} {{days}} gün ücretsiz denenebilir.",
+    "trialStart": "Ücretsiz dene",
+    "trial": {
+      "startTitle": "Premium denemen başladı",
+      "startBody": "**{{server}}** sunucusunda Premium L{{level}} sınırları açıldı.\nBitiş: {{date}}\nSüre dolunca kendiliğinden kapanır, ücret alınmaz.",
+      "needBot": "Durum rolü gibi bazı özellikler Premium botu ister. Onu web panelden ekleyebilirsin.",
+      "soonTitle": "Premium denemen bitiyor",
+      "soonBody": "**{{server}}** sunucusundaki deneme {{date}} bitiyor.\nÜcretsiz sınırın üstünde kalan öğeler durur, hiçbiri silinmez.",
+      "endTitle": "Premium denemen bitti",
+      "endBody": "**{{server}}** sunucusu ücretsiz plana döndü. Sınırın üstünde kalan öğeler durdu, hiçbiri silinmedi.\nPremium alıp bu sunucuya atarsan kaldığı yerden devam eder.",
+      "openPanel": "Sunucu paneli",
+      "seePlans": "Planlara bak"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "Daha yüksek limitler ve özel bot",
       "s4Body": "Premium seviyeleri modül limitlerini yükseltir. Özel bot seçeneğiyle botu kendi adın ve avatarınla kullanabilirsin.",
+      "s4Trial": "Önce denemek istersen bu sunucuda Premium L{{level}} {{days}} gün ücretsiz.",
       "s4Button": "Premium'a bak",
       "s5Label": "Sık sorulanlar",
       "s5Desc": "Takıldığında ilk bakılacak yer",

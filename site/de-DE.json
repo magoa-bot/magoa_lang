@@ -785,5 +785,42 @@
         "reply": "Deine Meldung ging an das Team."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "{{days}} Tage kostenlos testen",
+    "cardBody": "Nutze auf einem deiner Server {{days}} Tage lang die Limits von Premium L{{level}}. Keine Karte nötig, es endet von selbst.",
+    "offerBody": "Nutze auf diesem Server {{days}} Tage lang die Limits von Premium L{{level}}. Keine Karte nötig, es endet von selbst.",
+    "pickServer": "Server auswählen",
+    "start": "Testphase starten",
+    "starting": "Wird gestartet…",
+    "signIn": "Anmelden und testen",
+    "once": "Jeder Server und jede Person kann einmal testen.",
+    "openPanel": "Zum Serverpanel",
+    "started": "Die Testphase hat begonnen. Sie endet am {{date}}",
+    "modalCta": "{{days}} Tage kostenlos testen",
+    "activeTitle": "Premium-Testphase läuft",
+    "activeBody": "Die L{{level}}-Limits sind freigeschaltet. Noch {{count}} Tag(e), Ende: {{date}}.",
+    "soonTitle": "Deine Premium-Testphase endet bald",
+    "endedTitle": "Deine Premium-Testphase ist vorbei",
+    "endedBody": "Was über dem kostenlosen Limit liegt, ist pausiert, gelöscht wird nichts. Mit Premium geht es dort weiter.",
+    "seePlans": "Pläne ansehen",
+    "invitePremiumBot": "Premium-Bot hinzufügen",
+    "inviteHint": "Einige Funktionen wie die Statusrolle brauchen den Premium-Bot.",
+    "noneTitle": "Keiner deiner Server kann eine Testphase starten",
+    "dismiss": "Für heute ausblenden",
+    "reasons": {
+      "TRIAL_DISABLED": "Die kostenlose Testphase ist gerade nicht verfügbar.",
+      "UNSUPPORTED": "Die Testphase gibt es nur für Discord-Server.",
+      "GUILD_FORBIDDEN": "Du verwaltest diesen Server nicht.",
+      "ALREADY_PREMIUM": "Dieser Server hat bereits Premium.",
+      "GUILD_USED": "Dieser Server hat seine Testphase schon genutzt.",
+      "USER_USED": "Du hast deine Testphase schon genutzt.",
+      "GIFT_OPEN": "Gerade läuft das Festgeschenk und die Premium-Limits sind für alle offen. Du kannst die Testphase starten, sobald es endet.",
+      "BOT_MISSING": "Füge Mágoa zuerst zu diesem Server hinzu.",
+      "ACCOUNT_TOO_NEW": "Dein Discord-Konto ist noch zu neu für eine Testphase.",
+      "GUILD_TOO_NEW": "Dieser Server ist noch zu neu für eine Testphase.",
+      "LOGIN_REQUIRED": "Du bist abgemeldet. Melde dich an und versuche es erneut.",
+      "FAILED": "Die Testphase konnte nicht gestartet werden. Versuche es gleich noch einmal."
+    }
   }
 }

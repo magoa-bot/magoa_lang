@@ -320,7 +320,21 @@
     "ownerYou": "내 자리",
     "ownerUser": "자리: {{user}}",
     "ownerAssigned": "배정된 자리",
-    "giftOn": "선물 기간 진행 중"
+    "giftOn": "선물 기간 진행 중",
+    "trialOn": "무료 체험",
+    "trialOffer": "이 서버에서 Premium L{{level}}을(를) {{days}}일 동안 무료로 체험할 수 있습니다.",
+    "trialStart": "무료로 체험하기",
+    "trial": {
+      "startTitle": "Premium 체험이 시작되었습니다",
+      "startBody": "**{{server}}** 서버에서 Premium L{{level}} 한도가 열렸습니다.\n종료: {{date}}\n자동으로 끝나며 요금은 청구되지 않습니다.",
+      "needBot": "상태 역할 같은 일부 기능에는 Premium 봇이 필요합니다. 웹 패널에서 추가할 수 있습니다.",
+      "soonTitle": "Premium 체험이 곧 끝납니다",
+      "soonBody": "**{{server}}** 서버의 체험이 {{date}}에 끝납니다.\n무료 한도를 넘는 항목은 일시 중지되며, 아무것도 삭제되지 않습니다.",
+      "endTitle": "Premium 체험이 끝났습니다",
+      "endBody": "**{{server}}** 서버가 무료 플랜으로 돌아왔습니다. 한도를 넘는 항목은 일시 중지되었고, 삭제된 것은 없습니다.\nPremium을 구매해 이 서버에 배정하면 이어서 작동합니다.",
+      "openPanel": "서버 패널",
+      "seePlans": "플랜 보기"
+    }
   },
   "settings": {
     "languagePanel": {
@@ -3309,6 +3323,7 @@
       "s4Label": "4. Premium",
       "s4Desc": "더 높은 한도와 커스텀 봇",
       "s4Body": "Premium 레벨은 모듈 한도를 높여 줍니다. 커스텀 봇을 쓰면 원하는 이름과 아바타로 봇을 운영할 수 있습니다.",
+      "s4Trial": "먼저 써 보고 싶으신가요? 이 서버에서는 Premium L{{level}}이(가) {{days}}일 동안 무료입니다.",
       "s4Button": "Premium 보기",
       "s5Label": "자주 묻는 질문",
       "s5Desc": "막혔을 때 먼저 볼 곳",

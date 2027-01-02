@@ -754,5 +754,42 @@
         "reply": "신고를 운영진에게 보냈어요."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "{{days}}일 무료 체험",
+    "cardBody": "내 서버 한 곳에서 {{days}}일 동안 Premium L{{level}} 한도를 사용하세요. 카드가 필요 없고 자동으로 끝납니다.",
+    "offerBody": "이 서버에서 {{days}}일 동안 Premium L{{level}} 한도를 사용하세요. 카드가 필요 없고 자동으로 끝납니다.",
+    "pickServer": "서버 선택",
+    "start": "체험 시작",
+    "starting": "시작하는 중…",
+    "signIn": "로그인하고 체험하기",
+    "once": "서버마다, 사람마다 한 번만 체험할 수 있습니다.",
+    "openPanel": "서버 패널 열기",
+    "started": "체험이 시작되었습니다. 종료: {{date}}",
+    "modalCta": "{{days}}일 무료로 체험하기",
+    "activeTitle": "Premium 체험 중입니다",
+    "activeBody": "L{{level}} 한도가 열려 있습니다. {{count}}일 남음, 종료: {{date}}.",
+    "soonTitle": "Premium 체험이 곧 끝납니다",
+    "endedTitle": "Premium 체험이 끝났습니다",
+    "endedBody": "무료 한도를 넘는 항목은 일시 중지되며 아무것도 삭제되지 않습니다. Premium을 구매하면 이어서 작동합니다.",
+    "seePlans": "플랜 보기",
+    "invitePremiumBot": "Premium 봇 추가",
+    "inviteHint": "상태 역할 같은 일부 기능에는 Premium 봇이 필요합니다.",
+    "noneTitle": "체험을 시작할 수 있는 서버가 없습니다",
+    "dismiss": "오늘은 숨기기",
+    "reasons": {
+      "TRIAL_DISABLED": "지금은 무료 체험을 이용할 수 없습니다.",
+      "UNSUPPORTED": "체험은 Discord 서버에서만 가능합니다.",
+      "GUILD_FORBIDDEN": "이 서버를 관리하고 있지 않습니다.",
+      "ALREADY_PREMIUM": "이 서버에는 이미 Premium이 있습니다.",
+      "GUILD_USED": "이 서버는 이미 체험을 사용했습니다.",
+      "USER_USED": "이미 체험을 사용하셨습니다.",
+      "GIFT_OPEN": "기념 선물 기간이라 Premium 한도가 모두에게 열려 있습니다. 선물이 끝나면 체험을 시작할 수 있습니다.",
+      "BOT_MISSING": "먼저 이 서버에 Mágoa를 추가하세요.",
+      "ACCOUNT_TOO_NEW": "Discord 계정이 아직 너무 새것이라 체험할 수 없습니다.",
+      "GUILD_TOO_NEW": "서버가 만들어진 지 얼마 되지 않아 아직 체험할 수 없습니다.",
+      "LOGIN_REQUIRED": "로그아웃되었습니다. 다시 로그인한 뒤 시도하세요.",
+      "FAILED": "체험을 시작하지 못했습니다. 잠시 후 다시 시도하세요."
+    }
   }
 }

@@ -739,5 +739,42 @@
         "reply": "Şikayətin moderatorlara göndərildi."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "{{days}} gün pulsuz sına",
+    "cardBody": "Serverlərindən birində {{days}} gün Premium L{{level}} limitlərindən istifadə et. Kart lazım deyil, müddət bitəndə özü bağlanır.",
+    "offerBody": "Bu serverdə {{days}} gün Premium L{{level}} limitlərindən istifadə et. Kart lazım deyil, müddət bitəndə özü bağlanır.",
+    "pickServer": "Server seç",
+    "start": "Sınağı başlat",
+    "starting": "Başladılır…",
+    "signIn": "Daxil ol və sına",
+    "once": "Hər server və hər şəxs bir dəfə sınaya bilər.",
+    "openPanel": "Server panelinə keç",
+    "started": "Sınaq başladı. Bitmə: {{date}}",
+    "modalCta": "{{days}} gün pulsuz sına",
+    "activeTitle": "Premium sınağı açıqdır",
+    "activeBody": "L{{level}} limitləri açıqdır. {{count}} gün qalıb, bitmə: {{date}}.",
+    "soonTitle": "Premium sınağın bitir",
+    "endedTitle": "Premium sınağın bitdi",
+    "endedBody": "Pulsuz limitdən artıq elementlər dayanır, heç nə silinmir. Premium alanda qaldığı yerdən davam edir.",
+    "seePlans": "Planlara bax",
+    "invitePremiumBot": "Premium botu əlavə et",
+    "inviteHint": "Status rolu kimi bəzi funksiyalar Premium botu tələb edir.",
+    "noneTitle": "Sınağa uyğun serverin yoxdur",
+    "dismiss": "Bu gün gizlət",
+    "reasons": {
+      "TRIAL_DISABLED": "Pulsuz sınaq hazırda bağlıdır.",
+      "UNSUPPORTED": "Sınaq yalnız Discord serverləri üçündür.",
+      "GUILD_FORBIDDEN": "Bu serveri idarə etmirsən.",
+      "ALREADY_PREMIUM": "Bu serverdə Premium artıq açıqdır.",
+      "GUILD_USED": "Bu server sınaq hüququndan istifadə edib.",
+      "USER_USED": "Sınaq hüququndan əvvəllər istifadə etmisən.",
+      "GIFT_OPEN": "Bayram hədiyyəsi davam edir, Premium limitləri hazırda hamıya açıqdır. Sınağı hədiyyə bitəndən sonra başlada bilərsən.",
+      "BOT_MISSING": "Əvvəlcə Mágoa-nı bu serverə əlavə et.",
+      "ACCOUNT_TOO_NEW": "Discord hesabın sınaq üçün hələ çox yenidir.",
+      "GUILD_TOO_NEW": "Bu server sınaq üçün hələ çox yenidir.",
+      "LOGIN_REQUIRED": "Sessiyan bağlanıb. Yenidən daxil olub təkrar sına.",
+      "FAILED": "Sınaq başladıla bilmədi, bir az sonra yenidən sına."
+    }
   }
 }

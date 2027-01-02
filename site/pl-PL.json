@@ -4310,5 +4310,42 @@
         "reply": "Twoje zgłoszenie trafiło do ekipy."
       }
     }
+  },
+  "premiumTrial": {
+    "cardTitle": "Wypróbuj za darmo przez {{days}} dni",
+    "cardBody": "Korzystaj z limitów Premium L{{level}} na jednym ze swoich serwerów przez {{days}} dni. Bez karty, kończy się samo.",
+    "offerBody": "Korzystaj z limitów Premium L{{level}} na tym serwerze przez {{days}} dni. Bez karty, kończy się samo.",
+    "pickServer": "Wybierz serwer",
+    "start": "Rozpocznij okres próbny",
+    "starting": "Uruchamianie…",
+    "signIn": "Zaloguj się i wypróbuj",
+    "once": "Każdy serwer i każda osoba może spróbować raz.",
+    "openPanel": "Przejdź do panelu serwera",
+    "started": "Okres próbny się rozpoczął. Koniec: {{date}}",
+    "modalCta": "Wypróbuj za darmo przez {{days}} dni",
+    "activeTitle": "Okres próbny Premium jest włączony",
+    "activeBody": "Limity L{{level}} są otwarte. Pozostało dni: {{count}}, koniec: {{date}}.",
+    "soonTitle": "Twój okres próbny Premium się kończy",
+    "endedTitle": "Twój okres próbny Premium się skończył",
+    "endedBody": "To, co przekracza darmowy limit, jest wstrzymane, nic nie jest usuwane. Ruszy dalej, gdy kupisz Premium.",
+    "seePlans": "Zobacz plany",
+    "invitePremiumBot": "Dodaj bota Premium",
+    "inviteHint": "Niektóre funkcje, np. rola za status, wymagają bota Premium.",
+    "noneTitle": "Żaden z twoich serwerów nie może rozpocząć okresu próbnego",
+    "dismiss": "Ukryj na dziś",
+    "reasons": {
+      "TRIAL_DISABLED": "Darmowy okres próbny jest teraz wyłączony.",
+      "UNSUPPORTED": "Okres próbny jest tylko dla serwerów Discord.",
+      "GUILD_FORBIDDEN": "Nie zarządzasz tym serwerem.",
+      "ALREADY_PREMIUM": "Ten serwer ma już Premium.",
+      "GUILD_USED": "Ten serwer wykorzystał już swój okres próbny.",
+      "USER_USED": "Twój okres próbny został już wykorzystany.",
+      "GIFT_OPEN": "Trwa świąteczny prezent i limity Premium są otwarte dla wszystkich. Okres próbny uruchomisz, gdy się skończy.",
+      "BOT_MISSING": "Najpierw dodaj Mágoa do tego serwera.",
+      "ACCOUNT_TOO_NEW": "Twoje konto Discord jest jeszcze zbyt nowe na okres próbny.",
+      "GUILD_TOO_NEW": "Ten serwer jest jeszcze zbyt nowy na okres próbny.",
+      "LOGIN_REQUIRED": "Sesja wygasła. Zaloguj się ponownie i spróbuj jeszcze raz.",
+      "FAILED": "Nie udało się rozpocząć okresu próbnego. Spróbuj ponownie za chwilę."
+    }
   }
 }
